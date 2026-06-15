@@ -1,0 +1,6001 @@
+ticket_id,customer_id,issue_type,resolution_time_hours,satisfaction_score
+1,1156,Payment Issue,82,1
+2,774,Wrong Product,23,1
+3,4165,Payment Issue,17,2
+4,3574,Late Delivery,96,2
+5,432,Wrong Product,92,5
+6,1437,Payment Issue,73,5
+7,3598,Damaged Product,56,5
+8,2168,Wrong Product,2,3
+9,2268,Payment Issue,66,4
+10,4657,Damaged Product,84,4
+11,2469,Payment Issue,61,3
+12,1180,Damaged Product,12,3
+13,3680,Late Delivery,56,1
+14,4553,Refund,48,2
+15,1548,Late Delivery,18,5
+16,3485,Late Delivery,65,5
+17,1173,Damaged Product,81,4
+18,4980,Damaged Product,19,4
+19,4391,Late Delivery,85,2
+20,3455,Payment Issue,60,1
+21,125,Late Delivery,8,1
+22,2973,Refund,46,3
+23,4624,Refund,64,2
+24,928,Damaged Product,39,4
+25,235,Damaged Product,64,5
+26,3525,Wrong Product,15,1
+27,1205,Late Delivery,62,1
+28,3774,Payment Issue,35,4
+29,4772,Damaged Product,59,2
+30,2001,Damaged Product,81,1
+31,407,Damaged Product,10,1
+32,4056,Wrong Product,51,4
+33,1878,Damaged Product,92,2
+34,1094,Late Delivery,4,4
+35,2991,Payment Issue,11,3
+36,660,Refund,56,5
+37,3609,Late Delivery,39,2
+38,990,Payment Issue,19,2
+39,1620,Late Delivery,62,2
+40,2383,Payment Issue,28,2
+41,4118,Wrong Product,81,2
+42,197,Damaged Product,22,1
+43,2920,Wrong Product,40,4
+44,2557,Late Delivery,84,5
+45,2124,Refund,16,5
+46,41,Payment Issue,2,5
+47,4990,Late Delivery,68,2
+48,2642,Late Delivery,23,4
+49,936,Damaged Product,27,2
+50,3548,Wrong Product,23,1
+51,1503,Damaged Product,75,3
+52,1005,Damaged Product,58,1
+53,1477,Damaged Product,75,1
+54,459,Wrong Product,6,4
+55,4373,Damaged Product,13,5
+56,1611,Payment Issue,55,2
+57,2019,Late Delivery,44,3
+58,3551,Refund,68,5
+59,4265,Refund,60,4
+60,2101,Payment Issue,66,5
+61,1169,Wrong Product,77,4
+62,4018,Wrong Product,80,1
+63,889,Damaged Product,79,4
+64,2974,Late Delivery,28,2
+65,4731,Wrong Product,93,4
+66,3233,Late Delivery,95,4
+67,414,Damaged Product,84,2
+68,3628,Late Delivery,3,2
+69,970,Refund,53,5
+70,1509,Refund,40,4
+71,2109,Payment Issue,92,4
+72,1670,Wrong Product,17,3
+73,1936,Refund,50,5
+74,2526,Wrong Product,32,1
+75,4959,Damaged Product,83,3
+76,1410,Payment Issue,78,5
+77,1985,Late Delivery,23,2
+78,2414,Wrong Product,64,4
+79,4427,Refund,73,5
+80,898,Refund,3,1
+81,1038,Late Delivery,73,2
+82,739,Wrong Product,79,3
+83,2147,Late Delivery,44,4
+84,2473,Payment Issue,92,5
+85,3564,Damaged Product,33,5
+86,24,Damaged Product,44,5
+87,4490,Late Delivery,91,4
+88,1319,Damaged Product,56,4
+89,1363,Refund,5,1
+90,2076,Damaged Product,94,5
+91,939,Wrong Product,22,1
+92,4398,Wrong Product,86,2
+93,1838,Payment Issue,73,2
+94,2810,Refund,69,4
+95,2690,Wrong Product,87,5
+96,4489,Refund,31,2
+97,4453,Payment Issue,72,2
+98,2660,Wrong Product,24,2
+99,494,Late Delivery,37,2
+100,4232,Damaged Product,36,3
+101,3719,Damaged Product,6,3
+102,3269,Late Delivery,67,3
+103,3121,Damaged Product,92,2
+104,4958,Wrong Product,8,1
+105,4352,Damaged Product,56,4
+106,1876,Late Delivery,72,5
+107,3497,Damaged Product,27,2
+108,2213,Wrong Product,48,2
+109,3322,Damaged Product,77,5
+110,1294,Payment Issue,71,3
+111,3532,Payment Issue,51,3
+112,4052,Wrong Product,18,5
+113,1986,Payment Issue,70,4
+114,675,Damaged Product,19,3
+115,3428,Refund,77,2
+116,3909,Refund,61,4
+117,3173,Damaged Product,11,2
+118,2506,Damaged Product,87,2
+119,1314,Wrong Product,10,3
+120,201,Payment Issue,28,3
+121,2324,Wrong Product,12,2
+122,1047,Refund,12,3
+123,1247,Payment Issue,85,1
+124,1393,Payment Issue,44,5
+125,4421,Damaged Product,57,3
+126,103,Late Delivery,62,4
+127,712,Damaged Product,5,3
+128,4847,Late Delivery,67,4
+129,4610,Wrong Product,17,2
+130,4271,Payment Issue,76,1
+131,1007,Payment Issue,3,4
+132,443,Damaged Product,44,4
+133,2669,Refund,50,1
+134,3859,Late Delivery,77,5
+135,2643,Late Delivery,77,2
+136,1017,Late Delivery,48,4
+137,1586,Late Delivery,75,4
+138,1532,Late Delivery,65,5
+139,4139,Refund,41,3
+140,1673,Wrong Product,41,3
+141,1350,Damaged Product,29,4
+142,3447,Damaged Product,46,1
+143,4076,Late Delivery,75,1
+144,2949,Late Delivery,14,4
+145,2388,Damaged Product,17,5
+146,3758,Late Delivery,86,2
+147,4420,Damaged Product,38,3
+148,4821,Late Delivery,18,3
+149,3195,Refund,15,5
+150,2156,Wrong Product,27,1
+151,4785,Late Delivery,55,4
+152,2753,Refund,9,2
+153,4237,Late Delivery,24,1
+154,4786,Refund,82,5
+155,4087,Damaged Product,84,2
+156,4591,Wrong Product,52,4
+157,3670,Payment Issue,37,3
+158,1788,Payment Issue,84,1
+159,4093,Payment Issue,92,4
+160,3347,Damaged Product,36,3
+161,959,Wrong Product,81,3
+162,3422,Refund,15,5
+163,2305,Payment Issue,31,2
+164,1753,Damaged Product,83,4
+165,1384,Refund,48,2
+166,1856,Damaged Product,94,2
+167,3105,Damaged Product,14,2
+168,749,Late Delivery,10,1
+169,450,Payment Issue,73,4
+170,2342,Payment Issue,57,3
+171,2819,Wrong Product,23,2
+172,3558,Payment Issue,67,5
+173,1399,Late Delivery,80,3
+174,3963,Late Delivery,50,3
+175,2673,Damaged Product,93,2
+176,3245,Wrong Product,1,1
+177,3021,Wrong Product,44,4
+178,1813,Late Delivery,5,4
+179,3769,Refund,51,1
+180,3029,Damaged Product,93,1
+181,1875,Payment Issue,85,4
+182,1631,Wrong Product,39,4
+183,646,Payment Issue,43,5
+184,1869,Wrong Product,17,5
+185,4780,Damaged Product,89,3
+186,1172,Refund,2,4
+187,1143,Refund,10,2
+188,1837,Payment Issue,16,3
+189,1758,Refund,10,3
+190,558,Payment Issue,79,2
+191,52,Wrong Product,36,4
+192,440,Wrong Product,37,5
+193,4551,Payment Issue,91,3
+194,4373,Wrong Product,37,5
+195,1470,Damaged Product,78,2
+196,782,Damaged Product,78,4
+197,1827,Refund,17,1
+198,3514,Payment Issue,89,4
+199,4001,Payment Issue,96,2
+200,1112,Wrong Product,54,3
+201,447,Wrong Product,52,3
+202,4144,Late Delivery,25,2
+203,4628,Damaged Product,14,4
+204,4224,Refund,56,2
+205,1547,Wrong Product,64,3
+206,4876,Damaged Product,2,4
+207,4052,Damaged Product,21,3
+208,4523,Refund,96,2
+209,603,Payment Issue,84,5
+210,1848,Damaged Product,64,1
+211,1139,Payment Issue,1,4
+212,201,Damaged Product,35,5
+213,2942,Payment Issue,51,3
+214,958,Damaged Product,43,2
+215,3991,Damaged Product,83,4
+216,527,Late Delivery,48,2
+217,1631,Payment Issue,24,4
+218,352,Late Delivery,33,2
+219,2399,Payment Issue,62,2
+220,2080,Payment Issue,76,2
+221,4863,Late Delivery,64,5
+222,4991,Damaged Product,81,3
+223,4464,Refund,31,4
+224,4043,Payment Issue,94,4
+225,1718,Late Delivery,78,4
+226,4864,Damaged Product,66,4
+227,530,Wrong Product,36,1
+228,1105,Refund,17,5
+229,2875,Payment Issue,9,4
+230,1330,Refund,75,4
+231,1309,Late Delivery,89,1
+232,4544,Wrong Product,45,3
+233,3720,Wrong Product,17,5
+234,2474,Refund,10,4
+235,313,Wrong Product,16,4
+236,3047,Late Delivery,17,2
+237,3631,Refund,56,3
+238,3079,Refund,52,3
+239,2275,Wrong Product,56,3
+240,1668,Wrong Product,33,2
+241,3559,Payment Issue,7,5
+242,101,Payment Issue,71,2
+243,3480,Wrong Product,85,4
+244,1414,Damaged Product,43,2
+245,1370,Damaged Product,93,1
+246,3572,Refund,55,1
+247,2645,Wrong Product,84,3
+248,815,Damaged Product,68,1
+249,4614,Refund,13,3
+250,3691,Wrong Product,51,1
+251,1580,Wrong Product,79,5
+252,2228,Payment Issue,64,4
+253,4373,Late Delivery,92,3
+254,2356,Refund,46,2
+255,3959,Wrong Product,43,2
+256,3524,Refund,88,5
+257,1622,Damaged Product,27,5
+258,244,Damaged Product,81,1
+259,1621,Refund,31,5
+260,180,Wrong Product,87,3
+261,1571,Refund,13,1
+262,3903,Late Delivery,78,3
+263,3319,Payment Issue,45,2
+264,2968,Payment Issue,10,3
+265,3015,Damaged Product,80,5
+266,1041,Payment Issue,79,5
+267,2535,Payment Issue,11,3
+268,4035,Wrong Product,39,3
+269,2879,Late Delivery,7,5
+270,2290,Refund,90,2
+271,1472,Late Delivery,60,2
+272,4249,Payment Issue,3,3
+273,1573,Damaged Product,84,3
+274,2847,Refund,23,4
+275,4754,Damaged Product,18,3
+276,1884,Refund,93,2
+277,1779,Wrong Product,43,4
+278,2538,Payment Issue,30,3
+279,3400,Wrong Product,6,2
+280,2159,Damaged Product,95,2
+281,3929,Refund,58,1
+282,4757,Late Delivery,14,5
+283,792,Refund,53,5
+284,4631,Wrong Product,34,3
+285,4730,Damaged Product,73,3
+286,559,Refund,34,4
+287,1750,Damaged Product,57,2
+288,1025,Damaged Product,59,5
+289,429,Refund,55,5
+290,3973,Late Delivery,80,3
+291,4753,Refund,55,4
+292,2778,Wrong Product,81,5
+293,3906,Refund,10,3
+294,4651,Damaged Product,4,3
+295,2401,Wrong Product,7,2
+296,2179,Refund,81,4
+297,4564,Late Delivery,15,1
+298,546,Late Delivery,62,3
+299,1687,Payment Issue,96,4
+300,2628,Late Delivery,49,4
+301,3623,Payment Issue,13,5
+302,555,Wrong Product,24,4
+303,3760,Wrong Product,20,1
+304,3093,Late Delivery,33,5
+305,3699,Damaged Product,46,4
+306,197,Late Delivery,26,3
+307,4719,Refund,66,2
+308,2851,Wrong Product,27,1
+309,2424,Late Delivery,6,5
+310,750,Refund,25,3
+311,452,Payment Issue,94,5
+312,2707,Refund,95,2
+313,2562,Late Delivery,29,5
+314,1020,Payment Issue,93,4
+315,821,Late Delivery,91,4
+316,1601,Damaged Product,4,5
+317,4437,Wrong Product,91,5
+318,3137,Late Delivery,52,5
+319,2592,Payment Issue,40,4
+320,2164,Payment Issue,41,4
+321,4867,Damaged Product,33,2
+322,4262,Wrong Product,50,5
+323,3326,Late Delivery,76,2
+324,3277,Refund,34,1
+325,1736,Payment Issue,90,2
+326,3001,Payment Issue,12,1
+327,2957,Damaged Product,47,5
+328,472,Damaged Product,32,1
+329,2884,Wrong Product,59,3
+330,4300,Refund,57,4
+331,4245,Payment Issue,27,5
+332,4664,Wrong Product,66,1
+333,4778,Late Delivery,10,1
+334,3785,Refund,44,1
+335,152,Payment Issue,61,4
+336,1655,Payment Issue,3,2
+337,2620,Late Delivery,52,2
+338,2671,Payment Issue,32,2
+339,261,Damaged Product,72,4
+340,1429,Late Delivery,7,3
+341,523,Payment Issue,85,1
+342,3900,Payment Issue,69,1
+343,3769,Payment Issue,46,4
+344,329,Late Delivery,75,3
+345,2653,Refund,23,4
+346,1230,Wrong Product,44,4
+347,4757,Late Delivery,17,4
+348,215,Late Delivery,41,4
+349,1811,Payment Issue,92,4
+350,4288,Refund,61,2
+351,4993,Damaged Product,81,1
+352,3203,Wrong Product,62,4
+353,1431,Payment Issue,78,4
+354,1512,Damaged Product,35,3
+355,4950,Damaged Product,51,1
+356,4770,Damaged Product,6,2
+357,3432,Payment Issue,51,1
+358,2030,Payment Issue,82,5
+359,3899,Damaged Product,52,2
+360,3208,Refund,42,1
+361,4395,Refund,76,3
+362,4868,Wrong Product,39,3
+363,4514,Late Delivery,55,3
+364,2742,Late Delivery,20,5
+365,3632,Refund,3,1
+366,3872,Late Delivery,59,2
+367,2713,Payment Issue,60,2
+368,1073,Wrong Product,70,1
+369,550,Damaged Product,93,2
+370,1029,Late Delivery,60,1
+371,4296,Damaged Product,92,4
+372,3561,Refund,35,5
+373,625,Refund,62,1
+374,1344,Damaged Product,83,3
+375,3682,Damaged Product,6,5
+376,4441,Wrong Product,54,3
+377,1149,Refund,62,4
+378,2954,Refund,39,1
+379,1518,Refund,95,2
+380,4912,Damaged Product,66,1
+381,2573,Late Delivery,60,4
+382,1281,Late Delivery,67,1
+383,2597,Payment Issue,64,3
+384,3176,Refund,73,1
+385,4549,Late Delivery,39,3
+386,4291,Wrong Product,18,4
+387,2853,Wrong Product,42,4
+388,2518,Late Delivery,34,5
+389,3147,Refund,28,3
+390,3512,Refund,59,2
+391,1334,Wrong Product,90,2
+392,4299,Damaged Product,84,5
+393,1683,Damaged Product,83,3
+394,4350,Wrong Product,34,4
+395,1991,Wrong Product,10,5
+396,1979,Refund,47,5
+397,3142,Damaged Product,36,5
+398,4826,Refund,88,1
+399,1702,Refund,58,2
+400,3327,Late Delivery,61,2
+401,43,Refund,87,4
+402,1497,Damaged Product,11,4
+403,1821,Refund,61,1
+404,1423,Payment Issue,10,1
+405,2438,Refund,6,1
+406,2784,Payment Issue,83,2
+407,3712,Late Delivery,77,5
+408,2102,Damaged Product,33,1
+409,1651,Wrong Product,61,4
+410,2970,Damaged Product,42,3
+411,1724,Damaged Product,22,3
+412,2698,Refund,44,4
+413,4294,Damaged Product,57,5
+414,676,Damaged Product,83,1
+415,117,Wrong Product,89,5
+416,4298,Payment Issue,38,3
+417,27,Late Delivery,30,3
+418,804,Payment Issue,75,5
+419,3857,Wrong Product,79,4
+420,1980,Payment Issue,39,3
+421,2867,Late Delivery,35,1
+422,755,Refund,56,3
+423,4634,Wrong Product,82,5
+424,3738,Refund,53,3
+425,3471,Wrong Product,56,3
+426,1235,Damaged Product,11,3
+427,3868,Wrong Product,5,1
+428,20,Late Delivery,57,2
+429,729,Damaged Product,10,2
+430,3772,Late Delivery,2,4
+431,1004,Payment Issue,24,1
+432,768,Wrong Product,88,3
+433,1222,Late Delivery,12,1
+434,4005,Late Delivery,39,4
+435,4642,Payment Issue,54,4
+436,2856,Wrong Product,35,1
+437,4905,Damaged Product,53,4
+438,3984,Damaged Product,15,2
+439,4914,Payment Issue,79,2
+440,4003,Wrong Product,46,2
+441,876,Damaged Product,18,2
+442,880,Damaged Product,92,3
+443,619,Damaged Product,38,2
+444,3413,Damaged Product,21,4
+445,4055,Late Delivery,37,2
+446,399,Damaged Product,61,2
+447,2848,Damaged Product,80,5
+448,4993,Late Delivery,21,2
+449,3594,Wrong Product,49,4
+450,3,Refund,94,4
+451,2080,Wrong Product,40,4
+452,23,Payment Issue,21,1
+453,3716,Refund,39,4
+454,3525,Late Delivery,17,3
+455,3999,Late Delivery,90,3
+456,966,Refund,45,4
+457,1259,Refund,53,1
+458,2979,Damaged Product,86,5
+459,4241,Payment Issue,32,4
+460,4889,Damaged Product,75,4
+461,512,Refund,56,2
+462,2772,Wrong Product,70,1
+463,4396,Wrong Product,38,5
+464,3579,Late Delivery,14,5
+465,4063,Damaged Product,78,1
+466,4175,Damaged Product,6,3
+467,4560,Damaged Product,35,5
+468,611,Damaged Product,79,3
+469,4910,Wrong Product,33,2
+470,3220,Damaged Product,5,1
+471,938,Wrong Product,84,3
+472,345,Damaged Product,30,5
+473,1619,Wrong Product,8,1
+474,1014,Damaged Product,28,4
+475,4419,Payment Issue,3,4
+476,511,Payment Issue,7,4
+477,4789,Payment Issue,64,4
+478,3445,Refund,66,1
+479,326,Wrong Product,70,3
+480,2869,Damaged Product,63,5
+481,801,Wrong Product,8,5
+482,3326,Payment Issue,33,3
+483,1555,Late Delivery,87,3
+484,3161,Late Delivery,45,1
+485,48,Refund,23,3
+486,1974,Refund,63,3
+487,277,Damaged Product,29,3
+488,3284,Wrong Product,76,3
+489,2911,Damaged Product,57,3
+490,1444,Payment Issue,56,4
+491,1267,Late Delivery,40,4
+492,1442,Refund,95,1
+493,128,Payment Issue,64,1
+494,1021,Late Delivery,67,4
+495,2431,Refund,88,4
+496,1666,Late Delivery,58,2
+497,2444,Late Delivery,63,1
+498,140,Payment Issue,29,2
+499,3734,Refund,79,2
+500,2019,Refund,94,4
+501,4192,Wrong Product,26,2
+502,3098,Wrong Product,39,1
+503,1409,Refund,33,2
+504,4128,Late Delivery,24,3
+505,3708,Wrong Product,80,5
+506,1058,Late Delivery,18,2
+507,583,Damaged Product,56,5
+508,4667,Wrong Product,67,4
+509,1477,Damaged Product,24,3
+510,1512,Wrong Product,12,2
+511,2014,Wrong Product,20,4
+512,4175,Wrong Product,84,5
+513,460,Refund,59,2
+514,3032,Damaged Product,8,5
+515,1070,Payment Issue,56,3
+516,2096,Damaged Product,8,2
+517,2418,Payment Issue,91,5
+518,3134,Damaged Product,57,5
+519,1334,Damaged Product,37,2
+520,2815,Late Delivery,58,3
+521,1060,Late Delivery,38,3
+522,3451,Damaged Product,79,3
+523,2057,Late Delivery,61,5
+524,2344,Wrong Product,78,2
+525,3948,Damaged Product,33,1
+526,1503,Damaged Product,21,1
+527,3493,Late Delivery,89,1
+528,1739,Payment Issue,87,4
+529,1641,Payment Issue,71,5
+530,3242,Wrong Product,82,3
+531,2625,Wrong Product,74,5
+532,2707,Payment Issue,66,2
+533,1916,Refund,45,1
+534,661,Damaged Product,3,5
+535,1572,Late Delivery,78,1
+536,3745,Payment Issue,85,3
+537,3386,Damaged Product,87,3
+538,1630,Wrong Product,52,4
+539,4659,Payment Issue,94,2
+540,313,Wrong Product,92,1
+541,1663,Refund,21,4
+542,3804,Wrong Product,86,4
+543,566,Payment Issue,96,2
+544,2232,Late Delivery,12,4
+545,3162,Damaged Product,92,2
+546,795,Wrong Product,53,4
+547,844,Payment Issue,7,2
+548,3852,Late Delivery,22,3
+549,3542,Wrong Product,92,3
+550,4091,Wrong Product,90,4
+551,2875,Wrong Product,67,3
+552,3647,Damaged Product,27,3
+553,541,Damaged Product,75,4
+554,1745,Late Delivery,56,4
+555,1541,Payment Issue,25,5
+556,618,Damaged Product,96,4
+557,3039,Damaged Product,34,2
+558,3905,Refund,61,4
+559,3046,Wrong Product,78,4
+560,4289,Refund,75,2
+561,2774,Late Delivery,41,1
+562,3875,Refund,41,4
+563,970,Late Delivery,62,5
+564,3992,Damaged Product,60,3
+565,4188,Payment Issue,40,4
+566,611,Wrong Product,34,2
+567,540,Wrong Product,93,5
+568,2856,Refund,9,3
+569,550,Refund,60,4
+570,75,Refund,35,4
+571,359,Wrong Product,8,5
+572,1413,Payment Issue,59,1
+573,1776,Wrong Product,85,4
+574,133,Damaged Product,89,5
+575,2183,Damaged Product,83,2
+576,1480,Late Delivery,11,2
+577,3974,Late Delivery,48,3
+578,2534,Late Delivery,47,5
+579,4296,Late Delivery,61,3
+580,2247,Damaged Product,44,3
+581,2205,Wrong Product,22,2
+582,2352,Wrong Product,71,3
+583,1544,Wrong Product,94,5
+584,341,Payment Issue,83,1
+585,2201,Payment Issue,83,2
+586,955,Late Delivery,14,1
+587,4504,Wrong Product,20,5
+588,4253,Payment Issue,48,5
+589,4071,Late Delivery,15,1
+590,559,Damaged Product,93,5
+591,4558,Refund,3,1
+592,1948,Damaged Product,91,5
+593,3806,Wrong Product,58,4
+594,464,Late Delivery,73,5
+595,2324,Damaged Product,43,3
+596,4071,Damaged Product,35,1
+597,2580,Refund,77,5
+598,2722,Wrong Product,26,3
+599,997,Refund,68,3
+600,1098,Late Delivery,7,1
+601,4638,Late Delivery,74,1
+602,2796,Refund,39,2
+603,4288,Payment Issue,14,4
+604,2715,Late Delivery,89,3
+605,882,Late Delivery,17,2
+606,2626,Late Delivery,24,4
+607,2394,Damaged Product,82,5
+608,80,Late Delivery,49,5
+609,1508,Late Delivery,1,4
+610,2916,Refund,12,4
+611,3566,Refund,89,2
+612,1602,Wrong Product,86,5
+613,1608,Refund,33,1
+614,1123,Payment Issue,18,5
+615,2833,Payment Issue,39,2
+616,4082,Refund,51,4
+617,4785,Payment Issue,42,1
+618,205,Wrong Product,46,3
+619,2495,Refund,48,4
+620,1856,Refund,75,3
+621,3218,Damaged Product,82,3
+622,534,Payment Issue,75,4
+623,1896,Late Delivery,41,1
+624,1961,Damaged Product,76,1
+625,4296,Refund,79,1
+626,1095,Payment Issue,61,3
+627,2859,Damaged Product,80,3
+628,966,Late Delivery,22,4
+629,3739,Wrong Product,93,1
+630,3492,Wrong Product,10,4
+631,3991,Late Delivery,39,4
+632,482,Payment Issue,37,2
+633,2345,Late Delivery,10,2
+634,406,Damaged Product,80,3
+635,1265,Late Delivery,16,4
+636,4964,Late Delivery,49,2
+637,706,Wrong Product,63,2
+638,485,Payment Issue,17,2
+639,3705,Refund,64,2
+640,3763,Payment Issue,65,1
+641,1399,Wrong Product,62,5
+642,2500,Wrong Product,21,4
+643,1806,Damaged Product,10,1
+644,704,Refund,84,5
+645,1777,Damaged Product,86,5
+646,515,Late Delivery,25,3
+647,436,Late Delivery,42,3
+648,3535,Late Delivery,62,3
+649,3818,Wrong Product,12,5
+650,4925,Wrong Product,84,2
+651,588,Late Delivery,35,1
+652,1676,Payment Issue,5,1
+653,2274,Payment Issue,32,2
+654,197,Wrong Product,16,4
+655,4318,Damaged Product,43,1
+656,2775,Wrong Product,20,1
+657,3870,Late Delivery,56,1
+658,2673,Refund,55,5
+659,4394,Late Delivery,46,2
+660,1542,Late Delivery,83,4
+661,1101,Wrong Product,48,1
+662,1384,Payment Issue,58,2
+663,2706,Payment Issue,70,4
+664,2778,Payment Issue,1,2
+665,4202,Refund,84,2
+666,4002,Payment Issue,54,5
+667,4222,Wrong Product,48,5
+668,742,Refund,86,4
+669,409,Damaged Product,21,4
+670,890,Late Delivery,80,1
+671,4197,Damaged Product,77,3
+672,825,Damaged Product,89,5
+673,3123,Payment Issue,48,1
+674,3383,Late Delivery,1,2
+675,965,Late Delivery,95,1
+676,4904,Refund,42,3
+677,4394,Late Delivery,41,2
+678,3618,Late Delivery,79,2
+679,528,Late Delivery,6,2
+680,4693,Refund,2,2
+681,2429,Refund,20,3
+682,3439,Payment Issue,39,2
+683,4466,Late Delivery,39,3
+684,1500,Wrong Product,37,4
+685,2228,Wrong Product,15,2
+686,279,Refund,54,4
+687,496,Refund,31,4
+688,3500,Refund,85,1
+689,2506,Payment Issue,77,2
+690,1832,Wrong Product,8,5
+691,3972,Late Delivery,70,5
+692,1758,Refund,42,3
+693,2289,Late Delivery,73,5
+694,3337,Refund,79,1
+695,214,Damaged Product,76,3
+696,659,Wrong Product,93,3
+697,4988,Damaged Product,47,3
+698,813,Late Delivery,8,4
+699,4737,Wrong Product,42,5
+700,1649,Payment Issue,78,4
+701,1221,Wrong Product,7,4
+702,2465,Damaged Product,80,2
+703,1788,Damaged Product,45,2
+704,2700,Payment Issue,65,3
+705,1791,Refund,12,2
+706,3254,Late Delivery,57,5
+707,499,Damaged Product,51,2
+708,573,Late Delivery,58,5
+709,985,Refund,2,3
+710,3255,Late Delivery,87,3
+711,2013,Wrong Product,60,4
+712,3803,Damaged Product,67,3
+713,4536,Damaged Product,84,3
+714,1747,Refund,70,4
+715,1916,Late Delivery,61,5
+716,2225,Payment Issue,28,3
+717,1973,Damaged Product,30,4
+718,3139,Refund,80,4
+719,2403,Wrong Product,19,5
+720,5000,Late Delivery,93,2
+721,1354,Refund,83,4
+722,3079,Wrong Product,95,4
+723,4302,Payment Issue,54,5
+724,3863,Refund,2,2
+725,115,Wrong Product,23,2
+726,2347,Wrong Product,28,5
+727,902,Refund,65,3
+728,283,Wrong Product,32,3
+729,3552,Damaged Product,20,1
+730,2486,Late Delivery,60,5
+731,4692,Payment Issue,34,3
+732,4516,Damaged Product,77,3
+733,814,Refund,46,1
+734,1580,Wrong Product,62,4
+735,1439,Payment Issue,74,4
+736,4358,Late Delivery,9,1
+737,1369,Late Delivery,14,4
+738,26,Wrong Product,74,1
+739,1724,Late Delivery,30,4
+740,4013,Late Delivery,18,4
+741,2947,Late Delivery,58,1
+742,3308,Late Delivery,21,1
+743,70,Payment Issue,62,3
+744,978,Wrong Product,35,4
+745,2954,Damaged Product,24,2
+746,3199,Late Delivery,32,2
+747,3107,Damaged Product,79,4
+748,4523,Refund,63,5
+749,1707,Wrong Product,18,1
+750,1631,Refund,28,3
+751,4512,Late Delivery,82,1
+752,2073,Damaged Product,33,5
+753,2702,Payment Issue,13,3
+754,1754,Late Delivery,41,4
+755,4298,Wrong Product,53,5
+756,2539,Wrong Product,10,2
+757,1772,Late Delivery,49,2
+758,2316,Damaged Product,70,4
+759,2216,Payment Issue,12,2
+760,1738,Payment Issue,43,3
+761,1265,Wrong Product,5,3
+762,726,Payment Issue,76,3
+763,4046,Late Delivery,45,3
+764,2090,Refund,43,4
+765,3258,Payment Issue,36,5
+766,4655,Wrong Product,55,2
+767,559,Damaged Product,72,2
+768,2780,Wrong Product,67,1
+769,3921,Late Delivery,18,2
+770,667,Damaged Product,82,1
+771,340,Damaged Product,45,5
+772,4922,Payment Issue,8,3
+773,4526,Payment Issue,30,5
+774,2230,Wrong Product,88,2
+775,475,Late Delivery,52,5
+776,1729,Wrong Product,68,1
+777,3744,Refund,21,3
+778,2431,Refund,59,2
+779,4225,Refund,80,3
+780,1485,Late Delivery,56,4
+781,1806,Refund,77,5
+782,3707,Late Delivery,83,2
+783,3053,Wrong Product,64,5
+784,392,Refund,29,5
+785,3390,Damaged Product,2,3
+786,2177,Damaged Product,69,5
+787,2185,Late Delivery,32,4
+788,3697,Late Delivery,17,4
+789,3493,Late Delivery,11,4
+790,4643,Wrong Product,4,4
+791,3490,Late Delivery,95,2
+792,3610,Wrong Product,23,5
+793,716,Damaged Product,55,1
+794,4137,Wrong Product,53,1
+795,1820,Wrong Product,26,2
+796,3292,Damaged Product,76,5
+797,1796,Refund,17,1
+798,4712,Late Delivery,3,2
+799,1234,Payment Issue,9,5
+800,1496,Payment Issue,71,4
+801,1690,Refund,61,1
+802,3580,Refund,84,1
+803,2610,Wrong Product,76,1
+804,1152,Late Delivery,67,1
+805,3363,Wrong Product,46,4
+806,3102,Late Delivery,37,2
+807,81,Wrong Product,46,1
+808,4607,Payment Issue,53,5
+809,347,Late Delivery,51,3
+810,3006,Damaged Product,90,4
+811,2477,Late Delivery,72,1
+812,1772,Damaged Product,29,2
+813,3849,Damaged Product,30,4
+814,4136,Late Delivery,19,4
+815,262,Wrong Product,77,2
+816,1586,Refund,81,5
+817,899,Refund,35,5
+818,3823,Refund,27,5
+819,127,Damaged Product,58,5
+820,2273,Damaged Product,54,1
+821,3121,Late Delivery,82,1
+822,2729,Damaged Product,95,5
+823,2936,Late Delivery,79,5
+824,3406,Late Delivery,19,2
+825,2764,Damaged Product,33,2
+826,4197,Refund,40,5
+827,4084,Late Delivery,36,2
+828,2955,Damaged Product,48,3
+829,3056,Payment Issue,41,1
+830,4323,Payment Issue,59,2
+831,1272,Payment Issue,52,4
+832,2304,Refund,62,4
+833,1124,Late Delivery,23,3
+834,745,Refund,79,2
+835,3126,Payment Issue,90,5
+836,2331,Late Delivery,18,4
+837,2283,Late Delivery,1,5
+838,3288,Late Delivery,37,2
+839,3495,Refund,50,3
+840,3181,Damaged Product,12,3
+841,3348,Late Delivery,90,4
+842,3578,Late Delivery,96,2
+843,2399,Refund,61,2
+844,3524,Refund,66,5
+845,686,Damaged Product,63,1
+846,2378,Refund,36,3
+847,3290,Payment Issue,93,3
+848,2730,Wrong Product,51,5
+849,4395,Damaged Product,21,3
+850,153,Late Delivery,15,2
+851,4353,Refund,43,3
+852,2314,Refund,15,1
+853,2957,Refund,87,4
+854,3660,Damaged Product,20,5
+855,79,Damaged Product,17,1
+856,2270,Wrong Product,24,4
+857,1638,Payment Issue,92,1
+858,3770,Late Delivery,30,5
+859,613,Wrong Product,93,2
+860,3832,Wrong Product,90,1
+861,229,Damaged Product,43,3
+862,2508,Refund,38,5
+863,1427,Late Delivery,19,3
+864,4878,Damaged Product,92,4
+865,1300,Damaged Product,37,1
+866,286,Refund,74,1
+867,4138,Payment Issue,69,3
+868,318,Late Delivery,20,4
+869,3194,Refund,53,5
+870,4597,Late Delivery,47,5
+871,4144,Wrong Product,90,4
+872,4587,Wrong Product,33,5
+873,1016,Damaged Product,74,2
+874,2318,Damaged Product,3,4
+875,1052,Payment Issue,51,3
+876,3328,Damaged Product,11,4
+877,4947,Payment Issue,2,5
+878,505,Damaged Product,2,1
+879,688,Refund,16,1
+880,4061,Wrong Product,75,3
+881,580,Payment Issue,55,5
+882,1872,Late Delivery,5,4
+883,271,Payment Issue,53,3
+884,1410,Late Delivery,17,4
+885,1078,Refund,41,2
+886,4616,Wrong Product,47,5
+887,1295,Late Delivery,9,3
+888,3369,Damaged Product,87,1
+889,1176,Wrong Product,30,2
+890,1588,Late Delivery,35,3
+891,1457,Wrong Product,75,4
+892,4124,Wrong Product,95,5
+893,2600,Damaged Product,96,5
+894,4134,Wrong Product,93,1
+895,2472,Wrong Product,11,4
+896,2155,Wrong Product,58,3
+897,2052,Payment Issue,47,2
+898,2632,Late Delivery,64,3
+899,3692,Payment Issue,28,3
+900,4889,Damaged Product,33,3
+901,3730,Wrong Product,53,5
+902,239,Refund,38,1
+903,1805,Payment Issue,37,2
+904,4618,Refund,17,2
+905,2760,Wrong Product,16,4
+906,1048,Refund,64,4
+907,2482,Refund,55,4
+908,3042,Wrong Product,69,3
+909,1540,Payment Issue,34,5
+910,4751,Damaged Product,10,5
+911,2055,Late Delivery,96,3
+912,4850,Late Delivery,2,4
+913,3000,Payment Issue,34,1
+914,3218,Refund,63,3
+915,3730,Late Delivery,75,1
+916,210,Damaged Product,18,1
+917,1915,Damaged Product,64,2
+918,4798,Late Delivery,72,1
+919,4145,Wrong Product,78,5
+920,85,Refund,38,1
+921,1588,Damaged Product,43,5
+922,4129,Late Delivery,11,2
+923,2788,Late Delivery,42,3
+924,234,Refund,96,4
+925,3655,Refund,51,5
+926,3569,Damaged Product,45,1
+927,634,Late Delivery,15,1
+928,1023,Wrong Product,3,3
+929,4235,Refund,67,3
+930,3868,Refund,32,4
+931,297,Wrong Product,10,3
+932,2170,Late Delivery,66,4
+933,3247,Damaged Product,35,5
+934,3910,Refund,62,1
+935,2821,Damaged Product,84,2
+936,1452,Late Delivery,9,2
+937,1034,Late Delivery,40,2
+938,601,Wrong Product,49,1
+939,1280,Damaged Product,38,3
+940,1998,Late Delivery,75,5
+941,664,Payment Issue,21,5
+942,1575,Payment Issue,49,1
+943,3300,Late Delivery,96,3
+944,1503,Late Delivery,69,4
+945,4082,Damaged Product,17,2
+946,4359,Damaged Product,13,4
+947,4456,Wrong Product,36,2
+948,345,Late Delivery,86,1
+949,602,Payment Issue,39,4
+950,4904,Refund,52,4
+951,333,Wrong Product,11,3
+952,281,Payment Issue,17,1
+953,4537,Late Delivery,79,1
+954,2790,Payment Issue,12,1
+955,3558,Late Delivery,46,4
+956,1938,Payment Issue,3,3
+957,3397,Wrong Product,88,4
+958,3946,Damaged Product,60,4
+959,1111,Late Delivery,25,1
+960,1725,Refund,27,5
+961,3318,Damaged Product,3,3
+962,2464,Wrong Product,13,1
+963,3607,Wrong Product,29,4
+964,4540,Refund,34,1
+965,4621,Late Delivery,45,2
+966,3348,Late Delivery,87,1
+967,345,Damaged Product,94,4
+968,3146,Payment Issue,8,3
+969,3595,Wrong Product,8,3
+970,3758,Late Delivery,94,4
+971,889,Refund,26,2
+972,1280,Late Delivery,19,1
+973,2467,Refund,47,3
+974,3490,Damaged Product,56,4
+975,1624,Damaged Product,2,4
+976,4781,Damaged Product,39,2
+977,2594,Wrong Product,66,3
+978,4711,Wrong Product,8,2
+979,2729,Late Delivery,23,2
+980,4972,Damaged Product,23,2
+981,3607,Damaged Product,63,2
+982,358,Damaged Product,5,2
+983,1489,Payment Issue,90,4
+984,163,Payment Issue,29,4
+985,206,Refund,43,4
+986,3575,Refund,19,1
+987,3928,Late Delivery,80,2
+988,849,Payment Issue,45,5
+989,3075,Late Delivery,24,3
+990,4974,Damaged Product,46,3
+991,4598,Payment Issue,6,4
+992,337,Refund,83,4
+993,1351,Damaged Product,77,4
+994,746,Refund,77,4
+995,4427,Late Delivery,77,4
+996,697,Late Delivery,15,3
+997,1532,Refund,88,5
+998,4948,Refund,10,2
+999,1738,Wrong Product,17,5
+1000,4647,Late Delivery,47,4
+1001,1126,Refund,61,3
+1002,2839,Refund,22,3
+1003,4379,Late Delivery,29,2
+1004,4817,Payment Issue,39,2
+1005,3098,Refund,51,3
+1006,4303,Refund,47,2
+1007,2874,Wrong Product,14,2
+1008,4129,Damaged Product,18,3
+1009,833,Late Delivery,49,3
+1010,1089,Refund,57,4
+1011,2006,Refund,5,4
+1012,2123,Payment Issue,85,2
+1013,3613,Wrong Product,20,1
+1014,1836,Payment Issue,26,4
+1015,22,Damaged Product,59,2
+1016,721,Payment Issue,5,1
+1017,1677,Payment Issue,23,3
+1018,1328,Refund,42,4
+1019,2955,Late Delivery,35,2
+1020,709,Payment Issue,12,2
+1021,3201,Late Delivery,52,2
+1022,4148,Damaged Product,76,2
+1023,4639,Late Delivery,52,2
+1024,62,Damaged Product,39,2
+1025,4389,Wrong Product,76,1
+1026,900,Wrong Product,57,3
+1027,1542,Damaged Product,65,3
+1028,1197,Wrong Product,48,1
+1029,4741,Damaged Product,18,3
+1030,3407,Wrong Product,45,4
+1031,3452,Late Delivery,88,1
+1032,2192,Payment Issue,58,2
+1033,1925,Payment Issue,25,3
+1034,2455,Wrong Product,96,3
+1035,21,Damaged Product,47,2
+1036,1578,Wrong Product,74,3
+1037,2487,Refund,50,2
+1038,1594,Refund,49,2
+1039,4687,Damaged Product,48,2
+1040,478,Wrong Product,19,5
+1041,4922,Late Delivery,65,2
+1042,1911,Late Delivery,15,3
+1043,2757,Late Delivery,80,5
+1044,1333,Wrong Product,48,4
+1045,1393,Late Delivery,27,4
+1046,728,Wrong Product,87,1
+1047,3167,Wrong Product,93,2
+1048,3430,Refund,55,1
+1049,3297,Damaged Product,56,2
+1050,3849,Wrong Product,89,2
+1051,2927,Payment Issue,80,2
+1052,4767,Late Delivery,79,1
+1053,143,Payment Issue,60,5
+1054,4795,Payment Issue,12,4
+1055,3456,Damaged Product,30,3
+1056,735,Refund,52,1
+1057,2010,Payment Issue,80,2
+1058,3738,Wrong Product,61,5
+1059,2541,Payment Issue,47,5
+1060,400,Payment Issue,46,4
+1061,4134,Damaged Product,48,1
+1062,2554,Refund,76,5
+1063,2718,Late Delivery,36,5
+1064,2526,Wrong Product,87,5
+1065,3974,Damaged Product,39,1
+1066,1175,Late Delivery,30,4
+1067,4856,Damaged Product,84,1
+1068,4044,Late Delivery,51,5
+1069,533,Wrong Product,51,4
+1070,2266,Damaged Product,44,3
+1071,3395,Late Delivery,39,2
+1072,3059,Payment Issue,41,3
+1073,3241,Refund,11,4
+1074,2493,Wrong Product,68,5
+1075,1658,Payment Issue,86,4
+1076,200,Damaged Product,62,1
+1077,888,Damaged Product,37,4
+1078,2020,Late Delivery,35,4
+1079,2213,Damaged Product,78,5
+1080,2873,Wrong Product,18,3
+1081,4503,Refund,19,1
+1082,1800,Wrong Product,9,2
+1083,2185,Late Delivery,22,1
+1084,2721,Wrong Product,1,3
+1085,1001,Late Delivery,49,4
+1086,4014,Late Delivery,61,2
+1087,4620,Refund,25,4
+1088,3399,Payment Issue,7,3
+1089,2540,Wrong Product,24,4
+1090,3796,Refund,33,1
+1091,4747,Damaged Product,62,1
+1092,422,Payment Issue,54,3
+1093,2806,Wrong Product,27,5
+1094,1949,Payment Issue,74,2
+1095,4882,Wrong Product,76,4
+1096,2815,Payment Issue,90,3
+1097,2230,Payment Issue,46,5
+1098,4470,Late Delivery,67,5
+1099,422,Payment Issue,14,3
+1100,1771,Refund,74,4
+1101,2782,Damaged Product,16,2
+1102,4857,Payment Issue,46,1
+1103,1801,Late Delivery,65,3
+1104,1505,Wrong Product,45,4
+1105,3997,Payment Issue,69,3
+1106,468,Late Delivery,41,2
+1107,3841,Late Delivery,28,4
+1108,679,Payment Issue,59,3
+1109,4486,Refund,60,3
+1110,1123,Wrong Product,7,2
+1111,2497,Payment Issue,95,3
+1112,3783,Late Delivery,89,4
+1113,608,Damaged Product,78,3
+1114,114,Wrong Product,28,3
+1115,4055,Refund,9,1
+1116,3568,Payment Issue,21,1
+1117,4524,Payment Issue,58,1
+1118,2520,Refund,44,4
+1119,1614,Damaged Product,58,3
+1120,3329,Damaged Product,37,4
+1121,324,Damaged Product,91,2
+1122,2218,Payment Issue,43,2
+1123,1653,Damaged Product,96,1
+1124,558,Wrong Product,20,2
+1125,2413,Refund,36,3
+1126,3797,Late Delivery,82,3
+1127,2507,Late Delivery,50,5
+1128,144,Refund,77,3
+1129,2303,Damaged Product,33,4
+1130,1535,Late Delivery,55,1
+1131,4161,Refund,7,2
+1132,933,Late Delivery,47,3
+1133,4882,Wrong Product,48,2
+1134,2893,Payment Issue,45,3
+1135,843,Wrong Product,50,4
+1136,1016,Late Delivery,12,3
+1137,2757,Refund,11,5
+1138,3937,Payment Issue,19,3
+1139,489,Wrong Product,4,4
+1140,2543,Refund,20,4
+1141,733,Payment Issue,54,1
+1142,2244,Late Delivery,43,5
+1143,1950,Payment Issue,64,3
+1144,3162,Wrong Product,20,1
+1145,1270,Damaged Product,96,4
+1146,834,Wrong Product,53,5
+1147,1013,Wrong Product,58,2
+1148,3783,Wrong Product,84,3
+1149,4499,Damaged Product,25,3
+1150,4025,Refund,61,5
+1151,3255,Refund,10,3
+1152,1391,Wrong Product,73,2
+1153,1979,Damaged Product,90,3
+1154,3271,Damaged Product,71,3
+1155,2433,Late Delivery,76,1
+1156,871,Refund,62,3
+1157,267,Payment Issue,82,1
+1158,4613,Payment Issue,20,5
+1159,3432,Late Delivery,5,4
+1160,3649,Damaged Product,27,3
+1161,2421,Late Delivery,63,4
+1162,4373,Wrong Product,53,4
+1163,2522,Wrong Product,37,4
+1164,3003,Damaged Product,65,5
+1165,2770,Refund,7,3
+1166,4425,Wrong Product,14,1
+1167,3639,Wrong Product,6,4
+1168,1651,Payment Issue,76,3
+1169,1689,Payment Issue,19,2
+1170,2195,Damaged Product,87,5
+1171,4509,Payment Issue,39,3
+1172,1294,Refund,23,1
+1173,317,Wrong Product,94,2
+1174,2287,Refund,50,4
+1175,444,Damaged Product,26,3
+1176,955,Damaged Product,38,3
+1177,4552,Refund,13,2
+1178,2404,Late Delivery,38,5
+1179,3157,Late Delivery,16,4
+1180,2995,Late Delivery,91,1
+1181,1919,Wrong Product,79,5
+1182,4273,Late Delivery,7,1
+1183,55,Payment Issue,74,4
+1184,3599,Late Delivery,85,2
+1185,4820,Late Delivery,54,1
+1186,4419,Wrong Product,65,3
+1187,3254,Damaged Product,29,2
+1188,2461,Payment Issue,68,3
+1189,2209,Wrong Product,83,4
+1190,2057,Payment Issue,56,2
+1191,989,Late Delivery,7,3
+1192,2759,Payment Issue,62,4
+1193,1482,Late Delivery,2,5
+1194,3953,Late Delivery,56,4
+1195,4485,Refund,46,1
+1196,97,Refund,12,3
+1197,2738,Wrong Product,65,2
+1198,639,Refund,93,5
+1199,4589,Payment Issue,34,3
+1200,386,Late Delivery,56,2
+1201,1528,Late Delivery,42,1
+1202,4207,Refund,63,4
+1203,84,Late Delivery,50,2
+1204,1825,Refund,2,5
+1205,4552,Wrong Product,80,2
+1206,3143,Payment Issue,21,2
+1207,1370,Payment Issue,51,5
+1208,347,Wrong Product,32,5
+1209,369,Payment Issue,77,4
+1210,877,Payment Issue,2,2
+1211,4894,Damaged Product,8,3
+1212,3530,Refund,54,2
+1213,2949,Wrong Product,59,3
+1214,1616,Payment Issue,61,5
+1215,717,Payment Issue,65,2
+1216,3712,Damaged Product,18,2
+1217,384,Refund,58,4
+1218,3418,Payment Issue,91,1
+1219,2289,Late Delivery,80,1
+1220,3962,Late Delivery,67,1
+1221,2285,Damaged Product,43,3
+1222,4830,Damaged Product,60,1
+1223,2575,Payment Issue,18,5
+1224,2110,Refund,7,4
+1225,1664,Late Delivery,49,5
+1226,276,Payment Issue,38,5
+1227,4508,Wrong Product,22,5
+1228,2552,Late Delivery,11,4
+1229,4446,Refund,33,3
+1230,3988,Wrong Product,70,4
+1231,1493,Damaged Product,79,4
+1232,1801,Late Delivery,95,4
+1233,4752,Wrong Product,21,2
+1234,3321,Late Delivery,92,1
+1235,709,Late Delivery,51,1
+1236,3714,Late Delivery,27,2
+1237,2467,Wrong Product,54,2
+1238,3308,Late Delivery,67,5
+1239,220,Refund,35,3
+1240,2167,Payment Issue,65,4
+1241,4229,Payment Issue,28,1
+1242,3334,Wrong Product,83,1
+1243,2915,Late Delivery,10,3
+1244,3443,Damaged Product,28,4
+1245,103,Refund,41,2
+1246,3213,Payment Issue,76,3
+1247,231,Late Delivery,96,3
+1248,1273,Payment Issue,27,3
+1249,2249,Late Delivery,19,3
+1250,2790,Refund,76,1
+1251,2695,Refund,31,3
+1252,2012,Payment Issue,6,1
+1253,1278,Late Delivery,74,4
+1254,1817,Damaged Product,79,1
+1255,2615,Damaged Product,46,1
+1256,4229,Damaged Product,48,1
+1257,3138,Damaged Product,17,3
+1258,4263,Late Delivery,64,5
+1259,4851,Wrong Product,50,2
+1260,2399,Damaged Product,84,1
+1261,2992,Wrong Product,28,4
+1262,3614,Refund,16,3
+1263,4777,Payment Issue,70,4
+1264,1421,Wrong Product,27,2
+1265,382,Refund,29,1
+1266,3052,Wrong Product,49,3
+1267,343,Wrong Product,93,4
+1268,40,Payment Issue,74,2
+1269,1748,Wrong Product,18,1
+1270,1074,Wrong Product,37,3
+1271,1803,Wrong Product,56,4
+1272,306,Refund,48,1
+1273,572,Late Delivery,21,1
+1274,172,Late Delivery,84,1
+1275,3064,Damaged Product,12,3
+1276,3982,Damaged Product,37,1
+1277,315,Wrong Product,62,5
+1278,1220,Damaged Product,55,2
+1279,32,Wrong Product,60,4
+1280,299,Late Delivery,32,2
+1281,4893,Wrong Product,15,4
+1282,854,Refund,70,2
+1283,17,Damaged Product,47,4
+1284,883,Payment Issue,44,3
+1285,4671,Wrong Product,57,1
+1286,4931,Payment Issue,75,4
+1287,1057,Wrong Product,59,3
+1288,3577,Payment Issue,10,5
+1289,1800,Late Delivery,75,3
+1290,4445,Payment Issue,41,5
+1291,1868,Late Delivery,31,1
+1292,677,Refund,83,2
+1293,2235,Wrong Product,26,5
+1294,2079,Refund,84,4
+1295,574,Wrong Product,74,2
+1296,530,Payment Issue,13,4
+1297,1791,Late Delivery,62,5
+1298,3146,Wrong Product,51,4
+1299,1944,Payment Issue,31,1
+1300,702,Late Delivery,62,1
+1301,1162,Late Delivery,39,5
+1302,1815,Damaged Product,56,1
+1303,3684,Wrong Product,79,2
+1304,501,Refund,88,2
+1305,3006,Wrong Product,15,2
+1306,4707,Payment Issue,94,1
+1307,419,Refund,12,1
+1308,1459,Payment Issue,48,3
+1309,3297,Damaged Product,13,5
+1310,4116,Late Delivery,54,4
+1311,2170,Payment Issue,93,5
+1312,1897,Damaged Product,20,2
+1313,2792,Late Delivery,54,1
+1314,3663,Damaged Product,87,4
+1315,3478,Damaged Product,30,1
+1316,3988,Late Delivery,75,3
+1317,4212,Wrong Product,54,3
+1318,2782,Payment Issue,19,2
+1319,375,Wrong Product,10,2
+1320,1152,Refund,33,3
+1321,3845,Wrong Product,6,2
+1322,2810,Late Delivery,14,1
+1323,3863,Late Delivery,83,2
+1324,1281,Payment Issue,78,3
+1325,2641,Damaged Product,25,1
+1326,453,Damaged Product,47,3
+1327,4621,Late Delivery,94,5
+1328,4242,Late Delivery,9,2
+1329,4557,Late Delivery,15,3
+1330,1052,Wrong Product,71,1
+1331,1344,Damaged Product,72,3
+1332,1919,Wrong Product,60,2
+1333,4563,Payment Issue,85,3
+1334,1376,Damaged Product,50,5
+1335,865,Damaged Product,90,1
+1336,3354,Wrong Product,84,5
+1337,4856,Damaged Product,87,5
+1338,1068,Late Delivery,7,1
+1339,3333,Damaged Product,18,1
+1340,1989,Refund,58,1
+1341,939,Damaged Product,51,1
+1342,3138,Damaged Product,94,5
+1343,2449,Wrong Product,64,1
+1344,1651,Refund,26,2
+1345,3709,Payment Issue,66,4
+1346,1009,Refund,48,4
+1347,4557,Damaged Product,96,2
+1348,3520,Refund,70,1
+1349,2261,Refund,81,2
+1350,281,Late Delivery,61,4
+1351,2924,Refund,48,3
+1352,2879,Damaged Product,71,3
+1353,542,Damaged Product,45,1
+1354,1635,Damaged Product,73,2
+1355,3635,Late Delivery,40,1
+1356,1525,Payment Issue,65,2
+1357,3331,Damaged Product,60,5
+1358,1290,Wrong Product,11,4
+1359,1030,Wrong Product,33,1
+1360,3691,Wrong Product,3,3
+1361,4136,Wrong Product,79,1
+1362,4272,Damaged Product,48,3
+1363,3666,Wrong Product,18,1
+1364,1141,Damaged Product,26,1
+1365,4050,Late Delivery,78,3
+1366,726,Damaged Product,2,1
+1367,3336,Late Delivery,65,4
+1368,1862,Wrong Product,92,1
+1369,4458,Wrong Product,69,3
+1370,2739,Damaged Product,24,3
+1371,540,Damaged Product,47,5
+1372,3628,Late Delivery,7,2
+1373,1583,Late Delivery,94,1
+1374,1694,Damaged Product,37,5
+1375,2925,Payment Issue,1,2
+1376,3239,Payment Issue,20,4
+1377,1234,Wrong Product,94,5
+1378,1230,Payment Issue,29,5
+1379,4009,Refund,16,5
+1380,1160,Damaged Product,7,2
+1381,2525,Wrong Product,10,5
+1382,766,Wrong Product,25,2
+1383,1276,Payment Issue,52,2
+1384,855,Late Delivery,63,1
+1385,533,Refund,40,3
+1386,363,Damaged Product,29,1
+1387,2505,Payment Issue,48,3
+1388,2546,Payment Issue,81,1
+1389,3901,Payment Issue,57,4
+1390,1753,Damaged Product,16,3
+1391,1273,Payment Issue,94,2
+1392,428,Late Delivery,46,1
+1393,3462,Late Delivery,48,2
+1394,2280,Wrong Product,53,1
+1395,3469,Wrong Product,60,2
+1396,1146,Late Delivery,60,3
+1397,823,Payment Issue,32,4
+1398,4299,Damaged Product,61,1
+1399,4937,Refund,78,1
+1400,605,Wrong Product,30,4
+1401,3504,Late Delivery,23,4
+1402,4317,Refund,24,1
+1403,216,Damaged Product,9,3
+1404,2425,Payment Issue,80,3
+1405,875,Late Delivery,53,2
+1406,2452,Late Delivery,81,1
+1407,4525,Damaged Product,43,3
+1408,814,Damaged Product,75,3
+1409,1295,Late Delivery,70,1
+1410,1063,Wrong Product,42,2
+1411,1988,Late Delivery,75,4
+1412,215,Wrong Product,36,5
+1413,894,Late Delivery,54,4
+1414,4200,Payment Issue,12,5
+1415,846,Refund,68,2
+1416,2774,Late Delivery,24,4
+1417,2072,Wrong Product,75,1
+1418,1839,Refund,56,3
+1419,5000,Late Delivery,13,1
+1420,4210,Payment Issue,83,3
+1421,957,Refund,26,1
+1422,4159,Payment Issue,11,1
+1423,2011,Refund,45,4
+1424,3920,Wrong Product,88,2
+1425,877,Wrong Product,25,5
+1426,3842,Wrong Product,43,5
+1427,2802,Payment Issue,37,1
+1428,3677,Late Delivery,16,5
+1429,1864,Refund,68,5
+1430,8,Payment Issue,53,2
+1431,1529,Wrong Product,96,2
+1432,1424,Damaged Product,6,5
+1433,2045,Damaged Product,76,1
+1434,4910,Late Delivery,85,1
+1435,2142,Refund,3,1
+1436,2039,Damaged Product,39,1
+1437,4680,Damaged Product,92,5
+1438,3739,Late Delivery,82,3
+1439,1129,Damaged Product,64,3
+1440,1672,Damaged Product,13,1
+1441,2836,Payment Issue,21,2
+1442,565,Late Delivery,79,2
+1443,1168,Wrong Product,4,4
+1444,2094,Payment Issue,63,3
+1445,2809,Payment Issue,54,3
+1446,1749,Refund,26,5
+1447,1182,Refund,50,5
+1448,2819,Refund,77,2
+1449,1847,Payment Issue,46,4
+1450,4935,Payment Issue,11,2
+1451,1434,Damaged Product,62,1
+1452,3754,Refund,7,5
+1453,4238,Wrong Product,17,3
+1454,4537,Wrong Product,56,3
+1455,233,Wrong Product,33,5
+1456,836,Payment Issue,47,2
+1457,4874,Damaged Product,7,4
+1458,496,Damaged Product,52,3
+1459,4823,Payment Issue,37,4
+1460,3827,Payment Issue,76,3
+1461,677,Refund,7,5
+1462,3135,Late Delivery,80,4
+1463,1581,Wrong Product,79,2
+1464,2806,Payment Issue,14,1
+1465,197,Damaged Product,51,5
+1466,4939,Refund,28,3
+1467,2928,Late Delivery,22,1
+1468,2785,Late Delivery,3,3
+1469,3072,Damaged Product,71,5
+1470,4217,Damaged Product,31,1
+1471,2918,Refund,43,4
+1472,4911,Refund,49,2
+1473,1409,Wrong Product,94,4
+1474,485,Wrong Product,14,1
+1475,843,Wrong Product,89,5
+1476,2938,Damaged Product,13,2
+1477,4940,Damaged Product,8,3
+1478,3501,Refund,58,1
+1479,1170,Damaged Product,5,2
+1480,4722,Wrong Product,83,2
+1481,3830,Late Delivery,53,2
+1482,4781,Payment Issue,63,4
+1483,4415,Refund,21,2
+1484,2593,Payment Issue,26,2
+1485,927,Wrong Product,37,4
+1486,4271,Payment Issue,42,3
+1487,3852,Late Delivery,30,3
+1488,3539,Payment Issue,22,2
+1489,1556,Refund,30,1
+1490,1242,Damaged Product,92,4
+1491,2012,Wrong Product,86,2
+1492,2799,Wrong Product,15,2
+1493,1172,Damaged Product,94,5
+1494,4802,Wrong Product,27,4
+1495,3457,Refund,45,4
+1496,3772,Wrong Product,12,4
+1497,326,Refund,33,1
+1498,3662,Late Delivery,54,3
+1499,3272,Late Delivery,90,2
+1500,580,Refund,47,1
+1501,1196,Wrong Product,32,5
+1502,4768,Damaged Product,26,5
+1503,2294,Refund,53,2
+1504,1133,Damaged Product,61,4
+1505,1528,Refund,55,1
+1506,2671,Wrong Product,71,2
+1507,4441,Late Delivery,31,5
+1508,1953,Refund,77,4
+1509,1203,Payment Issue,87,3
+1510,3150,Wrong Product,74,1
+1511,4752,Wrong Product,45,5
+1512,778,Wrong Product,57,5
+1513,1129,Late Delivery,53,1
+1514,2995,Payment Issue,43,3
+1515,3289,Refund,5,2
+1516,256,Late Delivery,51,4
+1517,3070,Refund,26,3
+1518,3341,Damaged Product,60,1
+1519,3101,Refund,82,1
+1520,1597,Damaged Product,86,1
+1521,4487,Refund,47,3
+1522,3259,Late Delivery,46,3
+1523,4341,Late Delivery,26,4
+1524,326,Wrong Product,37,5
+1525,4140,Refund,36,1
+1526,4392,Refund,93,2
+1527,3122,Refund,88,1
+1528,340,Late Delivery,92,2
+1529,3978,Wrong Product,15,2
+1530,4830,Wrong Product,29,4
+1531,3094,Wrong Product,78,4
+1532,1035,Late Delivery,42,3
+1533,4469,Late Delivery,14,4
+1534,2481,Refund,45,3
+1535,4797,Damaged Product,66,3
+1536,4312,Late Delivery,76,4
+1537,3188,Payment Issue,21,3
+1538,268,Wrong Product,96,5
+1539,362,Refund,76,2
+1540,282,Wrong Product,92,3
+1541,4822,Refund,54,2
+1542,2386,Refund,60,1
+1543,2898,Damaged Product,36,1
+1544,1644,Refund,12,5
+1545,3429,Late Delivery,28,1
+1546,2517,Refund,50,3
+1547,3868,Refund,32,3
+1548,3509,Refund,3,4
+1549,4387,Refund,29,3
+1550,2689,Late Delivery,80,2
+1551,2314,Damaged Product,63,5
+1552,4579,Refund,69,5
+1553,2738,Damaged Product,62,2
+1554,4362,Payment Issue,36,1
+1555,3264,Refund,31,4
+1556,3293,Late Delivery,57,1
+1557,4761,Wrong Product,17,4
+1558,350,Payment Issue,81,5
+1559,4039,Late Delivery,68,5
+1560,3235,Late Delivery,87,3
+1561,4962,Damaged Product,77,4
+1562,3676,Payment Issue,54,1
+1563,2689,Wrong Product,67,5
+1564,915,Wrong Product,44,3
+1565,3898,Refund,54,1
+1566,4074,Damaged Product,67,1
+1567,3344,Damaged Product,44,3
+1568,3538,Wrong Product,45,5
+1569,2699,Refund,60,5
+1570,4336,Refund,3,5
+1571,565,Refund,10,2
+1572,2846,Refund,79,4
+1573,2402,Payment Issue,71,3
+1574,4701,Wrong Product,14,1
+1575,4524,Damaged Product,43,2
+1576,2853,Refund,15,5
+1577,969,Late Delivery,94,3
+1578,4322,Refund,42,3
+1579,3534,Wrong Product,83,1
+1580,222,Damaged Product,79,4
+1581,3133,Payment Issue,71,1
+1582,561,Late Delivery,8,3
+1583,1235,Wrong Product,73,2
+1584,4122,Refund,12,3
+1585,2993,Damaged Product,34,5
+1586,1689,Payment Issue,36,3
+1587,2055,Wrong Product,18,4
+1588,1766,Payment Issue,69,1
+1589,4294,Wrong Product,64,5
+1590,3219,Wrong Product,94,3
+1591,4458,Late Delivery,51,1
+1592,403,Wrong Product,93,5
+1593,648,Wrong Product,90,5
+1594,837,Damaged Product,72,1
+1595,2467,Refund,26,2
+1596,515,Wrong Product,50,3
+1597,3273,Payment Issue,36,4
+1598,452,Damaged Product,72,1
+1599,2303,Late Delivery,31,1
+1600,1716,Payment Issue,79,3
+1601,1682,Refund,14,3
+1602,710,Late Delivery,11,5
+1603,912,Damaged Product,9,3
+1604,1463,Wrong Product,49,1
+1605,3867,Late Delivery,22,4
+1606,3681,Refund,43,5
+1607,3221,Late Delivery,58,3
+1608,2419,Refund,6,2
+1609,4205,Late Delivery,3,1
+1610,1959,Refund,92,2
+1611,527,Damaged Product,39,5
+1612,3702,Payment Issue,64,5
+1613,1688,Refund,13,4
+1614,2579,Late Delivery,96,2
+1615,1684,Payment Issue,3,2
+1616,1485,Refund,50,2
+1617,2297,Refund,14,4
+1618,3497,Late Delivery,93,5
+1619,4968,Refund,89,1
+1620,1893,Late Delivery,80,4
+1621,3564,Payment Issue,59,3
+1622,2365,Wrong Product,84,3
+1623,4041,Wrong Product,3,4
+1624,4961,Refund,35,5
+1625,3611,Payment Issue,76,5
+1626,1079,Damaged Product,81,2
+1627,1069,Damaged Product,72,4
+1628,2409,Wrong Product,26,2
+1629,874,Damaged Product,3,4
+1630,763,Late Delivery,66,3
+1631,2490,Late Delivery,95,2
+1632,4806,Late Delivery,88,4
+1633,1492,Late Delivery,61,5
+1634,1337,Refund,41,5
+1635,695,Refund,66,2
+1636,2084,Wrong Product,46,2
+1637,4574,Late Delivery,11,1
+1638,2913,Wrong Product,40,1
+1639,2769,Late Delivery,39,2
+1640,712,Payment Issue,11,1
+1641,4181,Late Delivery,89,4
+1642,1178,Late Delivery,42,5
+1643,4519,Payment Issue,37,4
+1644,1103,Refund,80,2
+1645,786,Late Delivery,51,5
+1646,634,Wrong Product,56,1
+1647,2415,Payment Issue,31,1
+1648,3035,Refund,89,3
+1649,4036,Refund,62,4
+1650,2142,Late Delivery,44,1
+1651,1567,Refund,88,5
+1652,1706,Payment Issue,25,3
+1653,2223,Refund,84,1
+1654,1249,Damaged Product,5,4
+1655,15,Wrong Product,59,4
+1656,2724,Damaged Product,35,3
+1657,3130,Late Delivery,95,2
+1658,3518,Damaged Product,80,2
+1659,1850,Refund,46,4
+1660,37,Damaged Product,28,4
+1661,505,Damaged Product,90,5
+1662,500,Damaged Product,8,3
+1663,2387,Wrong Product,52,3
+1664,610,Refund,90,3
+1665,543,Late Delivery,13,5
+1666,2914,Damaged Product,86,5
+1667,1184,Refund,73,3
+1668,3154,Refund,10,4
+1669,3867,Wrong Product,14,1
+1670,3590,Wrong Product,94,5
+1671,370,Refund,21,3
+1672,2035,Refund,78,4
+1673,4118,Late Delivery,27,4
+1674,3597,Payment Issue,92,4
+1675,3731,Payment Issue,34,3
+1676,4506,Payment Issue,21,5
+1677,4476,Wrong Product,13,4
+1678,2839,Wrong Product,45,2
+1679,1713,Payment Issue,47,2
+1680,1901,Damaged Product,25,5
+1681,2545,Refund,43,2
+1682,436,Damaged Product,64,3
+1683,4708,Payment Issue,33,3
+1684,683,Refund,91,1
+1685,4765,Wrong Product,76,2
+1686,3516,Payment Issue,50,2
+1687,3248,Damaged Product,25,1
+1688,674,Damaged Product,38,5
+1689,547,Wrong Product,49,2
+1690,3620,Damaged Product,69,3
+1691,2471,Wrong Product,92,2
+1692,1825,Refund,19,4
+1693,746,Damaged Product,46,3
+1694,1779,Wrong Product,75,2
+1695,1492,Payment Issue,74,2
+1696,3648,Refund,27,3
+1697,1233,Payment Issue,31,1
+1698,1578,Late Delivery,65,4
+1699,3576,Wrong Product,48,1
+1700,503,Payment Issue,53,3
+1701,2408,Payment Issue,57,4
+1702,6,Payment Issue,38,4
+1703,4246,Late Delivery,52,1
+1704,4703,Refund,92,4
+1705,2203,Late Delivery,35,3
+1706,299,Late Delivery,64,1
+1707,4645,Wrong Product,14,2
+1708,4465,Payment Issue,20,5
+1709,3381,Refund,76,5
+1710,3949,Wrong Product,70,1
+1711,2162,Late Delivery,26,2
+1712,1231,Wrong Product,78,4
+1713,3491,Late Delivery,18,5
+1714,4949,Damaged Product,21,2
+1715,4215,Payment Issue,23,3
+1716,1652,Refund,30,2
+1717,2644,Late Delivery,24,2
+1718,1266,Wrong Product,73,2
+1719,4673,Refund,68,1
+1720,899,Payment Issue,95,3
+1721,3512,Refund,1,1
+1722,1407,Wrong Product,26,1
+1723,4908,Late Delivery,95,2
+1724,4823,Late Delivery,3,1
+1725,3392,Refund,91,5
+1726,2892,Late Delivery,46,2
+1727,2471,Payment Issue,12,4
+1728,874,Refund,8,3
+1729,3478,Late Delivery,80,3
+1730,870,Late Delivery,73,3
+1731,4490,Refund,96,2
+1732,2148,Damaged Product,70,1
+1733,836,Damaged Product,71,1
+1734,1796,Late Delivery,91,5
+1735,2094,Payment Issue,62,3
+1736,1985,Wrong Product,3,3
+1737,2570,Payment Issue,31,2
+1738,1141,Wrong Product,94,2
+1739,526,Late Delivery,34,5
+1740,2937,Late Delivery,72,4
+1741,4841,Payment Issue,14,3
+1742,1073,Payment Issue,68,3
+1743,2681,Payment Issue,11,1
+1744,858,Refund,96,5
+1745,1674,Late Delivery,77,2
+1746,4292,Wrong Product,55,4
+1747,109,Refund,58,5
+1748,3207,Late Delivery,14,4
+1749,4926,Payment Issue,22,4
+1750,1957,Wrong Product,73,5
+1751,4365,Refund,8,4
+1752,1849,Wrong Product,47,2
+1753,4407,Damaged Product,84,3
+1754,603,Damaged Product,37,4
+1755,475,Refund,61,2
+1756,965,Refund,66,2
+1757,4354,Damaged Product,52,4
+1758,2138,Late Delivery,8,5
+1759,1215,Wrong Product,64,2
+1760,1578,Wrong Product,65,2
+1761,2898,Payment Issue,29,2
+1762,3796,Refund,35,5
+1763,2059,Refund,19,2
+1764,554,Payment Issue,81,2
+1765,972,Wrong Product,75,5
+1766,1418,Late Delivery,33,1
+1767,3023,Payment Issue,19,4
+1768,2715,Late Delivery,17,1
+1769,876,Late Delivery,43,3
+1770,1409,Refund,92,4
+1771,3947,Payment Issue,34,4
+1772,39,Refund,35,4
+1773,3944,Refund,83,3
+1774,2338,Wrong Product,42,5
+1775,346,Refund,1,1
+1776,3286,Payment Issue,79,5
+1777,4552,Late Delivery,38,3
+1778,2081,Damaged Product,57,4
+1779,31,Refund,8,1
+1780,4901,Payment Issue,57,1
+1781,3450,Late Delivery,8,2
+1782,4856,Refund,53,4
+1783,4449,Wrong Product,45,5
+1784,2385,Wrong Product,10,5
+1785,2023,Payment Issue,88,5
+1786,458,Late Delivery,58,5
+1787,112,Refund,74,3
+1788,2791,Late Delivery,15,4
+1789,1785,Payment Issue,83,2
+1790,3499,Payment Issue,13,4
+1791,4533,Late Delivery,35,1
+1792,26,Late Delivery,77,1
+1793,780,Late Delivery,19,5
+1794,3479,Refund,51,3
+1795,4758,Wrong Product,8,2
+1796,4235,Wrong Product,18,3
+1797,2300,Damaged Product,4,5
+1798,4965,Late Delivery,22,2
+1799,2129,Refund,14,2
+1800,1111,Wrong Product,21,5
+1801,48,Payment Issue,49,1
+1802,652,Damaged Product,94,1
+1803,1592,Late Delivery,17,5
+1804,2912,Wrong Product,40,2
+1805,1237,Late Delivery,63,5
+1806,368,Refund,41,3
+1807,1368,Refund,67,5
+1808,4841,Wrong Product,66,4
+1809,1536,Payment Issue,28,4
+1810,3120,Payment Issue,84,5
+1811,2624,Late Delivery,2,2
+1812,836,Refund,68,1
+1813,4949,Late Delivery,14,2
+1814,4292,Payment Issue,74,1
+1815,2464,Payment Issue,72,4
+1816,2284,Payment Issue,75,2
+1817,3643,Late Delivery,29,4
+1818,1197,Late Delivery,27,2
+1819,1117,Wrong Product,59,2
+1820,120,Wrong Product,28,1
+1821,3880,Refund,40,1
+1822,4304,Payment Issue,66,4
+1823,2966,Refund,21,4
+1824,2697,Refund,4,4
+1825,2141,Refund,83,5
+1826,4681,Wrong Product,88,2
+1827,3428,Refund,72,3
+1828,1627,Refund,84,1
+1829,2563,Payment Issue,95,5
+1830,2363,Late Delivery,8,3
+1831,2007,Payment Issue,10,1
+1832,1910,Late Delivery,71,4
+1833,4167,Wrong Product,46,5
+1834,4642,Wrong Product,37,1
+1835,2217,Payment Issue,88,4
+1836,927,Damaged Product,11,5
+1837,4935,Late Delivery,9,3
+1838,91,Payment Issue,12,5
+1839,1932,Payment Issue,59,5
+1840,1880,Wrong Product,90,4
+1841,2101,Refund,67,5
+1842,2516,Payment Issue,16,5
+1843,1758,Refund,33,1
+1844,1330,Late Delivery,58,5
+1845,4587,Damaged Product,66,4
+1846,2616,Refund,28,5
+1847,3237,Wrong Product,13,5
+1848,3705,Refund,76,2
+1849,2254,Damaged Product,72,2
+1850,4479,Wrong Product,63,2
+1851,3169,Wrong Product,11,5
+1852,4562,Late Delivery,7,3
+1853,3560,Refund,55,5
+1854,4594,Damaged Product,73,4
+1855,2406,Late Delivery,32,1
+1856,3184,Damaged Product,65,5
+1857,1405,Late Delivery,19,1
+1858,39,Late Delivery,59,1
+1859,1103,Payment Issue,56,3
+1860,3684,Payment Issue,57,5
+1861,1373,Payment Issue,75,3
+1862,4602,Damaged Product,52,2
+1863,2856,Wrong Product,76,5
+1864,2224,Damaged Product,59,5
+1865,3133,Damaged Product,48,1
+1866,3184,Refund,85,5
+1867,1567,Late Delivery,30,3
+1868,2395,Wrong Product,93,4
+1869,4834,Refund,5,1
+1870,4336,Wrong Product,29,4
+1871,2154,Wrong Product,58,1
+1872,3800,Wrong Product,80,5
+1873,1240,Refund,14,3
+1874,4270,Late Delivery,66,4
+1875,2249,Damaged Product,70,5
+1876,636,Damaged Product,83,3
+1877,4097,Payment Issue,26,3
+1878,607,Late Delivery,63,1
+1879,3227,Payment Issue,29,1
+1880,723,Wrong Product,60,3
+1881,824,Wrong Product,83,5
+1882,3076,Payment Issue,69,3
+1883,818,Wrong Product,69,3
+1884,3043,Payment Issue,72,2
+1885,4639,Damaged Product,87,2
+1886,2367,Payment Issue,36,4
+1887,112,Late Delivery,71,2
+1888,4387,Payment Issue,1,5
+1889,3522,Refund,1,4
+1890,2403,Wrong Product,84,1
+1891,242,Refund,94,5
+1892,1686,Wrong Product,31,4
+1893,1973,Refund,13,3
+1894,4941,Wrong Product,40,1
+1895,2438,Damaged Product,83,3
+1896,3315,Refund,42,2
+1897,1197,Late Delivery,62,1
+1898,3281,Damaged Product,44,5
+1899,2871,Payment Issue,54,5
+1900,3863,Refund,35,2
+1901,3747,Damaged Product,63,3
+1902,2399,Payment Issue,6,3
+1903,2233,Damaged Product,87,4
+1904,587,Damaged Product,78,3
+1905,3950,Damaged Product,27,2
+1906,4998,Refund,3,1
+1907,2410,Late Delivery,75,4
+1908,4989,Late Delivery,13,2
+1909,2181,Late Delivery,2,2
+1910,3549,Late Delivery,47,5
+1911,534,Wrong Product,34,4
+1912,3973,Damaged Product,2,2
+1913,2687,Damaged Product,87,2
+1914,4968,Damaged Product,94,2
+1915,1689,Payment Issue,71,5
+1916,3,Late Delivery,39,4
+1917,430,Payment Issue,9,4
+1918,3212,Late Delivery,2,3
+1919,2679,Refund,58,4
+1920,3410,Payment Issue,89,3
+1921,1502,Late Delivery,90,1
+1922,4100,Wrong Product,28,2
+1923,391,Wrong Product,23,3
+1924,3451,Wrong Product,22,1
+1925,4591,Payment Issue,60,4
+1926,400,Refund,90,1
+1927,1275,Payment Issue,52,4
+1928,3452,Refund,66,3
+1929,3629,Damaged Product,94,2
+1930,4398,Refund,19,3
+1931,2813,Wrong Product,17,5
+1932,3438,Payment Issue,93,4
+1933,2041,Damaged Product,28,5
+1934,2401,Payment Issue,18,2
+1935,2130,Damaged Product,87,5
+1936,3334,Late Delivery,18,5
+1937,3943,Refund,32,5
+1938,4022,Late Delivery,26,2
+1939,1124,Refund,90,4
+1940,3497,Late Delivery,20,3
+1941,3799,Refund,60,5
+1942,1396,Late Delivery,20,1
+1943,4243,Payment Issue,9,5
+1944,2954,Damaged Product,58,1
+1945,4454,Late Delivery,94,2
+1946,4041,Refund,77,1
+1947,4691,Wrong Product,26,2
+1948,3821,Damaged Product,35,2
+1949,2226,Refund,48,2
+1950,4316,Wrong Product,66,5
+1951,656,Late Delivery,58,5
+1952,381,Late Delivery,53,2
+1953,2979,Late Delivery,84,2
+1954,684,Late Delivery,53,5
+1955,2944,Late Delivery,69,5
+1956,307,Payment Issue,67,3
+1957,1052,Wrong Product,93,5
+1958,2495,Refund,67,4
+1959,172,Late Delivery,17,5
+1960,116,Late Delivery,42,2
+1961,1619,Wrong Product,80,1
+1962,812,Wrong Product,53,4
+1963,2106,Wrong Product,85,3
+1964,2445,Payment Issue,6,2
+1965,2009,Payment Issue,10,5
+1966,4646,Wrong Product,47,3
+1967,1124,Late Delivery,23,5
+1968,4165,Damaged Product,65,2
+1969,1924,Payment Issue,51,4
+1970,69,Payment Issue,52,3
+1971,4737,Damaged Product,95,5
+1972,1029,Damaged Product,56,2
+1973,1491,Damaged Product,42,1
+1974,4231,Damaged Product,60,2
+1975,3574,Late Delivery,47,2
+1976,4102,Payment Issue,90,3
+1977,4661,Payment Issue,62,5
+1978,4118,Payment Issue,51,3
+1979,4279,Damaged Product,39,5
+1980,4654,Payment Issue,82,2
+1981,828,Wrong Product,83,2
+1982,3277,Payment Issue,24,5
+1983,367,Damaged Product,81,1
+1984,1700,Payment Issue,46,2
+1985,820,Late Delivery,21,1
+1986,4544,Wrong Product,63,2
+1987,3936,Damaged Product,86,3
+1988,1498,Refund,16,1
+1989,3387,Wrong Product,68,3
+1990,2093,Payment Issue,7,1
+1991,4506,Damaged Product,1,1
+1992,124,Payment Issue,29,1
+1993,3749,Wrong Product,89,3
+1994,1695,Wrong Product,46,3
+1995,892,Late Delivery,28,3
+1996,4088,Late Delivery,69,1
+1997,513,Payment Issue,87,2
+1998,2779,Damaged Product,29,4
+1999,1707,Payment Issue,9,2
+2000,4842,Payment Issue,86,2
+2001,6,Damaged Product,5,4
+2002,1557,Refund,62,2
+2003,22,Refund,51,3
+2004,89,Refund,96,1
+2005,4641,Damaged Product,74,4
+2006,4614,Wrong Product,91,4
+2007,419,Wrong Product,1,1
+2008,3551,Payment Issue,41,1
+2009,2487,Refund,32,5
+2010,1650,Damaged Product,29,1
+2011,4637,Wrong Product,8,4
+2012,2972,Payment Issue,84,4
+2013,4435,Payment Issue,80,1
+2014,4928,Wrong Product,24,4
+2015,1864,Payment Issue,73,1
+2016,1726,Refund,49,3
+2017,2088,Wrong Product,41,5
+2018,1841,Wrong Product,12,4
+2019,3930,Damaged Product,13,1
+2020,247,Payment Issue,89,4
+2021,683,Payment Issue,26,1
+2022,953,Wrong Product,70,1
+2023,4875,Late Delivery,58,2
+2024,116,Late Delivery,43,5
+2025,2616,Wrong Product,78,5
+2026,2890,Wrong Product,47,1
+2027,2808,Wrong Product,17,4
+2028,859,Wrong Product,6,1
+2029,2716,Wrong Product,85,1
+2030,2400,Late Delivery,81,1
+2031,4942,Late Delivery,75,1
+2032,4309,Wrong Product,33,3
+2033,4326,Late Delivery,36,5
+2034,1020,Refund,68,5
+2035,4304,Refund,35,4
+2036,1541,Payment Issue,20,5
+2037,3012,Wrong Product,68,1
+2038,1754,Wrong Product,58,5
+2039,3496,Payment Issue,12,2
+2040,1340,Wrong Product,9,3
+2041,1411,Refund,89,4
+2042,2375,Damaged Product,63,5
+2043,3853,Payment Issue,65,3
+2044,272,Refund,56,5
+2045,241,Damaged Product,36,4
+2046,1932,Damaged Product,82,2
+2047,3126,Payment Issue,83,1
+2048,4397,Wrong Product,46,3
+2049,1650,Late Delivery,32,5
+2050,3693,Payment Issue,41,5
+2051,3068,Refund,59,4
+2052,1152,Payment Issue,58,5
+2053,913,Payment Issue,16,2
+2054,4099,Payment Issue,89,1
+2055,1588,Late Delivery,45,2
+2056,3361,Wrong Product,94,3
+2057,1949,Refund,79,4
+2058,1364,Refund,40,1
+2059,2369,Refund,79,5
+2060,4327,Refund,14,1
+2061,3741,Late Delivery,45,1
+2062,3511,Refund,31,1
+2063,815,Payment Issue,44,2
+2064,3633,Payment Issue,28,4
+2065,4824,Refund,58,4
+2066,4668,Refund,59,1
+2067,4525,Damaged Product,32,2
+2068,2521,Late Delivery,54,1
+2069,67,Payment Issue,63,3
+2070,1999,Damaged Product,89,4
+2071,2049,Wrong Product,47,4
+2072,305,Payment Issue,11,4
+2073,2035,Damaged Product,87,1
+2074,1412,Late Delivery,54,1
+2075,4578,Wrong Product,77,3
+2076,2605,Refund,48,2
+2077,1655,Payment Issue,69,5
+2078,3500,Damaged Product,81,4
+2079,3918,Late Delivery,88,2
+2080,123,Refund,21,4
+2081,561,Late Delivery,39,1
+2082,140,Late Delivery,70,3
+2083,2449,Late Delivery,36,5
+2084,151,Payment Issue,3,5
+2085,1131,Late Delivery,14,2
+2086,2992,Damaged Product,72,5
+2087,1867,Payment Issue,7,1
+2088,4203,Payment Issue,78,2
+2089,155,Late Delivery,37,4
+2090,178,Payment Issue,79,1
+2091,4506,Late Delivery,74,2
+2092,1100,Payment Issue,30,1
+2093,3575,Wrong Product,73,2
+2094,3845,Late Delivery,47,3
+2095,2956,Wrong Product,44,5
+2096,4348,Late Delivery,30,3
+2097,3427,Late Delivery,17,1
+2098,2604,Late Delivery,87,5
+2099,1724,Late Delivery,83,5
+2100,654,Late Delivery,27,2
+2101,2937,Payment Issue,28,4
+2102,4210,Wrong Product,8,3
+2103,3853,Wrong Product,84,5
+2104,1170,Late Delivery,82,2
+2105,2388,Damaged Product,77,2
+2106,9,Refund,51,3
+2107,1673,Wrong Product,86,5
+2108,2673,Refund,44,1
+2109,3984,Damaged Product,36,5
+2110,1506,Late Delivery,92,4
+2111,1470,Wrong Product,20,1
+2112,3137,Damaged Product,70,2
+2113,3860,Wrong Product,58,2
+2114,2956,Refund,20,1
+2115,926,Damaged Product,83,4
+2116,1850,Damaged Product,6,2
+2117,2852,Refund,55,1
+2118,1432,Payment Issue,63,3
+2119,2661,Payment Issue,71,2
+2120,2981,Payment Issue,91,1
+2121,493,Late Delivery,70,5
+2122,466,Refund,84,5
+2123,4529,Payment Issue,41,5
+2124,541,Payment Issue,51,4
+2125,3185,Wrong Product,42,4
+2126,4191,Wrong Product,76,3
+2127,1894,Refund,88,2
+2128,251,Refund,26,3
+2129,4210,Refund,83,2
+2130,3898,Damaged Product,25,5
+2131,4190,Damaged Product,55,2
+2132,2587,Payment Issue,7,1
+2133,2457,Damaged Product,52,1
+2134,2046,Wrong Product,78,1
+2135,36,Late Delivery,57,5
+2136,719,Payment Issue,77,4
+2137,2133,Wrong Product,31,1
+2138,2015,Late Delivery,76,3
+2139,621,Damaged Product,71,1
+2140,632,Refund,85,3
+2141,1364,Payment Issue,24,4
+2142,4106,Payment Issue,86,3
+2143,1425,Payment Issue,13,4
+2144,2302,Wrong Product,67,4
+2145,4462,Refund,84,5
+2146,1626,Late Delivery,40,5
+2147,2774,Payment Issue,11,2
+2148,3712,Damaged Product,33,1
+2149,4754,Refund,88,1
+2150,2907,Refund,54,5
+2151,4836,Late Delivery,56,3
+2152,81,Refund,52,3
+2153,3474,Payment Issue,87,3
+2154,1012,Payment Issue,78,3
+2155,4456,Damaged Product,41,1
+2156,244,Late Delivery,80,3
+2157,4546,Late Delivery,13,2
+2158,2870,Wrong Product,5,4
+2159,3861,Payment Issue,76,2
+2160,4015,Refund,1,4
+2161,2399,Wrong Product,21,2
+2162,4446,Payment Issue,36,4
+2163,3798,Payment Issue,74,5
+2164,1134,Wrong Product,54,5
+2165,3549,Refund,27,2
+2166,1284,Payment Issue,49,1
+2167,4809,Wrong Product,46,1
+2168,4342,Late Delivery,45,4
+2169,3513,Late Delivery,55,5
+2170,3398,Payment Issue,85,4
+2171,1167,Payment Issue,94,5
+2172,1517,Refund,90,2
+2173,4703,Damaged Product,71,4
+2174,553,Refund,30,3
+2175,4867,Refund,53,5
+2176,3841,Damaged Product,58,1
+2177,3869,Late Delivery,58,1
+2178,275,Late Delivery,28,3
+2179,4691,Damaged Product,14,4
+2180,2732,Damaged Product,31,4
+2181,673,Refund,70,3
+2182,1741,Refund,19,2
+2183,1482,Late Delivery,53,4
+2184,4227,Damaged Product,23,1
+2185,4940,Late Delivery,86,4
+2186,4793,Payment Issue,47,5
+2187,1720,Payment Issue,2,4
+2188,1634,Damaged Product,1,4
+2189,584,Wrong Product,14,4
+2190,1617,Payment Issue,35,5
+2191,1505,Refund,18,4
+2192,4486,Wrong Product,39,1
+2193,4337,Damaged Product,19,4
+2194,4454,Damaged Product,35,5
+2195,4762,Payment Issue,14,2
+2196,3679,Payment Issue,34,5
+2197,364,Wrong Product,57,4
+2198,2157,Late Delivery,27,2
+2199,1051,Payment Issue,46,2
+2200,3521,Damaged Product,18,2
+2201,1397,Payment Issue,68,3
+2202,2108,Wrong Product,67,5
+2203,2918,Wrong Product,30,3
+2204,2651,Damaged Product,82,1
+2205,4070,Late Delivery,36,4
+2206,1003,Payment Issue,77,1
+2207,2726,Refund,52,5
+2208,612,Refund,61,3
+2209,3822,Refund,19,4
+2210,1440,Damaged Product,10,5
+2211,3435,Wrong Product,44,2
+2212,1595,Damaged Product,88,4
+2213,3879,Wrong Product,76,4
+2214,2647,Payment Issue,77,3
+2215,772,Late Delivery,33,3
+2216,3616,Refund,73,1
+2217,1008,Damaged Product,94,3
+2218,4317,Late Delivery,80,3
+2219,4976,Wrong Product,81,1
+2220,3012,Late Delivery,73,3
+2221,1040,Refund,82,1
+2222,2314,Damaged Product,81,4
+2223,4924,Payment Issue,90,3
+2224,3095,Wrong Product,78,3
+2225,513,Payment Issue,79,1
+2226,3704,Payment Issue,19,1
+2227,3191,Damaged Product,52,4
+2228,2991,Payment Issue,48,1
+2229,230,Payment Issue,27,5
+2230,600,Payment Issue,4,3
+2231,1725,Payment Issue,37,2
+2232,457,Payment Issue,62,2
+2233,2622,Damaged Product,11,5
+2234,3889,Damaged Product,29,4
+2235,633,Wrong Product,60,5
+2236,1198,Wrong Product,23,4
+2237,4179,Wrong Product,72,5
+2238,4937,Late Delivery,86,2
+2239,3837,Late Delivery,3,1
+2240,657,Damaged Product,94,3
+2241,1253,Late Delivery,96,3
+2242,14,Late Delivery,30,3
+2243,3427,Wrong Product,37,3
+2244,4723,Late Delivery,51,4
+2245,683,Refund,69,2
+2246,3128,Wrong Product,50,2
+2247,2271,Late Delivery,35,5
+2248,2151,Late Delivery,83,4
+2249,3972,Payment Issue,33,4
+2250,3820,Payment Issue,45,3
+2251,3386,Wrong Product,71,1
+2252,763,Wrong Product,49,4
+2253,3564,Payment Issue,41,3
+2254,1187,Wrong Product,15,5
+2255,2819,Late Delivery,85,3
+2256,2542,Refund,4,4
+2257,3144,Payment Issue,8,5
+2258,3881,Damaged Product,6,1
+2259,3441,Wrong Product,56,4
+2260,1517,Damaged Product,95,1
+2261,854,Wrong Product,73,4
+2262,4744,Late Delivery,54,1
+2263,912,Refund,4,3
+2264,486,Wrong Product,32,5
+2265,1506,Refund,1,5
+2266,2931,Damaged Product,78,2
+2267,3110,Payment Issue,43,3
+2268,410,Late Delivery,85,4
+2269,3780,Payment Issue,25,3
+2270,1688,Wrong Product,13,3
+2271,2992,Late Delivery,7,1
+2272,4397,Refund,28,3
+2273,1888,Payment Issue,18,2
+2274,3272,Wrong Product,18,3
+2275,4082,Payment Issue,28,4
+2276,91,Wrong Product,37,1
+2277,1030,Late Delivery,79,2
+2278,1279,Damaged Product,19,3
+2279,4117,Wrong Product,79,5
+2280,1957,Payment Issue,9,4
+2281,4203,Payment Issue,74,1
+2282,2515,Damaged Product,79,3
+2283,2452,Payment Issue,7,5
+2284,3243,Refund,69,5
+2285,4715,Refund,1,5
+2286,176,Wrong Product,23,5
+2287,3962,Wrong Product,12,4
+2288,2251,Wrong Product,88,4
+2289,3355,Damaged Product,68,3
+2290,3998,Late Delivery,91,4
+2291,4161,Late Delivery,94,3
+2292,3016,Late Delivery,22,1
+2293,2392,Late Delivery,43,2
+2294,1447,Refund,70,2
+2295,3896,Payment Issue,84,4
+2296,3172,Payment Issue,37,2
+2297,3948,Damaged Product,16,1
+2298,4495,Payment Issue,3,5
+2299,2291,Payment Issue,14,5
+2300,2782,Refund,75,1
+2301,1163,Wrong Product,63,4
+2302,4637,Damaged Product,48,5
+2303,1165,Damaged Product,13,5
+2304,932,Damaged Product,61,2
+2305,2092,Payment Issue,28,4
+2306,987,Payment Issue,7,5
+2307,1158,Wrong Product,68,4
+2308,3996,Damaged Product,18,4
+2309,1873,Damaged Product,7,1
+2310,3428,Late Delivery,77,1
+2311,784,Late Delivery,43,3
+2312,2398,Late Delivery,17,3
+2313,3096,Damaged Product,76,1
+2314,231,Refund,64,1
+2315,3477,Late Delivery,59,5
+2316,2161,Damaged Product,40,4
+2317,1544,Payment Issue,55,2
+2318,1232,Damaged Product,77,5
+2319,1682,Damaged Product,54,5
+2320,4751,Payment Issue,34,5
+2321,1985,Refund,5,3
+2322,4987,Refund,14,4
+2323,2368,Wrong Product,40,1
+2324,1991,Refund,6,5
+2325,372,Wrong Product,19,1
+2326,4006,Late Delivery,64,5
+2327,3124,Damaged Product,8,1
+2328,2967,Payment Issue,6,2
+2329,2318,Damaged Product,96,3
+2330,4945,Refund,5,1
+2331,258,Late Delivery,87,4
+2332,2840,Refund,77,1
+2333,3877,Refund,30,1
+2334,3172,Late Delivery,37,3
+2335,448,Damaged Product,83,1
+2336,1758,Late Delivery,53,3
+2337,62,Wrong Product,4,5
+2338,4265,Payment Issue,62,5
+2339,3804,Payment Issue,15,5
+2340,763,Payment Issue,96,1
+2341,2286,Payment Issue,77,2
+2342,2856,Damaged Product,49,3
+2343,637,Damaged Product,34,5
+2344,115,Late Delivery,69,1
+2345,3363,Late Delivery,28,2
+2346,2741,Refund,9,1
+2347,3531,Damaged Product,71,5
+2348,1686,Wrong Product,58,5
+2349,4037,Late Delivery,84,1
+2350,3322,Payment Issue,31,2
+2351,595,Wrong Product,1,5
+2352,1823,Wrong Product,17,5
+2353,2974,Wrong Product,88,3
+2354,2497,Payment Issue,14,4
+2355,962,Late Delivery,44,2
+2356,285,Payment Issue,22,2
+2357,1819,Late Delivery,51,3
+2358,2874,Refund,17,3
+2359,4917,Payment Issue,2,1
+2360,2852,Late Delivery,85,1
+2361,1889,Wrong Product,65,4
+2362,4976,Refund,57,4
+2363,26,Wrong Product,3,3
+2364,1798,Late Delivery,47,3
+2365,2391,Late Delivery,20,3
+2366,1106,Wrong Product,2,2
+2367,1897,Late Delivery,13,3
+2368,1282,Wrong Product,45,2
+2369,717,Payment Issue,14,2
+2370,1351,Late Delivery,93,5
+2371,931,Damaged Product,14,2
+2372,2971,Damaged Product,24,2
+2373,1140,Refund,11,5
+2374,4296,Damaged Product,73,3
+2375,2248,Damaged Product,51,3
+2376,3977,Damaged Product,75,5
+2377,4441,Damaged Product,40,3
+2378,3903,Late Delivery,77,5
+2379,3082,Late Delivery,76,1
+2380,47,Refund,73,3
+2381,3101,Late Delivery,77,4
+2382,4080,Payment Issue,25,5
+2383,717,Damaged Product,62,2
+2384,2136,Wrong Product,74,4
+2385,1784,Late Delivery,15,5
+2386,4740,Late Delivery,65,3
+2387,2901,Damaged Product,36,2
+2388,1726,Damaged Product,24,3
+2389,3587,Wrong Product,71,4
+2390,1823,Late Delivery,57,4
+2391,1172,Refund,20,5
+2392,2797,Late Delivery,19,3
+2393,2465,Late Delivery,93,1
+2394,3555,Payment Issue,46,1
+2395,4484,Payment Issue,53,4
+2396,524,Damaged Product,56,3
+2397,806,Damaged Product,92,4
+2398,1071,Payment Issue,55,3
+2399,4863,Wrong Product,93,1
+2400,433,Wrong Product,79,5
+2401,2980,Payment Issue,31,5
+2402,2942,Late Delivery,76,5
+2403,4427,Payment Issue,75,2
+2404,3706,Refund,9,1
+2405,516,Wrong Product,12,5
+2406,2472,Refund,78,2
+2407,4792,Payment Issue,34,1
+2408,1854,Refund,1,2
+2409,530,Damaged Product,90,3
+2410,3241,Damaged Product,22,4
+2411,2327,Wrong Product,71,2
+2412,983,Payment Issue,95,4
+2413,2852,Wrong Product,79,1
+2414,4539,Payment Issue,76,1
+2415,2471,Late Delivery,79,3
+2416,4035,Wrong Product,54,3
+2417,2285,Late Delivery,17,4
+2418,4197,Payment Issue,44,4
+2419,4300,Damaged Product,14,2
+2420,1990,Payment Issue,65,2
+2421,1529,Payment Issue,33,1
+2422,68,Refund,55,2
+2423,247,Refund,1,5
+2424,1752,Refund,90,4
+2425,1666,Payment Issue,47,1
+2426,4273,Payment Issue,40,3
+2427,4579,Payment Issue,45,4
+2428,4608,Wrong Product,64,2
+2429,573,Damaged Product,14,2
+2430,223,Damaged Product,54,5
+2431,2989,Late Delivery,87,4
+2432,3782,Payment Issue,16,5
+2433,2816,Refund,86,4
+2434,1519,Refund,8,2
+2435,2757,Wrong Product,74,5
+2436,3821,Payment Issue,73,3
+2437,339,Damaged Product,34,2
+2438,4806,Damaged Product,76,4
+2439,1762,Late Delivery,25,4
+2440,2377,Wrong Product,11,4
+2441,1617,Late Delivery,74,3
+2442,1633,Payment Issue,23,5
+2443,833,Damaged Product,75,1
+2444,1374,Wrong Product,72,2
+2445,331,Wrong Product,96,4
+2446,4504,Refund,54,1
+2447,4366,Payment Issue,82,5
+2448,3587,Refund,41,2
+2449,573,Late Delivery,17,4
+2450,4925,Refund,72,2
+2451,2809,Refund,6,1
+2452,2898,Late Delivery,14,1
+2453,2924,Late Delivery,8,5
+2454,3536,Payment Issue,21,1
+2455,1534,Wrong Product,71,3
+2456,4027,Refund,96,3
+2457,1953,Payment Issue,61,4
+2458,4078,Refund,76,4
+2459,80,Wrong Product,74,3
+2460,1196,Wrong Product,70,3
+2461,4837,Refund,71,5
+2462,3385,Payment Issue,9,5
+2463,2871,Refund,43,2
+2464,1206,Wrong Product,78,5
+2465,3016,Wrong Product,51,2
+2466,2506,Payment Issue,39,4
+2467,2216,Late Delivery,75,4
+2468,478,Payment Issue,84,4
+2469,1627,Refund,89,5
+2470,4660,Wrong Product,29,3
+2471,2562,Payment Issue,15,3
+2472,3021,Refund,27,4
+2473,3737,Wrong Product,94,5
+2474,254,Refund,46,5
+2475,3277,Refund,92,5
+2476,1455,Refund,36,5
+2477,243,Payment Issue,20,2
+2478,4137,Wrong Product,66,1
+2479,1568,Refund,8,5
+2480,519,Wrong Product,67,2
+2481,3803,Refund,12,2
+2482,404,Payment Issue,37,2
+2483,695,Refund,65,1
+2484,835,Refund,79,2
+2485,4779,Wrong Product,15,4
+2486,113,Late Delivery,86,1
+2487,4271,Payment Issue,92,4
+2488,3952,Payment Issue,83,1
+2489,3482,Payment Issue,85,4
+2490,832,Wrong Product,77,5
+2491,3200,Damaged Product,10,2
+2492,688,Late Delivery,2,2
+2493,1975,Wrong Product,56,3
+2494,4049,Wrong Product,20,4
+2495,4925,Payment Issue,32,5
+2496,13,Payment Issue,79,5
+2497,3378,Payment Issue,58,3
+2498,973,Late Delivery,73,4
+2499,1029,Late Delivery,47,5
+2500,2570,Payment Issue,1,2
+2501,1034,Refund,59,3
+2502,4470,Late Delivery,67,1
+2503,1235,Wrong Product,7,2
+2504,4349,Refund,57,4
+2505,3471,Refund,59,2
+2506,3842,Payment Issue,93,4
+2507,1820,Payment Issue,50,5
+2508,4506,Wrong Product,47,4
+2509,2250,Late Delivery,86,5
+2510,4036,Late Delivery,85,1
+2511,1852,Payment Issue,48,5
+2512,2926,Payment Issue,84,2
+2513,2755,Refund,30,1
+2514,2356,Late Delivery,70,2
+2515,2664,Refund,41,3
+2516,2352,Payment Issue,30,2
+2517,3096,Wrong Product,81,1
+2518,273,Damaged Product,63,3
+2519,4371,Payment Issue,57,1
+2520,66,Refund,61,1
+2521,1783,Wrong Product,36,2
+2522,2812,Wrong Product,14,2
+2523,2634,Refund,66,1
+2524,682,Late Delivery,9,2
+2525,3439,Late Delivery,35,3
+2526,681,Payment Issue,73,1
+2527,678,Refund,12,4
+2528,2673,Wrong Product,58,2
+2529,2063,Wrong Product,52,3
+2530,3112,Damaged Product,62,2
+2531,2918,Payment Issue,32,4
+2532,2108,Wrong Product,29,1
+2533,1857,Late Delivery,72,1
+2534,1291,Wrong Product,83,5
+2535,868,Wrong Product,10,5
+2536,4466,Refund,24,2
+2537,4461,Wrong Product,96,3
+2538,3941,Damaged Product,9,2
+2539,3045,Late Delivery,79,4
+2540,3589,Damaged Product,48,3
+2541,567,Payment Issue,9,5
+2542,1047,Payment Issue,2,1
+2543,3782,Payment Issue,18,2
+2544,1061,Damaged Product,54,4
+2545,4308,Damaged Product,52,1
+2546,3240,Wrong Product,52,4
+2547,1984,Refund,14,1
+2548,1501,Wrong Product,2,2
+2549,2130,Late Delivery,87,5
+2550,370,Damaged Product,69,3
+2551,4555,Late Delivery,71,4
+2552,2075,Refund,64,2
+2553,728,Refund,54,4
+2554,1927,Damaged Product,43,4
+2555,1950,Late Delivery,71,2
+2556,1560,Wrong Product,8,1
+2557,96,Late Delivery,71,2
+2558,1747,Late Delivery,80,4
+2559,1154,Payment Issue,8,3
+2560,3158,Late Delivery,22,3
+2561,1651,Payment Issue,3,4
+2562,2447,Refund,50,1
+2563,204,Payment Issue,88,4
+2564,513,Damaged Product,54,1
+2565,3701,Late Delivery,27,5
+2566,1458,Wrong Product,19,4
+2567,2500,Wrong Product,77,3
+2568,4337,Payment Issue,72,4
+2569,470,Wrong Product,87,5
+2570,1618,Late Delivery,19,4
+2571,1248,Wrong Product,70,1
+2572,1397,Wrong Product,5,2
+2573,4411,Refund,15,5
+2574,2217,Payment Issue,60,3
+2575,414,Damaged Product,22,5
+2576,3501,Wrong Product,30,2
+2577,2388,Refund,44,2
+2578,4826,Refund,83,4
+2579,30,Late Delivery,20,1
+2580,3757,Wrong Product,21,2
+2581,2285,Wrong Product,89,1
+2582,3088,Refund,35,5
+2583,682,Damaged Product,33,2
+2584,2730,Refund,42,2
+2585,3183,Wrong Product,84,2
+2586,4721,Refund,23,5
+2587,2508,Payment Issue,30,5
+2588,3036,Refund,31,1
+2589,3476,Payment Issue,41,5
+2590,2928,Damaged Product,57,4
+2591,3127,Refund,38,1
+2592,2979,Payment Issue,57,5
+2593,521,Payment Issue,1,4
+2594,3242,Wrong Product,9,2
+2595,292,Damaged Product,18,2
+2596,3764,Damaged Product,90,3
+2597,2690,Late Delivery,36,5
+2598,3227,Payment Issue,78,5
+2599,1509,Damaged Product,12,5
+2600,4888,Refund,35,3
+2601,13,Wrong Product,89,4
+2602,2529,Damaged Product,6,3
+2603,4303,Payment Issue,28,5
+2604,4473,Wrong Product,78,4
+2605,3047,Damaged Product,4,2
+2606,1822,Wrong Product,30,5
+2607,4231,Payment Issue,50,1
+2608,1501,Wrong Product,47,3
+2609,4444,Damaged Product,89,4
+2610,4697,Refund,61,2
+2611,437,Damaged Product,57,5
+2612,1795,Wrong Product,89,3
+2613,246,Refund,86,1
+2614,4132,Damaged Product,69,5
+2615,2034,Refund,26,3
+2616,1248,Damaged Product,31,4
+2617,941,Late Delivery,42,5
+2618,673,Payment Issue,39,5
+2619,4592,Payment Issue,76,1
+2620,1121,Refund,76,4
+2621,4096,Payment Issue,27,5
+2622,3539,Late Delivery,1,1
+2623,3729,Refund,28,2
+2624,2903,Payment Issue,1,1
+2625,902,Wrong Product,37,3
+2626,3731,Damaged Product,5,4
+2627,987,Payment Issue,36,2
+2628,2910,Wrong Product,66,5
+2629,4289,Late Delivery,69,4
+2630,3968,Wrong Product,32,2
+2631,3305,Damaged Product,59,2
+2632,4781,Payment Issue,23,5
+2633,3426,Late Delivery,33,1
+2634,4322,Payment Issue,67,4
+2635,2714,Damaged Product,60,5
+2636,4012,Late Delivery,63,1
+2637,285,Refund,79,4
+2638,1752,Wrong Product,15,4
+2639,777,Late Delivery,70,2
+2640,1173,Damaged Product,23,5
+2641,1824,Payment Issue,2,2
+2642,2763,Payment Issue,53,5
+2643,2085,Late Delivery,22,1
+2644,4166,Late Delivery,27,4
+2645,2819,Payment Issue,38,5
+2646,1420,Refund,7,2
+2647,107,Damaged Product,6,3
+2648,4107,Late Delivery,73,2
+2649,4367,Payment Issue,25,4
+2650,3577,Wrong Product,70,5
+2651,4477,Late Delivery,79,2
+2652,3140,Late Delivery,85,3
+2653,427,Damaged Product,26,4
+2654,3186,Payment Issue,47,4
+2655,2205,Damaged Product,4,4
+2656,1207,Wrong Product,96,1
+2657,2363,Late Delivery,93,3
+2658,3809,Refund,71,3
+2659,3392,Late Delivery,4,3
+2660,505,Wrong Product,49,3
+2661,926,Refund,3,4
+2662,903,Wrong Product,7,5
+2663,1605,Damaged Product,32,3
+2664,489,Refund,60,5
+2665,801,Late Delivery,24,5
+2666,2526,Wrong Product,23,5
+2667,2268,Damaged Product,52,2
+2668,1484,Payment Issue,77,3
+2669,4539,Wrong Product,36,3
+2670,3934,Payment Issue,22,3
+2671,190,Refund,77,5
+2672,2969,Damaged Product,88,1
+2673,2816,Wrong Product,67,3
+2674,881,Refund,21,1
+2675,931,Refund,68,5
+2676,1102,Payment Issue,65,5
+2677,2126,Wrong Product,83,2
+2678,997,Wrong Product,58,5
+2679,3275,Refund,17,4
+2680,217,Late Delivery,30,3
+2681,4342,Payment Issue,50,5
+2682,2829,Damaged Product,63,2
+2683,2231,Payment Issue,21,3
+2684,3107,Refund,47,3
+2685,4891,Damaged Product,96,1
+2686,3263,Refund,43,1
+2687,2155,Refund,1,2
+2688,4739,Refund,59,3
+2689,4602,Payment Issue,77,1
+2690,1525,Payment Issue,79,2
+2691,436,Damaged Product,71,1
+2692,2035,Damaged Product,90,4
+2693,1082,Late Delivery,87,2
+2694,3771,Damaged Product,5,3
+2695,1098,Late Delivery,79,4
+2696,3711,Refund,96,5
+2697,816,Wrong Product,93,5
+2698,606,Damaged Product,27,3
+2699,1502,Payment Issue,77,4
+2700,889,Damaged Product,85,4
+2701,3976,Wrong Product,55,5
+2702,2411,Late Delivery,38,5
+2703,1903,Late Delivery,23,2
+2704,2321,Late Delivery,93,5
+2705,44,Refund,87,3
+2706,472,Damaged Product,16,1
+2707,4773,Late Delivery,24,5
+2708,784,Wrong Product,85,2
+2709,4427,Late Delivery,56,1
+2710,4977,Late Delivery,73,4
+2711,960,Damaged Product,86,3
+2712,3097,Refund,64,5
+2713,4320,Wrong Product,85,2
+2714,704,Refund,52,5
+2715,573,Damaged Product,2,5
+2716,93,Damaged Product,64,2
+2717,4429,Refund,96,3
+2718,1666,Late Delivery,25,4
+2719,1890,Refund,7,5
+2720,327,Wrong Product,60,1
+2721,2578,Late Delivery,2,3
+2722,3468,Damaged Product,82,1
+2723,1835,Damaged Product,21,4
+2724,4467,Payment Issue,48,1
+2725,3097,Payment Issue,80,5
+2726,1421,Damaged Product,59,5
+2727,4990,Damaged Product,6,5
+2728,4593,Wrong Product,51,2
+2729,4064,Payment Issue,93,5
+2730,3698,Wrong Product,48,1
+2731,4015,Wrong Product,96,4
+2732,294,Wrong Product,43,2
+2733,2372,Late Delivery,75,3
+2734,1033,Refund,94,1
+2735,4220,Payment Issue,13,3
+2736,2432,Wrong Product,78,4
+2737,4255,Wrong Product,24,5
+2738,2863,Late Delivery,4,2
+2739,4152,Wrong Product,94,5
+2740,1418,Payment Issue,38,1
+2741,4431,Damaged Product,47,3
+2742,4498,Late Delivery,5,2
+2743,952,Refund,38,1
+2744,948,Payment Issue,50,2
+2745,4216,Wrong Product,67,5
+2746,3909,Wrong Product,81,1
+2747,2999,Late Delivery,9,5
+2748,1831,Late Delivery,22,1
+2749,4969,Payment Issue,80,1
+2750,2031,Damaged Product,34,3
+2751,4341,Refund,13,5
+2752,3024,Payment Issue,75,3
+2753,4518,Wrong Product,82,5
+2754,4712,Damaged Product,51,4
+2755,2359,Payment Issue,90,4
+2756,4985,Late Delivery,91,5
+2757,2986,Refund,2,2
+2758,622,Wrong Product,74,3
+2759,2284,Refund,30,1
+2760,1430,Wrong Product,91,1
+2761,3682,Payment Issue,14,4
+2762,4244,Wrong Product,92,2
+2763,1214,Refund,76,4
+2764,374,Refund,93,3
+2765,316,Damaged Product,77,1
+2766,3165,Payment Issue,92,1
+2767,1504,Late Delivery,73,5
+2768,1306,Payment Issue,32,2
+2769,306,Wrong Product,33,4
+2770,3201,Late Delivery,66,2
+2771,193,Wrong Product,67,5
+2772,150,Payment Issue,93,3
+2773,4669,Late Delivery,53,4
+2774,2694,Damaged Product,47,1
+2775,1552,Damaged Product,15,2
+2776,4524,Payment Issue,32,2
+2777,4781,Wrong Product,56,4
+2778,4463,Refund,57,4
+2779,3882,Wrong Product,51,5
+2780,2821,Payment Issue,7,5
+2781,4736,Wrong Product,71,2
+2782,1766,Damaged Product,91,5
+2783,834,Late Delivery,81,3
+2784,3080,Payment Issue,76,2
+2785,3670,Damaged Product,94,4
+2786,551,Payment Issue,34,4
+2787,1224,Wrong Product,41,5
+2788,4161,Late Delivery,57,4
+2789,209,Payment Issue,60,4
+2790,4852,Late Delivery,49,2
+2791,2109,Wrong Product,30,1
+2792,863,Payment Issue,30,2
+2793,1025,Payment Issue,57,4
+2794,1748,Payment Issue,55,4
+2795,2927,Refund,63,4
+2796,459,Damaged Product,36,5
+2797,4447,Damaged Product,3,2
+2798,3409,Late Delivery,82,3
+2799,2909,Late Delivery,88,4
+2800,1670,Payment Issue,21,5
+2801,3530,Late Delivery,56,3
+2802,3287,Payment Issue,37,2
+2803,2083,Payment Issue,89,4
+2804,2525,Late Delivery,77,4
+2805,4311,Wrong Product,50,3
+2806,1946,Late Delivery,23,5
+2807,2386,Late Delivery,90,1
+2808,4196,Refund,84,3
+2809,2082,Wrong Product,95,3
+2810,976,Wrong Product,13,3
+2811,140,Refund,81,4
+2812,76,Wrong Product,85,3
+2813,1178,Refund,88,2
+2814,1718,Wrong Product,73,1
+2815,1199,Payment Issue,37,1
+2816,380,Wrong Product,78,3
+2817,3352,Payment Issue,23,3
+2818,2475,Late Delivery,50,4
+2819,64,Damaged Product,79,3
+2820,147,Late Delivery,82,3
+2821,3723,Wrong Product,45,1
+2822,3929,Damaged Product,9,3
+2823,904,Payment Issue,41,1
+2824,3134,Late Delivery,53,2
+2825,785,Refund,93,2
+2826,2174,Late Delivery,21,5
+2827,3370,Payment Issue,39,3
+2828,1713,Payment Issue,45,3
+2829,2242,Payment Issue,2,5
+2830,2603,Refund,56,5
+2831,2792,Payment Issue,4,5
+2832,230,Wrong Product,66,2
+2833,2718,Refund,63,2
+2834,1900,Wrong Product,60,4
+2835,3012,Late Delivery,37,3
+2836,2315,Wrong Product,62,5
+2837,1908,Refund,64,5
+2838,2870,Damaged Product,66,3
+2839,2747,Refund,28,3
+2840,4452,Damaged Product,47,3
+2841,2612,Refund,80,5
+2842,3530,Late Delivery,25,1
+2843,518,Late Delivery,78,4
+2844,2765,Damaged Product,92,2
+2845,909,Refund,25,3
+2846,2690,Late Delivery,75,5
+2847,4838,Refund,8,3
+2848,3824,Wrong Product,82,3
+2849,2341,Wrong Product,52,3
+2850,3020,Refund,83,1
+2851,1705,Damaged Product,74,2
+2852,2355,Refund,64,5
+2853,2607,Wrong Product,5,2
+2854,4282,Refund,68,1
+2855,655,Late Delivery,66,4
+2856,2975,Late Delivery,80,5
+2857,4480,Refund,86,2
+2858,3431,Wrong Product,38,1
+2859,4679,Damaged Product,70,3
+2860,2356,Refund,94,3
+2861,4376,Wrong Product,66,4
+2862,1975,Refund,46,2
+2863,3294,Refund,65,1
+2864,2391,Late Delivery,77,5
+2865,4157,Damaged Product,14,4
+2866,3061,Late Delivery,45,4
+2867,1778,Refund,9,3
+2868,1957,Late Delivery,13,3
+2869,2779,Refund,18,5
+2870,1000,Late Delivery,34,5
+2871,2667,Damaged Product,70,4
+2872,4513,Wrong Product,3,3
+2873,2552,Wrong Product,29,3
+2874,3591,Wrong Product,69,4
+2875,1232,Refund,68,2
+2876,4516,Damaged Product,24,3
+2877,1368,Late Delivery,3,3
+2878,941,Wrong Product,7,5
+2879,4169,Payment Issue,65,4
+2880,617,Damaged Product,20,3
+2881,141,Wrong Product,28,5
+2882,3301,Payment Issue,34,4
+2883,1539,Refund,28,2
+2884,4632,Refund,43,3
+2885,2694,Refund,48,2
+2886,2302,Damaged Product,29,3
+2887,867,Late Delivery,7,1
+2888,387,Payment Issue,44,4
+2889,1148,Damaged Product,94,2
+2890,676,Wrong Product,52,5
+2891,1640,Damaged Product,39,4
+2892,3628,Payment Issue,44,4
+2893,3235,Damaged Product,77,1
+2894,606,Payment Issue,86,4
+2895,2786,Wrong Product,62,4
+2896,2943,Refund,72,5
+2897,2527,Payment Issue,52,5
+2898,1264,Late Delivery,4,3
+2899,4654,Wrong Product,74,1
+2900,3368,Refund,31,3
+2901,1195,Refund,24,2
+2902,1393,Late Delivery,31,4
+2903,1569,Wrong Product,92,1
+2904,4688,Damaged Product,38,5
+2905,474,Refund,36,5
+2906,4362,Wrong Product,58,2
+2907,645,Late Delivery,39,3
+2908,656,Late Delivery,9,3
+2909,4774,Damaged Product,68,1
+2910,1820,Refund,35,2
+2911,769,Payment Issue,4,3
+2912,1780,Late Delivery,37,4
+2913,2285,Wrong Product,69,3
+2914,1082,Late Delivery,28,4
+2915,1201,Refund,21,4
+2916,4406,Wrong Product,55,3
+2917,3656,Refund,26,3
+2918,288,Refund,39,2
+2919,4590,Wrong Product,73,4
+2920,1209,Refund,61,4
+2921,3366,Wrong Product,51,4
+2922,3699,Payment Issue,31,2
+2923,4301,Late Delivery,95,2
+2924,3101,Payment Issue,82,4
+2925,224,Payment Issue,7,1
+2926,1332,Late Delivery,20,3
+2927,2483,Damaged Product,63,5
+2928,4176,Late Delivery,22,2
+2929,4036,Wrong Product,20,4
+2930,1636,Wrong Product,81,5
+2931,1885,Wrong Product,5,2
+2932,3416,Refund,19,4
+2933,3034,Late Delivery,28,3
+2934,1840,Late Delivery,80,5
+2935,4221,Late Delivery,36,2
+2936,4420,Refund,66,5
+2937,1885,Payment Issue,34,3
+2938,3326,Refund,47,2
+2939,1624,Damaged Product,34,5
+2940,4157,Refund,8,1
+2941,1845,Late Delivery,15,2
+2942,229,Damaged Product,58,5
+2943,574,Damaged Product,35,3
+2944,4702,Wrong Product,39,1
+2945,994,Refund,38,3
+2946,2137,Refund,14,1
+2947,2221,Refund,34,2
+2948,2320,Wrong Product,83,2
+2949,2721,Payment Issue,3,4
+2950,831,Refund,81,2
+2951,196,Wrong Product,17,5
+2952,1003,Wrong Product,2,4
+2953,2140,Payment Issue,62,3
+2954,2016,Wrong Product,90,1
+2955,4877,Refund,49,1
+2956,1758,Wrong Product,63,5
+2957,1764,Damaged Product,44,2
+2958,1787,Payment Issue,16,1
+2959,2530,Refund,30,4
+2960,1040,Refund,2,1
+2961,372,Damaged Product,84,4
+2962,2263,Payment Issue,23,2
+2963,2178,Wrong Product,58,2
+2964,3620,Late Delivery,89,5
+2965,2387,Wrong Product,58,4
+2966,609,Wrong Product,57,2
+2967,1987,Damaged Product,55,3
+2968,2844,Payment Issue,37,3
+2969,3229,Damaged Product,56,5
+2970,3052,Refund,12,2
+2971,4062,Payment Issue,27,3
+2972,4150,Refund,14,1
+2973,3506,Refund,33,5
+2974,844,Late Delivery,59,2
+2975,4579,Refund,28,2
+2976,2591,Refund,6,1
+2977,1416,Refund,17,3
+2978,3575,Refund,18,3
+2979,191,Damaged Product,81,3
+2980,1266,Payment Issue,87,4
+2981,4142,Payment Issue,50,4
+2982,4981,Payment Issue,59,3
+2983,3992,Payment Issue,80,1
+2984,3542,Late Delivery,21,4
+2985,329,Refund,84,3
+2986,259,Wrong Product,33,3
+2987,4493,Payment Issue,30,1
+2988,4197,Payment Issue,21,2
+2989,1889,Damaged Product,81,5
+2990,4045,Damaged Product,60,4
+2991,4575,Wrong Product,86,2
+2992,2581,Refund,60,3
+2993,2708,Payment Issue,47,4
+2994,3792,Refund,70,4
+2995,3458,Refund,1,4
+2996,4223,Wrong Product,77,5
+2997,1459,Late Delivery,56,5
+2998,804,Late Delivery,9,2
+2999,4800,Refund,92,1
+3000,2021,Wrong Product,96,5
+3001,618,Wrong Product,84,5
+3002,585,Refund,84,5
+3003,4403,Damaged Product,84,1
+3004,3558,Damaged Product,36,5
+3005,1080,Refund,39,2
+3006,2638,Refund,6,5
+3007,3359,Payment Issue,84,4
+3008,2600,Payment Issue,52,4
+3009,115,Payment Issue,26,5
+3010,1604,Late Delivery,34,5
+3011,1124,Refund,16,5
+3012,1626,Payment Issue,3,5
+3013,4810,Wrong Product,25,2
+3014,2413,Wrong Product,45,4
+3015,2193,Late Delivery,11,2
+3016,3672,Damaged Product,14,3
+3017,1978,Wrong Product,43,2
+3018,2257,Payment Issue,40,4
+3019,3825,Damaged Product,87,3
+3020,2843,Wrong Product,64,1
+3021,1800,Late Delivery,45,2
+3022,1617,Late Delivery,52,1
+3023,3917,Late Delivery,35,4
+3024,4064,Late Delivery,64,2
+3025,3182,Late Delivery,45,2
+3026,1337,Damaged Product,48,2
+3027,2663,Payment Issue,57,1
+3028,1680,Refund,76,4
+3029,3747,Refund,43,2
+3030,3433,Payment Issue,89,5
+3031,1132,Wrong Product,42,5
+3032,4473,Payment Issue,96,5
+3033,4019,Wrong Product,26,3
+3034,2344,Refund,62,1
+3035,4979,Late Delivery,75,3
+3036,1753,Wrong Product,91,2
+3037,3206,Late Delivery,73,1
+3038,1719,Wrong Product,94,3
+3039,2917,Refund,14,3
+3040,1400,Refund,50,5
+3041,1674,Wrong Product,49,4
+3042,2880,Late Delivery,58,1
+3043,4457,Wrong Product,64,5
+3044,4832,Damaged Product,58,3
+3045,805,Payment Issue,3,4
+3046,3284,Late Delivery,70,4
+3047,4257,Damaged Product,24,3
+3048,3958,Late Delivery,83,1
+3049,2778,Damaged Product,35,4
+3050,3246,Late Delivery,18,4
+3051,851,Refund,49,2
+3052,1916,Late Delivery,86,3
+3053,3138,Wrong Product,5,1
+3054,3700,Wrong Product,58,5
+3055,4169,Damaged Product,88,1
+3056,4461,Payment Issue,77,5
+3057,401,Damaged Product,68,4
+3058,4422,Late Delivery,13,5
+3059,3889,Late Delivery,67,5
+3060,3320,Damaged Product,48,4
+3061,2471,Damaged Product,51,1
+3062,2277,Wrong Product,83,4
+3063,178,Wrong Product,31,5
+3064,3408,Damaged Product,83,3
+3065,1487,Late Delivery,6,4
+3066,1035,Wrong Product,17,2
+3067,3913,Late Delivery,49,1
+3068,4165,Wrong Product,67,1
+3069,3944,Refund,75,4
+3070,1518,Refund,40,1
+3071,2149,Refund,28,1
+3072,987,Payment Issue,42,4
+3073,3967,Damaged Product,9,4
+3074,3857,Damaged Product,6,4
+3075,1801,Refund,40,4
+3076,1836,Payment Issue,27,3
+3077,1541,Wrong Product,90,5
+3078,2259,Refund,23,3
+3079,1965,Wrong Product,10,4
+3080,4061,Refund,4,2
+3081,3936,Payment Issue,34,5
+3082,971,Payment Issue,54,1
+3083,2417,Damaged Product,61,5
+3084,3277,Late Delivery,24,2
+3085,4898,Late Delivery,11,1
+3086,4092,Late Delivery,88,2
+3087,1834,Late Delivery,48,1
+3088,2300,Refund,96,1
+3089,4528,Refund,14,1
+3090,3060,Damaged Product,50,4
+3091,4130,Damaged Product,35,3
+3092,2193,Payment Issue,5,3
+3093,773,Payment Issue,91,3
+3094,1360,Damaged Product,23,2
+3095,3542,Late Delivery,65,5
+3096,2377,Wrong Product,87,3
+3097,2925,Payment Issue,70,2
+3098,1609,Refund,60,3
+3099,4269,Refund,21,5
+3100,834,Late Delivery,12,1
+3101,2708,Payment Issue,72,1
+3102,829,Late Delivery,21,5
+3103,2374,Damaged Product,73,3
+3104,356,Payment Issue,79,1
+3105,1994,Damaged Product,88,5
+3106,1646,Payment Issue,38,2
+3107,4603,Refund,39,5
+3108,4560,Payment Issue,93,1
+3109,377,Late Delivery,55,2
+3110,124,Wrong Product,16,3
+3111,4496,Late Delivery,7,5
+3112,3628,Late Delivery,94,5
+3113,3413,Wrong Product,31,1
+3114,294,Late Delivery,65,2
+3115,4242,Refund,15,5
+3116,263,Wrong Product,90,1
+3117,285,Refund,40,3
+3118,4460,Wrong Product,25,2
+3119,212,Damaged Product,39,5
+3120,3231,Damaged Product,26,1
+3121,20,Damaged Product,72,2
+3122,971,Refund,84,4
+3123,3288,Payment Issue,67,2
+3124,2023,Late Delivery,29,4
+3125,4512,Payment Issue,24,3
+3126,3281,Damaged Product,33,5
+3127,2800,Payment Issue,95,2
+3128,4704,Refund,4,3
+3129,2840,Refund,40,4
+3130,457,Refund,31,4
+3131,4390,Refund,44,5
+3132,699,Payment Issue,10,4
+3133,4360,Damaged Product,6,4
+3134,2770,Refund,77,2
+3135,1152,Damaged Product,95,2
+3136,45,Payment Issue,90,4
+3137,214,Wrong Product,41,5
+3138,1756,Damaged Product,88,2
+3139,2135,Damaged Product,24,1
+3140,2282,Late Delivery,50,2
+3141,1471,Damaged Product,48,1
+3142,4750,Damaged Product,67,4
+3143,429,Damaged Product,62,1
+3144,2613,Late Delivery,93,2
+3145,3268,Payment Issue,62,5
+3146,1156,Damaged Product,83,2
+3147,3505,Damaged Product,84,1
+3148,4684,Damaged Product,92,1
+3149,3368,Payment Issue,62,3
+3150,3991,Payment Issue,58,4
+3151,1394,Payment Issue,77,4
+3152,2776,Wrong Product,66,2
+3153,220,Payment Issue,12,1
+3154,4884,Damaged Product,25,1
+3155,2216,Damaged Product,78,1
+3156,2602,Refund,47,4
+3157,3219,Payment Issue,53,3
+3158,2078,Wrong Product,67,5
+3159,2437,Refund,63,1
+3160,2693,Refund,46,2
+3161,1051,Payment Issue,58,3
+3162,4020,Payment Issue,28,4
+3163,3808,Late Delivery,44,2
+3164,2130,Damaged Product,77,4
+3165,2478,Refund,82,3
+3166,116,Payment Issue,22,3
+3167,429,Late Delivery,39,5
+3168,1253,Payment Issue,12,4
+3169,3824,Late Delivery,85,4
+3170,450,Refund,66,2
+3171,1421,Wrong Product,84,2
+3172,4402,Damaged Product,86,4
+3173,273,Late Delivery,86,1
+3174,2247,Late Delivery,80,5
+3175,4176,Payment Issue,31,2
+3176,413,Late Delivery,92,2
+3177,772,Payment Issue,34,2
+3178,2358,Wrong Product,36,1
+3179,2659,Damaged Product,50,3
+3180,921,Damaged Product,20,4
+3181,4045,Payment Issue,49,1
+3182,1662,Damaged Product,94,1
+3183,3330,Wrong Product,56,2
+3184,2174,Refund,81,3
+3185,3055,Payment Issue,13,4
+3186,828,Wrong Product,30,4
+3187,2489,Payment Issue,72,1
+3188,1514,Damaged Product,51,2
+3189,2087,Refund,23,3
+3190,508,Payment Issue,5,2
+3191,4458,Late Delivery,72,1
+3192,3102,Payment Issue,48,4
+3193,674,Payment Issue,80,3
+3194,2006,Payment Issue,13,3
+3195,17,Payment Issue,6,3
+3196,2466,Refund,45,4
+3197,4441,Wrong Product,86,2
+3198,4763,Payment Issue,49,1
+3199,3184,Damaged Product,19,4
+3200,434,Wrong Product,3,3
+3201,10,Damaged Product,25,5
+3202,419,Wrong Product,88,3
+3203,625,Payment Issue,22,1
+3204,3844,Refund,84,5
+3205,662,Wrong Product,86,2
+3206,2271,Wrong Product,25,5
+3207,3385,Wrong Product,8,3
+3208,4468,Wrong Product,22,4
+3209,4659,Wrong Product,67,3
+3210,785,Late Delivery,66,3
+3211,4015,Damaged Product,19,3
+3212,4266,Late Delivery,90,5
+3213,3284,Wrong Product,53,5
+3214,3161,Wrong Product,77,1
+3215,1605,Wrong Product,6,4
+3216,3846,Refund,39,1
+3217,4473,Wrong Product,59,3
+3218,2288,Refund,49,5
+3219,360,Refund,17,2
+3220,4973,Payment Issue,30,5
+3221,702,Refund,76,4
+3222,3921,Damaged Product,8,3
+3223,3409,Wrong Product,21,1
+3224,636,Late Delivery,4,5
+3225,85,Late Delivery,90,4
+3226,87,Refund,72,5
+3227,1323,Refund,20,4
+3228,3215,Damaged Product,17,5
+3229,234,Refund,39,3
+3230,2771,Payment Issue,9,4
+3231,118,Damaged Product,96,5
+3232,1168,Late Delivery,61,3
+3233,3031,Damaged Product,30,1
+3234,4119,Refund,41,5
+3235,2266,Wrong Product,17,4
+3236,2346,Wrong Product,40,4
+3237,1748,Late Delivery,52,5
+3238,1627,Damaged Product,76,4
+3239,4295,Late Delivery,15,2
+3240,3303,Refund,70,4
+3241,4105,Damaged Product,95,1
+3242,1203,Late Delivery,74,3
+3243,1147,Late Delivery,81,3
+3244,4080,Payment Issue,18,1
+3245,3221,Damaged Product,50,2
+3246,1145,Wrong Product,87,2
+3247,1163,Damaged Product,30,1
+3248,579,Payment Issue,40,3
+3249,1208,Payment Issue,39,5
+3250,1473,Payment Issue,84,1
+3251,1230,Damaged Product,35,2
+3252,43,Damaged Product,85,1
+3253,4620,Late Delivery,16,5
+3254,460,Damaged Product,96,3
+3255,1474,Wrong Product,44,5
+3256,1975,Damaged Product,26,3
+3257,975,Refund,85,2
+3258,2968,Payment Issue,53,1
+3259,3056,Refund,3,5
+3260,1335,Payment Issue,44,4
+3261,4069,Wrong Product,44,1
+3262,1497,Wrong Product,76,4
+3263,1063,Damaged Product,18,5
+3264,1446,Wrong Product,85,5
+3265,4617,Wrong Product,74,4
+3266,1670,Damaged Product,80,5
+3267,299,Payment Issue,45,1
+3268,3354,Refund,19,3
+3269,484,Refund,41,5
+3270,1980,Damaged Product,74,2
+3271,2523,Wrong Product,63,1
+3272,2703,Damaged Product,81,1
+3273,1537,Payment Issue,96,3
+3274,1828,Late Delivery,96,3
+3275,2186,Late Delivery,15,2
+3276,1728,Payment Issue,64,2
+3277,3029,Refund,86,4
+3278,3248,Late Delivery,71,3
+3279,2895,Damaged Product,38,3
+3280,1923,Payment Issue,21,3
+3281,1158,Damaged Product,20,5
+3282,784,Late Delivery,44,5
+3283,4025,Late Delivery,22,2
+3284,1718,Late Delivery,94,4
+3285,3894,Refund,53,3
+3286,4035,Damaged Product,50,3
+3287,4714,Damaged Product,62,4
+3288,804,Wrong Product,80,3
+3289,3472,Wrong Product,37,4
+3290,2410,Payment Issue,37,3
+3291,1646,Damaged Product,88,4
+3292,579,Damaged Product,51,4
+3293,4476,Payment Issue,50,1
+3294,4612,Late Delivery,19,1
+3295,2063,Damaged Product,58,4
+3296,3591,Payment Issue,52,5
+3297,94,Wrong Product,58,4
+3298,2001,Refund,28,4
+3299,1021,Late Delivery,27,4
+3300,3914,Refund,30,5
+3301,525,Late Delivery,92,4
+3302,308,Refund,59,1
+3303,4446,Payment Issue,64,4
+3304,2017,Refund,94,4
+3305,3898,Damaged Product,76,1
+3306,2462,Refund,4,5
+3307,4436,Payment Issue,36,1
+3308,4710,Wrong Product,26,5
+3309,4282,Damaged Product,62,1
+3310,4549,Payment Issue,92,4
+3311,4473,Late Delivery,16,1
+3312,1692,Wrong Product,13,5
+3313,4420,Wrong Product,40,1
+3314,4965,Refund,51,3
+3315,4902,Damaged Product,53,1
+3316,2087,Refund,95,5
+3317,4422,Refund,78,5
+3318,3530,Wrong Product,11,5
+3319,4656,Damaged Product,94,2
+3320,1722,Wrong Product,32,3
+3321,1813,Late Delivery,9,3
+3322,4685,Wrong Product,33,3
+3323,1202,Damaged Product,19,5
+3324,3930,Late Delivery,28,2
+3325,3843,Damaged Product,93,4
+3326,2362,Refund,26,2
+3327,3942,Damaged Product,7,1
+3328,800,Wrong Product,92,1
+3329,2218,Refund,31,3
+3330,3739,Wrong Product,87,2
+3331,1415,Payment Issue,50,1
+3332,428,Wrong Product,17,1
+3333,794,Damaged Product,30,5
+3334,4768,Wrong Product,42,2
+3335,3807,Payment Issue,8,5
+3336,4332,Payment Issue,57,3
+3337,481,Wrong Product,63,3
+3338,1982,Late Delivery,87,1
+3339,1190,Refund,7,3
+3340,3553,Damaged Product,89,1
+3341,788,Damaged Product,39,4
+3342,3273,Damaged Product,53,3
+3343,875,Refund,31,2
+3344,4946,Refund,34,4
+3345,4424,Damaged Product,9,5
+3346,164,Refund,33,3
+3347,2993,Refund,56,3
+3348,296,Wrong Product,37,2
+3349,2943,Damaged Product,34,3
+3350,3563,Wrong Product,93,5
+3351,1392,Wrong Product,46,2
+3352,4908,Refund,40,5
+3353,2592,Refund,45,1
+3354,209,Late Delivery,59,2
+3355,3115,Refund,48,5
+3356,4550,Refund,87,5
+3357,3556,Damaged Product,17,1
+3358,169,Wrong Product,9,1
+3359,1010,Damaged Product,81,1
+3360,2327,Payment Issue,38,2
+3361,850,Payment Issue,16,1
+3362,2520,Refund,59,5
+3363,3975,Wrong Product,74,2
+3364,3058,Damaged Product,71,1
+3365,268,Payment Issue,16,3
+3366,1220,Refund,75,4
+3367,4743,Damaged Product,6,3
+3368,3740,Late Delivery,52,3
+3369,3112,Wrong Product,16,5
+3370,4612,Wrong Product,64,3
+3371,1748,Late Delivery,30,4
+3372,4982,Damaged Product,16,3
+3373,4209,Refund,92,3
+3374,2690,Damaged Product,67,3
+3375,2350,Damaged Product,92,5
+3376,3617,Damaged Product,73,1
+3377,1428,Damaged Product,7,2
+3378,2358,Payment Issue,76,2
+3379,2968,Refund,45,5
+3380,2381,Late Delivery,4,4
+3381,4870,Damaged Product,31,4
+3382,4219,Payment Issue,36,1
+3383,1799,Refund,86,4
+3384,3950,Wrong Product,52,3
+3385,2229,Payment Issue,17,2
+3386,4506,Late Delivery,44,1
+3387,510,Refund,24,2
+3388,2304,Late Delivery,40,2
+3389,4297,Damaged Product,81,1
+3390,1184,Refund,52,3
+3391,1450,Damaged Product,11,2
+3392,1348,Late Delivery,39,1
+3393,773,Late Delivery,13,2
+3394,4744,Payment Issue,50,5
+3395,2606,Refund,7,5
+3396,543,Payment Issue,70,3
+3397,1131,Refund,65,4
+3398,2624,Wrong Product,45,1
+3399,1986,Late Delivery,92,2
+3400,4245,Wrong Product,36,4
+3401,211,Wrong Product,37,4
+3402,2085,Late Delivery,42,4
+3403,3315,Wrong Product,89,3
+3404,3417,Late Delivery,56,3
+3405,3044,Wrong Product,78,3
+3406,1340,Late Delivery,18,4
+3407,370,Refund,72,3
+3408,2479,Late Delivery,52,3
+3409,3093,Damaged Product,2,2
+3410,379,Wrong Product,84,3
+3411,1094,Wrong Product,89,1
+3412,228,Wrong Product,70,4
+3413,4711,Late Delivery,25,2
+3414,380,Late Delivery,62,3
+3415,3873,Refund,95,2
+3416,3252,Payment Issue,63,5
+3417,2349,Wrong Product,27,4
+3418,2218,Late Delivery,72,5
+3419,2026,Refund,28,3
+3420,3814,Wrong Product,16,3
+3421,1170,Late Delivery,30,4
+3422,344,Late Delivery,25,1
+3423,616,Refund,58,3
+3424,1221,Refund,78,1
+3425,745,Refund,81,2
+3426,975,Late Delivery,74,3
+3427,1037,Damaged Product,15,1
+3428,4742,Late Delivery,94,1
+3429,3599,Payment Issue,91,1
+3430,3792,Late Delivery,81,3
+3431,4599,Payment Issue,27,1
+3432,8,Damaged Product,29,3
+3433,2924,Late Delivery,89,5
+3434,4575,Refund,13,5
+3435,1122,Payment Issue,48,4
+3436,1368,Refund,41,2
+3437,1352,Late Delivery,87,4
+3438,4412,Wrong Product,16,3
+3439,4556,Refund,52,2
+3440,674,Refund,43,2
+3441,3044,Damaged Product,92,5
+3442,3446,Late Delivery,15,4
+3443,2970,Late Delivery,48,1
+3444,2652,Late Delivery,3,4
+3445,3569,Payment Issue,34,2
+3446,4903,Damaged Product,32,1
+3447,4341,Damaged Product,47,5
+3448,4452,Late Delivery,28,2
+3449,1195,Damaged Product,2,5
+3450,2646,Damaged Product,83,1
+3451,4885,Late Delivery,2,4
+3452,1850,Refund,53,1
+3453,4057,Late Delivery,93,3
+3454,362,Refund,44,3
+3455,467,Wrong Product,95,2
+3456,4233,Refund,48,3
+3457,1085,Wrong Product,35,3
+3458,1360,Damaged Product,91,4
+3459,68,Late Delivery,22,5
+3460,1632,Wrong Product,2,5
+3461,2319,Late Delivery,40,3
+3462,1305,Wrong Product,80,3
+3463,2089,Wrong Product,73,4
+3464,1725,Payment Issue,53,5
+3465,2876,Wrong Product,82,2
+3466,4189,Damaged Product,67,2
+3467,2535,Refund,80,2
+3468,3239,Late Delivery,81,2
+3469,797,Refund,50,4
+3470,3372,Late Delivery,34,3
+3471,1256,Payment Issue,37,2
+3472,313,Damaged Product,85,4
+3473,2263,Payment Issue,18,4
+3474,2947,Late Delivery,79,1
+3475,363,Wrong Product,54,5
+3476,4963,Payment Issue,32,4
+3477,3058,Refund,20,1
+3478,1726,Wrong Product,18,5
+3479,1604,Damaged Product,12,4
+3480,2005,Damaged Product,58,4
+3481,2959,Payment Issue,37,1
+3482,2846,Damaged Product,27,4
+3483,1143,Wrong Product,62,4
+3484,4383,Wrong Product,91,4
+3485,2146,Refund,51,5
+3486,531,Refund,35,5
+3487,3512,Refund,60,3
+3488,2345,Damaged Product,71,4
+3489,2570,Damaged Product,66,3
+3490,17,Payment Issue,32,1
+3491,738,Payment Issue,23,3
+3492,1737,Refund,47,3
+3493,356,Refund,39,5
+3494,1336,Late Delivery,51,4
+3495,3304,Wrong Product,67,2
+3496,4513,Wrong Product,54,3
+3497,4333,Wrong Product,57,5
+3498,57,Refund,17,2
+3499,396,Late Delivery,78,4
+3500,3845,Payment Issue,68,2
+3501,4609,Refund,55,2
+3502,4972,Wrong Product,94,1
+3503,2569,Late Delivery,23,1
+3504,1485,Damaged Product,9,1
+3505,2576,Refund,77,2
+3506,2468,Refund,11,3
+3507,4097,Refund,31,2
+3508,4634,Damaged Product,54,4
+3509,2592,Damaged Product,40,4
+3510,3823,Payment Issue,52,2
+3511,4681,Wrong Product,28,4
+3512,2530,Payment Issue,94,4
+3513,4507,Refund,24,5
+3514,2711,Wrong Product,29,1
+3515,733,Payment Issue,61,4
+3516,1229,Payment Issue,30,2
+3517,3791,Payment Issue,47,3
+3518,3405,Late Delivery,81,2
+3519,4619,Wrong Product,85,3
+3520,2312,Refund,77,5
+3521,2855,Refund,41,1
+3522,2988,Late Delivery,19,3
+3523,193,Damaged Product,86,5
+3524,2990,Refund,80,5
+3525,3918,Late Delivery,31,1
+3526,674,Wrong Product,70,1
+3527,4586,Payment Issue,15,3
+3528,3399,Payment Issue,65,4
+3529,893,Damaged Product,44,2
+3530,4759,Payment Issue,33,3
+3531,4495,Damaged Product,48,4
+3532,2342,Refund,9,3
+3533,2825,Damaged Product,42,4
+3534,4566,Damaged Product,19,5
+3535,641,Refund,80,5
+3536,443,Wrong Product,9,3
+3537,943,Damaged Product,64,1
+3538,98,Wrong Product,36,4
+3539,3697,Refund,30,4
+3540,2364,Damaged Product,25,1
+3541,83,Wrong Product,53,5
+3542,3310,Damaged Product,35,1
+3543,2992,Damaged Product,96,2
+3544,1964,Damaged Product,11,3
+3545,4281,Refund,89,5
+3546,4146,Refund,89,4
+3547,3338,Damaged Product,72,1
+3548,88,Refund,70,2
+3549,460,Payment Issue,11,3
+3550,4320,Damaged Product,30,4
+3551,3512,Late Delivery,12,2
+3552,3273,Damaged Product,24,5
+3553,4348,Late Delivery,69,5
+3554,690,Damaged Product,51,4
+3555,2312,Wrong Product,88,1
+3556,4049,Wrong Product,23,2
+3557,1758,Refund,12,2
+3558,1824,Damaged Product,22,3
+3559,285,Wrong Product,51,3
+3560,3064,Payment Issue,54,2
+3561,1501,Wrong Product,89,1
+3562,4245,Wrong Product,75,3
+3563,2487,Wrong Product,29,5
+3564,1777,Late Delivery,64,1
+3565,1262,Payment Issue,84,3
+3566,24,Payment Issue,60,4
+3567,3938,Payment Issue,96,3
+3568,3722,Wrong Product,91,1
+3569,1417,Damaged Product,31,1
+3570,2531,Payment Issue,78,4
+3571,606,Damaged Product,2,5
+3572,1030,Late Delivery,70,5
+3573,1035,Late Delivery,61,5
+3574,3097,Refund,56,5
+3575,3311,Damaged Product,34,3
+3576,2834,Wrong Product,86,1
+3577,1700,Payment Issue,43,3
+3578,4139,Wrong Product,21,1
+3579,2192,Damaged Product,49,1
+3580,3999,Damaged Product,17,1
+3581,2777,Payment Issue,43,5
+3582,858,Refund,7,2
+3583,4830,Late Delivery,81,3
+3584,3242,Damaged Product,2,4
+3585,333,Wrong Product,87,1
+3586,1408,Refund,60,2
+3587,3186,Late Delivery,12,5
+3588,4624,Refund,79,1
+3589,2513,Refund,15,2
+3590,2442,Payment Issue,17,4
+3591,2189,Damaged Product,35,2
+3592,4882,Payment Issue,13,4
+3593,1650,Payment Issue,87,1
+3594,1142,Late Delivery,87,4
+3595,1205,Refund,77,1
+3596,1599,Damaged Product,76,1
+3597,4824,Damaged Product,54,2
+3598,2949,Wrong Product,46,2
+3599,4457,Damaged Product,88,5
+3600,727,Damaged Product,87,4
+3601,1419,Late Delivery,79,1
+3602,711,Wrong Product,87,5
+3603,1928,Wrong Product,27,4
+3604,379,Late Delivery,50,3
+3605,151,Payment Issue,93,2
+3606,564,Payment Issue,93,4
+3607,674,Damaged Product,4,1
+3608,4237,Refund,75,2
+3609,3330,Refund,93,3
+3610,4433,Refund,7,2
+3611,4946,Late Delivery,62,2
+3612,2739,Late Delivery,64,1
+3613,250,Payment Issue,1,3
+3614,2136,Payment Issue,18,2
+3615,4808,Payment Issue,86,1
+3616,4754,Payment Issue,70,3
+3617,3476,Wrong Product,23,5
+3618,755,Late Delivery,58,3
+3619,4717,Damaged Product,13,1
+3620,4599,Payment Issue,61,3
+3621,4792,Late Delivery,87,5
+3622,1908,Wrong Product,59,1
+3623,4393,Damaged Product,41,1
+3624,1683,Late Delivery,58,1
+3625,4073,Damaged Product,7,3
+3626,1350,Late Delivery,55,4
+3627,1329,Payment Issue,16,1
+3628,234,Wrong Product,24,4
+3629,723,Wrong Product,60,3
+3630,673,Payment Issue,12,5
+3631,276,Late Delivery,24,4
+3632,2313,Wrong Product,58,4
+3633,2659,Late Delivery,23,5
+3634,1242,Damaged Product,76,4
+3635,3821,Refund,68,1
+3636,2077,Refund,53,1
+3637,3340,Wrong Product,47,5
+3638,3730,Refund,59,4
+3639,2228,Refund,7,4
+3640,3163,Late Delivery,23,4
+3641,2008,Wrong Product,91,4
+3642,1022,Payment Issue,54,1
+3643,4679,Refund,91,5
+3644,4596,Wrong Product,2,4
+3645,4324,Wrong Product,14,4
+3646,1512,Wrong Product,37,5
+3647,4740,Damaged Product,7,1
+3648,84,Damaged Product,40,4
+3649,4112,Damaged Product,8,5
+3650,2525,Damaged Product,67,1
+3651,4503,Wrong Product,28,3
+3652,1730,Wrong Product,75,5
+3653,3747,Wrong Product,38,1
+3654,727,Late Delivery,38,3
+3655,762,Refund,11,1
+3656,3338,Refund,75,4
+3657,3405,Refund,56,4
+3658,4302,Refund,75,4
+3659,825,Payment Issue,53,4
+3660,580,Refund,19,4
+3661,3709,Payment Issue,90,5
+3662,4888,Damaged Product,26,5
+3663,3382,Late Delivery,20,3
+3664,1608,Wrong Product,90,1
+3665,1172,Late Delivery,71,2
+3666,135,Payment Issue,39,1
+3667,2741,Late Delivery,10,2
+3668,3185,Damaged Product,75,2
+3669,4103,Refund,60,4
+3670,194,Payment Issue,67,5
+3671,407,Refund,84,4
+3672,410,Damaged Product,3,3
+3673,2040,Payment Issue,13,2
+3674,3129,Refund,49,4
+3675,670,Refund,90,5
+3676,2176,Damaged Product,25,3
+3677,40,Refund,71,3
+3678,3346,Damaged Product,84,4
+3679,1963,Wrong Product,89,4
+3680,3483,Damaged Product,70,2
+3681,2982,Payment Issue,94,4
+3682,4179,Late Delivery,7,3
+3683,548,Late Delivery,14,4
+3684,4238,Late Delivery,43,3
+3685,4070,Late Delivery,31,1
+3686,1664,Late Delivery,51,4
+3687,3184,Refund,3,5
+3688,4821,Refund,19,2
+3689,4929,Damaged Product,10,1
+3690,673,Wrong Product,36,3
+3691,1346,Damaged Product,72,2
+3692,1929,Damaged Product,19,4
+3693,2064,Wrong Product,21,4
+3694,2335,Late Delivery,51,1
+3695,3929,Refund,47,3
+3696,4340,Payment Issue,65,2
+3697,4226,Refund,36,2
+3698,4761,Payment Issue,47,5
+3699,1813,Payment Issue,26,2
+3700,4410,Wrong Product,13,2
+3701,1138,Payment Issue,92,5
+3702,569,Wrong Product,25,2
+3703,774,Refund,87,3
+3704,826,Wrong Product,38,5
+3705,4096,Late Delivery,91,3
+3706,3115,Payment Issue,48,5
+3707,2867,Wrong Product,74,3
+3708,4877,Payment Issue,95,5
+3709,667,Wrong Product,12,5
+3710,4436,Damaged Product,86,3
+3711,4845,Late Delivery,3,4
+3712,1459,Wrong Product,77,3
+3713,1597,Late Delivery,46,4
+3714,855,Damaged Product,78,1
+3715,4049,Payment Issue,72,1
+3716,263,Payment Issue,9,5
+3717,860,Damaged Product,20,2
+3718,3235,Payment Issue,11,5
+3719,2297,Wrong Product,10,4
+3720,3725,Refund,55,2
+3721,1866,Refund,49,4
+3722,1364,Damaged Product,10,3
+3723,1271,Damaged Product,96,5
+3724,1855,Payment Issue,25,4
+3725,3582,Late Delivery,35,1
+3726,2058,Late Delivery,60,3
+3727,4316,Refund,92,2
+3728,2011,Payment Issue,39,1
+3729,4442,Refund,2,4
+3730,489,Damaged Product,68,3
+3731,2244,Late Delivery,15,3
+3732,2623,Payment Issue,70,3
+3733,432,Late Delivery,74,2
+3734,381,Wrong Product,66,3
+3735,2066,Late Delivery,86,3
+3736,291,Payment Issue,89,5
+3737,3029,Damaged Product,24,1
+3738,2289,Damaged Product,69,1
+3739,1810,Damaged Product,84,5
+3740,1551,Late Delivery,47,1
+3741,1468,Refund,15,5
+3742,2881,Refund,56,1
+3743,3704,Late Delivery,8,4
+3744,3406,Refund,15,5
+3745,44,Wrong Product,19,1
+3746,1620,Refund,74,2
+3747,1155,Damaged Product,9,5
+3748,4677,Damaged Product,56,3
+3749,2606,Wrong Product,80,2
+3750,4387,Refund,40,4
+3751,678,Damaged Product,30,2
+3752,3595,Payment Issue,56,2
+3753,1454,Payment Issue,17,3
+3754,2814,Refund,59,4
+3755,1032,Late Delivery,81,1
+3756,4383,Payment Issue,56,1
+3757,4212,Damaged Product,86,5
+3758,2664,Payment Issue,67,1
+3759,3374,Refund,45,3
+3760,3618,Payment Issue,81,4
+3761,1318,Wrong Product,15,3
+3762,737,Payment Issue,37,2
+3763,1080,Wrong Product,42,1
+3764,430,Payment Issue,22,2
+3765,3755,Damaged Product,42,1
+3766,729,Refund,12,3
+3767,1932,Payment Issue,35,4
+3768,4011,Damaged Product,10,2
+3769,3020,Late Delivery,29,2
+3770,3465,Late Delivery,64,5
+3771,1530,Damaged Product,43,2
+3772,2058,Payment Issue,41,4
+3773,4656,Damaged Product,76,4
+3774,3000,Wrong Product,8,3
+3775,2157,Wrong Product,95,5
+3776,1479,Late Delivery,93,5
+3777,4490,Late Delivery,1,5
+3778,2981,Wrong Product,41,2
+3779,565,Late Delivery,63,2
+3780,2810,Refund,94,1
+3781,1538,Refund,47,3
+3782,4824,Late Delivery,28,4
+3783,4682,Late Delivery,91,2
+3784,1705,Late Delivery,25,3
+3785,2303,Refund,49,3
+3786,3307,Wrong Product,77,5
+3787,2809,Refund,34,2
+3788,359,Wrong Product,57,4
+3789,2847,Late Delivery,85,1
+3790,1706,Late Delivery,46,5
+3791,2035,Payment Issue,78,2
+3792,1833,Late Delivery,72,1
+3793,4989,Refund,55,5
+3794,904,Payment Issue,24,1
+3795,2543,Payment Issue,1,4
+3796,4233,Wrong Product,72,1
+3797,1339,Late Delivery,45,3
+3798,3373,Wrong Product,91,3
+3799,483,Wrong Product,19,2
+3800,895,Late Delivery,7,4
+3801,32,Payment Issue,33,3
+3802,178,Payment Issue,16,2
+3803,2709,Damaged Product,47,1
+3804,2691,Damaged Product,41,1
+3805,2985,Damaged Product,29,2
+3806,2687,Payment Issue,1,1
+3807,691,Damaged Product,24,5
+3808,4956,Wrong Product,84,2
+3809,1706,Payment Issue,26,2
+3810,1377,Payment Issue,60,3
+3811,4234,Refund,58,4
+3812,1690,Refund,74,4
+3813,3416,Wrong Product,42,3
+3814,2507,Late Delivery,53,4
+3815,775,Late Delivery,28,4
+3816,2317,Payment Issue,21,1
+3817,4440,Refund,77,3
+3818,3509,Late Delivery,39,4
+3819,3302,Wrong Product,44,4
+3820,944,Wrong Product,51,5
+3821,1740,Damaged Product,72,3
+3822,2775,Wrong Product,65,1
+3823,1736,Refund,3,1
+3824,3190,Refund,48,3
+3825,3274,Damaged Product,68,3
+3826,4690,Damaged Product,37,2
+3827,3116,Refund,40,5
+3828,2414,Refund,83,2
+3829,1269,Wrong Product,88,3
+3830,607,Wrong Product,60,3
+3831,304,Refund,46,2
+3832,2354,Late Delivery,75,1
+3833,1867,Late Delivery,68,5
+3834,449,Late Delivery,88,2
+3835,3096,Damaged Product,83,2
+3836,1495,Refund,87,4
+3837,2480,Refund,65,3
+3838,843,Payment Issue,92,5
+3839,36,Refund,40,2
+3840,2504,Payment Issue,33,5
+3841,3962,Damaged Product,56,1
+3842,3387,Late Delivery,92,5
+3843,3822,Refund,34,1
+3844,3813,Damaged Product,28,3
+3845,1143,Wrong Product,40,5
+3846,842,Payment Issue,1,1
+3847,2144,Refund,55,1
+3848,2393,Refund,44,4
+3849,115,Refund,31,5
+3850,189,Wrong Product,86,5
+3851,1288,Wrong Product,51,5
+3852,2592,Payment Issue,11,1
+3853,1854,Late Delivery,76,4
+3854,537,Late Delivery,55,5
+3855,3859,Payment Issue,56,4
+3856,1584,Payment Issue,71,3
+3857,4721,Payment Issue,44,3
+3858,2687,Late Delivery,60,1
+3859,1874,Refund,94,4
+3860,1126,Refund,22,1
+3861,1842,Damaged Product,95,2
+3862,557,Payment Issue,89,1
+3863,1887,Refund,47,3
+3864,986,Refund,35,2
+3865,2560,Late Delivery,9,1
+3866,894,Payment Issue,93,4
+3867,1137,Damaged Product,85,5
+3868,4269,Wrong Product,47,2
+3869,4113,Refund,37,1
+3870,4799,Payment Issue,90,3
+3871,4493,Late Delivery,10,4
+3872,1828,Wrong Product,29,3
+3873,3157,Damaged Product,74,2
+3874,1315,Late Delivery,10,5
+3875,300,Late Delivery,76,4
+3876,4652,Payment Issue,54,2
+3877,3496,Wrong Product,33,5
+3878,2697,Late Delivery,28,3
+3879,3604,Payment Issue,10,3
+3880,1246,Late Delivery,54,3
+3881,1358,Late Delivery,42,2
+3882,4052,Late Delivery,44,1
+3883,3656,Refund,17,1
+3884,214,Refund,49,3
+3885,1036,Wrong Product,9,1
+3886,1551,Late Delivery,55,4
+3887,1090,Wrong Product,72,2
+3888,2365,Refund,35,4
+3889,558,Damaged Product,72,3
+3890,1989,Late Delivery,95,1
+3891,4243,Wrong Product,13,4
+3892,2226,Refund,1,4
+3893,2813,Payment Issue,90,5
+3894,4817,Late Delivery,31,4
+3895,4566,Late Delivery,34,2
+3896,3851,Damaged Product,38,1
+3897,1424,Refund,88,1
+3898,4533,Refund,24,4
+3899,2723,Wrong Product,20,4
+3900,1368,Wrong Product,67,3
+3901,3807,Damaged Product,21,5
+3902,4276,Damaged Product,86,5
+3903,3784,Refund,42,5
+3904,4107,Late Delivery,90,4
+3905,278,Wrong Product,17,4
+3906,1009,Payment Issue,63,1
+3907,309,Refund,90,4
+3908,2640,Payment Issue,24,2
+3909,3725,Damaged Product,3,2
+3910,557,Wrong Product,79,1
+3911,517,Payment Issue,12,2
+3912,2642,Late Delivery,3,1
+3913,3621,Payment Issue,22,2
+3914,2949,Wrong Product,28,5
+3915,3375,Damaged Product,86,4
+3916,1183,Payment Issue,26,5
+3917,3210,Payment Issue,46,1
+3918,854,Payment Issue,13,4
+3919,2283,Payment Issue,5,5
+3920,4458,Payment Issue,1,4
+3921,661,Payment Issue,48,1
+3922,4191,Wrong Product,44,3
+3923,497,Damaged Product,59,5
+3924,3010,Late Delivery,83,3
+3925,1483,Payment Issue,40,5
+3926,3680,Payment Issue,55,3
+3927,69,Damaged Product,56,3
+3928,3539,Refund,69,4
+3929,4595,Wrong Product,20,5
+3930,3497,Payment Issue,6,2
+3931,1194,Damaged Product,89,4
+3932,2198,Payment Issue,40,1
+3933,4911,Damaged Product,4,1
+3934,2430,Wrong Product,66,1
+3935,652,Late Delivery,78,1
+3936,1061,Wrong Product,23,2
+3937,1190,Refund,34,5
+3938,1400,Payment Issue,66,5
+3939,4579,Wrong Product,44,1
+3940,3570,Late Delivery,41,2
+3941,86,Late Delivery,39,1
+3942,2238,Late Delivery,69,3
+3943,4402,Payment Issue,62,5
+3944,22,Damaged Product,11,3
+3945,1977,Late Delivery,59,1
+3946,4923,Wrong Product,2,3
+3947,2410,Late Delivery,43,3
+3948,1812,Wrong Product,66,5
+3949,1601,Wrong Product,51,2
+3950,2684,Wrong Product,46,4
+3951,3448,Refund,82,5
+3952,3137,Damaged Product,38,3
+3953,150,Payment Issue,61,3
+3954,3897,Damaged Product,49,2
+3955,3352,Payment Issue,60,5
+3956,3063,Refund,83,2
+3957,4975,Refund,36,2
+3958,3381,Payment Issue,90,2
+3959,4191,Refund,35,4
+3960,3600,Wrong Product,14,3
+3961,1015,Damaged Product,2,1
+3962,177,Payment Issue,67,4
+3963,3246,Payment Issue,33,4
+3964,4754,Payment Issue,21,4
+3965,2901,Wrong Product,75,3
+3966,2401,Wrong Product,90,1
+3967,80,Payment Issue,36,3
+3968,3844,Payment Issue,53,2
+3969,2011,Damaged Product,96,4
+3970,248,Refund,6,1
+3971,2070,Payment Issue,51,2
+3972,4342,Payment Issue,14,1
+3973,4065,Wrong Product,13,4
+3974,1070,Wrong Product,81,2
+3975,3292,Wrong Product,94,1
+3976,224,Wrong Product,86,1
+3977,2058,Damaged Product,32,5
+3978,3991,Refund,9,5
+3979,2922,Wrong Product,48,1
+3980,4861,Refund,20,1
+3981,201,Wrong Product,43,3
+3982,3615,Refund,95,1
+3983,4171,Payment Issue,2,4
+3984,2268,Wrong Product,3,3
+3985,3364,Refund,73,2
+3986,885,Refund,22,5
+3987,420,Damaged Product,78,1
+3988,1864,Payment Issue,59,2
+3989,4163,Payment Issue,86,4
+3990,278,Refund,29,1
+3991,4515,Damaged Product,74,1
+3992,350,Payment Issue,95,3
+3993,2965,Damaged Product,58,3
+3994,3027,Wrong Product,3,3
+3995,3645,Refund,83,1
+3996,31,Wrong Product,62,5
+3997,2195,Damaged Product,62,1
+3998,4162,Late Delivery,19,1
+3999,2902,Payment Issue,78,4
+4000,1454,Wrong Product,5,4
+4001,109,Payment Issue,5,3
+4002,2210,Damaged Product,25,3
+4003,1961,Wrong Product,35,1
+4004,4693,Late Delivery,58,3
+4005,4810,Refund,88,5
+4006,1155,Payment Issue,53,5
+4007,119,Wrong Product,54,1
+4008,4896,Late Delivery,94,1
+4009,2503,Wrong Product,54,1
+4010,1416,Late Delivery,48,3
+4011,4616,Payment Issue,89,3
+4012,460,Refund,41,1
+4013,3509,Payment Issue,69,5
+4014,3024,Damaged Product,67,2
+4015,4460,Payment Issue,70,4
+4016,2606,Wrong Product,26,4
+4017,4636,Wrong Product,32,2
+4018,2397,Damaged Product,66,2
+4019,1338,Wrong Product,34,1
+4020,2520,Wrong Product,39,4
+4021,4131,Payment Issue,70,4
+4022,4259,Late Delivery,61,5
+4023,269,Damaged Product,83,4
+4024,3879,Payment Issue,87,4
+4025,3747,Refund,4,2
+4026,4667,Late Delivery,5,3
+4027,955,Payment Issue,89,1
+4028,4517,Payment Issue,87,5
+4029,1893,Wrong Product,80,4
+4030,3790,Refund,64,1
+4031,4532,Late Delivery,78,4
+4032,741,Refund,29,2
+4033,4246,Payment Issue,36,2
+4034,2009,Damaged Product,85,5
+4035,2030,Late Delivery,56,4
+4036,298,Wrong Product,88,4
+4037,655,Damaged Product,87,3
+4038,61,Payment Issue,71,4
+4039,2139,Damaged Product,85,3
+4040,2947,Damaged Product,45,3
+4041,2933,Damaged Product,49,5
+4042,4534,Late Delivery,64,3
+4043,2066,Damaged Product,41,5
+4044,2356,Late Delivery,19,3
+4045,1362,Damaged Product,76,2
+4046,4867,Damaged Product,71,3
+4047,1206,Late Delivery,96,4
+4048,1932,Damaged Product,76,2
+4049,1827,Wrong Product,11,3
+4050,1180,Wrong Product,78,1
+4051,1731,Damaged Product,51,5
+4052,4965,Damaged Product,48,3
+4053,2448,Refund,72,1
+4054,4044,Damaged Product,1,4
+4055,817,Refund,72,3
+4056,122,Refund,78,4
+4057,1127,Late Delivery,4,1
+4058,4144,Wrong Product,79,1
+4059,1422,Wrong Product,91,3
+4060,78,Late Delivery,61,3
+4061,1957,Damaged Product,7,2
+4062,223,Payment Issue,19,3
+4063,4347,Damaged Product,32,1
+4064,3414,Refund,72,5
+4065,767,Damaged Product,66,3
+4066,3713,Payment Issue,12,4
+4067,836,Payment Issue,62,1
+4068,3470,Refund,48,3
+4069,38,Refund,14,4
+4070,1950,Late Delivery,27,3
+4071,1314,Late Delivery,92,1
+4072,4989,Damaged Product,86,5
+4073,928,Refund,59,4
+4074,3386,Damaged Product,72,5
+4075,4671,Wrong Product,16,4
+4076,1365,Refund,14,5
+4077,5,Damaged Product,56,3
+4078,3926,Wrong Product,31,2
+4079,1478,Refund,75,2
+4080,4646,Late Delivery,45,1
+4081,3847,Late Delivery,80,5
+4082,2305,Payment Issue,13,4
+4083,4827,Late Delivery,80,2
+4084,3282,Late Delivery,84,4
+4085,1923,Late Delivery,24,2
+4086,703,Damaged Product,33,3
+4087,925,Damaged Product,82,4
+4088,2881,Late Delivery,96,2
+4089,3574,Payment Issue,84,5
+4090,1012,Late Delivery,43,1
+4091,3821,Wrong Product,79,3
+4092,4064,Damaged Product,59,3
+4093,3390,Payment Issue,5,4
+4094,271,Refund,87,2
+4095,4665,Late Delivery,50,1
+4096,3711,Refund,2,5
+4097,1106,Refund,75,3
+4098,297,Late Delivery,3,5
+4099,4275,Late Delivery,75,3
+4100,3888,Late Delivery,26,5
+4101,3843,Payment Issue,3,4
+4102,3808,Late Delivery,38,1
+4103,1158,Wrong Product,26,3
+4104,4853,Wrong Product,85,5
+4105,4523,Damaged Product,90,1
+4106,1190,Wrong Product,56,4
+4107,4710,Payment Issue,35,2
+4108,2416,Refund,12,3
+4109,3508,Payment Issue,34,5
+4110,672,Damaged Product,72,3
+4111,1131,Refund,45,4
+4112,3853,Payment Issue,32,2
+4113,3120,Late Delivery,80,3
+4114,3744,Late Delivery,88,1
+4115,2111,Refund,36,1
+4116,4149,Wrong Product,94,2
+4117,1417,Late Delivery,18,2
+4118,4132,Refund,51,1
+4119,484,Refund,50,4
+4120,2966,Refund,27,2
+4121,3055,Late Delivery,87,5
+4122,1244,Damaged Product,49,5
+4123,114,Payment Issue,93,5
+4124,1016,Refund,58,4
+4125,1475,Wrong Product,3,3
+4126,4869,Damaged Product,43,4
+4127,1831,Payment Issue,54,5
+4128,2384,Damaged Product,89,1
+4129,3090,Payment Issue,95,3
+4130,584,Payment Issue,67,4
+4131,253,Late Delivery,21,1
+4132,112,Payment Issue,88,1
+4133,4249,Payment Issue,69,4
+4134,3311,Wrong Product,77,2
+4135,2095,Refund,11,2
+4136,1292,Late Delivery,91,4
+4137,1783,Wrong Product,93,2
+4138,2956,Payment Issue,54,2
+4139,2567,Wrong Product,70,4
+4140,1262,Damaged Product,80,5
+4141,4038,Refund,52,4
+4142,3190,Payment Issue,33,1
+4143,3441,Damaged Product,71,5
+4144,479,Payment Issue,15,5
+4145,1550,Late Delivery,10,4
+4146,2666,Payment Issue,38,5
+4147,622,Refund,59,3
+4148,1540,Late Delivery,24,2
+4149,1000,Wrong Product,29,3
+4150,3404,Payment Issue,89,1
+4151,2378,Refund,54,4
+4152,795,Damaged Product,62,1
+4153,2448,Damaged Product,76,1
+4154,4369,Payment Issue,35,3
+4155,815,Damaged Product,92,3
+4156,3986,Refund,96,2
+4157,372,Late Delivery,86,1
+4158,934,Late Delivery,82,1
+4159,2708,Damaged Product,41,3
+4160,1102,Payment Issue,67,2
+4161,4101,Wrong Product,42,1
+4162,4523,Refund,10,5
+4163,3521,Damaged Product,83,3
+4164,4100,Refund,81,2
+4165,3448,Refund,24,1
+4166,4221,Late Delivery,48,1
+4167,2421,Damaged Product,63,2
+4168,4065,Late Delivery,15,4
+4169,1118,Late Delivery,93,5
+4170,2944,Late Delivery,48,3
+4171,2501,Late Delivery,9,1
+4172,1888,Damaged Product,21,1
+4173,3081,Late Delivery,71,4
+4174,2326,Refund,43,1
+4175,4527,Damaged Product,69,5
+4176,4827,Wrong Product,92,3
+4177,787,Refund,20,4
+4178,3110,Late Delivery,64,3
+4179,4779,Refund,87,3
+4180,4452,Refund,59,2
+4181,4496,Refund,71,1
+4182,2258,Wrong Product,7,5
+4183,3583,Refund,49,4
+4184,4819,Late Delivery,38,2
+4185,4408,Wrong Product,42,5
+4186,3637,Wrong Product,28,2
+4187,77,Late Delivery,9,4
+4188,1833,Wrong Product,29,4
+4189,1677,Damaged Product,26,5
+4190,4543,Damaged Product,91,1
+4191,1439,Late Delivery,69,3
+4192,3590,Damaged Product,67,2
+4193,853,Late Delivery,25,4
+4194,1901,Late Delivery,87,2
+4195,2070,Refund,89,3
+4196,2629,Late Delivery,29,2
+4197,4208,Payment Issue,75,5
+4198,424,Refund,67,1
+4199,1710,Refund,22,4
+4200,1777,Wrong Product,35,5
+4201,3435,Payment Issue,68,5
+4202,726,Damaged Product,14,3
+4203,2663,Payment Issue,1,3
+4204,2080,Damaged Product,75,1
+4205,4285,Wrong Product,92,3
+4206,4149,Wrong Product,23,2
+4207,4576,Refund,34,1
+4208,2024,Refund,6,5
+4209,3696,Payment Issue,88,4
+4210,2757,Refund,11,4
+4211,2040,Wrong Product,11,3
+4212,2526,Damaged Product,24,1
+4213,3812,Payment Issue,35,1
+4214,1551,Damaged Product,78,5
+4215,900,Refund,10,4
+4216,864,Late Delivery,68,4
+4217,3013,Late Delivery,23,2
+4218,2305,Payment Issue,19,5
+4219,261,Refund,11,2
+4220,4971,Late Delivery,89,2
+4221,4532,Wrong Product,27,3
+4222,4412,Late Delivery,39,3
+4223,1090,Wrong Product,8,5
+4224,705,Late Delivery,89,2
+4225,4501,Refund,23,4
+4226,3411,Refund,83,4
+4227,4333,Refund,9,2
+4228,963,Damaged Product,53,4
+4229,4459,Refund,27,5
+4230,4489,Late Delivery,11,5
+4231,2285,Wrong Product,20,2
+4232,2088,Damaged Product,46,1
+4233,3793,Late Delivery,24,1
+4234,3080,Refund,5,3
+4235,3272,Payment Issue,67,2
+4236,2101,Payment Issue,76,3
+4237,1133,Wrong Product,78,4
+4238,2727,Late Delivery,53,5
+4239,251,Refund,79,2
+4240,3069,Wrong Product,92,5
+4241,3912,Damaged Product,12,2
+4242,4889,Late Delivery,65,5
+4243,1385,Damaged Product,5,2
+4244,2785,Refund,43,3
+4245,3568,Damaged Product,59,1
+4246,663,Late Delivery,1,5
+4247,1819,Wrong Product,9,1
+4248,1881,Payment Issue,87,2
+4249,4590,Refund,5,5
+4250,1795,Payment Issue,71,2
+4251,3500,Refund,57,2
+4252,3227,Payment Issue,92,3
+4253,4950,Payment Issue,73,3
+4254,1915,Wrong Product,47,3
+4255,2005,Damaged Product,48,4
+4256,936,Refund,36,1
+4257,2886,Late Delivery,42,1
+4258,4927,Wrong Product,87,4
+4259,3181,Payment Issue,46,2
+4260,3033,Payment Issue,89,1
+4261,4886,Payment Issue,49,1
+4262,3930,Payment Issue,62,3
+4263,428,Damaged Product,51,4
+4264,3651,Wrong Product,61,1
+4265,1202,Late Delivery,71,2
+4266,4535,Late Delivery,60,1
+4267,3827,Late Delivery,95,4
+4268,1947,Payment Issue,57,3
+4269,4227,Refund,84,2
+4270,1981,Refund,11,1
+4271,2283,Refund,92,4
+4272,106,Wrong Product,71,5
+4273,1245,Refund,34,3
+4274,889,Damaged Product,11,1
+4275,2039,Late Delivery,30,5
+4276,1619,Payment Issue,95,1
+4277,754,Damaged Product,72,1
+4278,91,Late Delivery,31,3
+4279,2283,Payment Issue,34,3
+4280,3594,Payment Issue,31,1
+4281,4074,Payment Issue,38,1
+4282,1400,Refund,70,4
+4283,2729,Payment Issue,77,4
+4284,1573,Wrong Product,24,1
+4285,796,Late Delivery,82,5
+4286,411,Refund,55,3
+4287,3317,Damaged Product,42,1
+4288,4400,Damaged Product,35,2
+4289,2501,Refund,82,5
+4290,3985,Late Delivery,27,4
+4291,2580,Damaged Product,15,3
+4292,4354,Damaged Product,41,5
+4293,3502,Wrong Product,35,4
+4294,1486,Payment Issue,32,2
+4295,2798,Payment Issue,37,1
+4296,468,Damaged Product,17,4
+4297,4353,Damaged Product,48,1
+4298,534,Late Delivery,45,2
+4299,4180,Refund,5,5
+4300,2374,Wrong Product,35,3
+4301,730,Damaged Product,60,4
+4302,560,Late Delivery,45,1
+4303,2950,Damaged Product,2,2
+4304,2464,Refund,43,3
+4305,2972,Damaged Product,79,4
+4306,864,Refund,8,3
+4307,4121,Refund,70,2
+4308,801,Payment Issue,62,4
+4309,1915,Wrong Product,63,2
+4310,3594,Refund,53,1
+4311,4415,Wrong Product,37,1
+4312,999,Late Delivery,75,4
+4313,4424,Wrong Product,15,4
+4314,2146,Refund,2,2
+4315,577,Refund,19,3
+4316,1000,Late Delivery,60,3
+4317,2315,Damaged Product,23,4
+4318,1367,Refund,43,2
+4319,502,Wrong Product,45,4
+4320,3586,Payment Issue,10,1
+4321,3434,Refund,82,4
+4322,91,Damaged Product,13,3
+4323,3130,Payment Issue,70,3
+4324,2221,Late Delivery,14,4
+4325,2609,Refund,61,1
+4326,730,Wrong Product,48,5
+4327,806,Payment Issue,5,1
+4328,364,Wrong Product,86,5
+4329,533,Refund,94,2
+4330,1612,Wrong Product,42,1
+4331,1155,Refund,22,5
+4332,3912,Refund,3,3
+4333,731,Wrong Product,92,4
+4334,3869,Payment Issue,50,2
+4335,1985,Refund,53,1
+4336,3281,Wrong Product,45,3
+4337,4612,Refund,16,4
+4338,3545,Payment Issue,74,2
+4339,1867,Refund,84,1
+4340,3865,Payment Issue,18,5
+4341,2103,Late Delivery,56,2
+4342,1924,Wrong Product,21,2
+4343,1736,Wrong Product,78,1
+4344,663,Refund,91,1
+4345,1894,Damaged Product,34,1
+4346,2830,Payment Issue,63,2
+4347,3528,Refund,49,1
+4348,443,Damaged Product,84,5
+4349,377,Wrong Product,61,3
+4350,1627,Damaged Product,7,4
+4351,3834,Damaged Product,82,5
+4352,2011,Wrong Product,22,4
+4353,3686,Late Delivery,75,2
+4354,2061,Payment Issue,30,1
+4355,2074,Wrong Product,33,5
+4356,3792,Payment Issue,93,2
+4357,764,Refund,82,1
+4358,4133,Wrong Product,44,2
+4359,4358,Wrong Product,50,2
+4360,4089,Refund,43,3
+4361,4557,Late Delivery,92,4
+4362,4702,Damaged Product,72,3
+4363,138,Damaged Product,48,5
+4364,838,Refund,90,5
+4365,4731,Wrong Product,12,1
+4366,4551,Refund,44,4
+4367,4567,Wrong Product,81,5
+4368,2490,Payment Issue,4,1
+4369,534,Payment Issue,69,1
+4370,2485,Wrong Product,85,1
+4371,4059,Late Delivery,70,1
+4372,2117,Refund,60,3
+4373,4793,Payment Issue,59,1
+4374,580,Wrong Product,45,2
+4375,51,Payment Issue,51,3
+4376,689,Refund,34,4
+4377,2575,Damaged Product,54,3
+4378,748,Late Delivery,71,4
+4379,2164,Refund,12,4
+4380,3656,Late Delivery,18,3
+4381,4620,Payment Issue,58,4
+4382,4737,Damaged Product,3,3
+4383,2132,Refund,15,2
+4384,3349,Payment Issue,13,3
+4385,968,Late Delivery,80,4
+4386,4186,Refund,67,2
+4387,2735,Payment Issue,67,4
+4388,4733,Damaged Product,88,3
+4389,4395,Payment Issue,45,2
+4390,4376,Wrong Product,29,4
+4391,2302,Damaged Product,21,5
+4392,3286,Refund,67,4
+4393,4616,Damaged Product,34,5
+4394,2847,Wrong Product,47,4
+4395,1559,Wrong Product,71,3
+4396,1263,Wrong Product,7,4
+4397,2959,Damaged Product,43,3
+4398,2906,Payment Issue,67,2
+4399,3831,Refund,25,4
+4400,4393,Payment Issue,48,3
+4401,933,Refund,81,1
+4402,3395,Payment Issue,34,3
+4403,2579,Late Delivery,80,5
+4404,4325,Damaged Product,72,4
+4405,4423,Refund,10,5
+4406,2803,Wrong Product,15,4
+4407,3161,Wrong Product,82,4
+4408,4995,Wrong Product,85,1
+4409,2069,Payment Issue,86,4
+4410,3434,Damaged Product,76,3
+4411,3027,Refund,88,2
+4412,2342,Refund,72,3
+4413,254,Payment Issue,38,3
+4414,636,Refund,64,3
+4415,1410,Late Delivery,62,1
+4416,3500,Damaged Product,31,3
+4417,871,Refund,29,1
+4418,738,Refund,13,3
+4419,3910,Refund,71,3
+4420,4945,Wrong Product,31,2
+4421,1066,Wrong Product,41,5
+4422,915,Wrong Product,20,5
+4423,1707,Late Delivery,80,1
+4424,3969,Payment Issue,36,5
+4425,4879,Late Delivery,32,1
+4426,4937,Damaged Product,48,5
+4427,4920,Refund,20,5
+4428,254,Wrong Product,41,2
+4429,2271,Payment Issue,45,2
+4430,1317,Payment Issue,33,2
+4431,1505,Payment Issue,35,5
+4432,1859,Wrong Product,85,4
+4433,2735,Late Delivery,37,2
+4434,1806,Wrong Product,95,4
+4435,1919,Late Delivery,43,2
+4436,858,Damaged Product,67,1
+4437,2154,Late Delivery,76,4
+4438,4223,Wrong Product,33,3
+4439,1886,Payment Issue,63,5
+4440,3574,Wrong Product,91,5
+4441,4314,Payment Issue,67,3
+4442,1014,Refund,26,2
+4443,557,Damaged Product,53,5
+4444,2742,Payment Issue,28,4
+4445,1518,Payment Issue,53,2
+4446,4851,Late Delivery,88,1
+4447,165,Wrong Product,90,2
+4448,883,Wrong Product,17,2
+4449,4337,Payment Issue,27,4
+4450,4326,Payment Issue,1,1
+4451,1566,Wrong Product,82,2
+4452,1102,Wrong Product,68,4
+4453,4140,Damaged Product,51,1
+4454,4780,Late Delivery,80,2
+4455,3125,Damaged Product,25,5
+4456,1788,Payment Issue,2,2
+4457,1318,Refund,91,2
+4458,4428,Refund,50,1
+4459,4436,Damaged Product,20,1
+4460,3318,Wrong Product,15,3
+4461,1905,Wrong Product,51,5
+4462,1735,Damaged Product,47,1
+4463,2079,Payment Issue,46,3
+4464,1024,Payment Issue,4,2
+4465,1213,Wrong Product,36,4
+4466,951,Damaged Product,71,4
+4467,4175,Refund,95,3
+4468,3085,Payment Issue,66,1
+4469,354,Damaged Product,62,5
+4470,2647,Payment Issue,64,1
+4471,2747,Refund,67,3
+4472,3747,Wrong Product,82,2
+4473,4795,Damaged Product,84,2
+4474,118,Wrong Product,25,3
+4475,4725,Damaged Product,1,3
+4476,4286,Payment Issue,63,2
+4477,3784,Late Delivery,72,4
+4478,883,Damaged Product,50,4
+4479,1309,Late Delivery,13,3
+4480,3122,Wrong Product,38,3
+4481,1991,Wrong Product,73,5
+4482,3250,Late Delivery,55,3
+4483,3305,Damaged Product,34,3
+4484,4057,Damaged Product,27,1
+4485,936,Damaged Product,14,3
+4486,2691,Refund,23,4
+4487,2729,Late Delivery,45,3
+4488,4004,Wrong Product,57,3
+4489,3733,Late Delivery,7,5
+4490,2553,Wrong Product,6,1
+4491,233,Damaged Product,11,4
+4492,4551,Refund,77,2
+4493,4315,Late Delivery,17,3
+4494,3192,Wrong Product,35,5
+4495,3586,Wrong Product,66,1
+4496,1548,Damaged Product,25,3
+4497,1512,Damaged Product,67,3
+4498,4962,Late Delivery,15,1
+4499,3675,Payment Issue,62,1
+4500,1472,Wrong Product,23,2
+4501,1494,Damaged Product,18,5
+4502,3754,Damaged Product,87,1
+4503,2307,Wrong Product,71,2
+4504,800,Wrong Product,69,2
+4505,4307,Refund,7,2
+4506,2959,Damaged Product,25,2
+4507,3899,Payment Issue,76,2
+4508,1196,Late Delivery,44,2
+4509,4904,Payment Issue,68,3
+4510,348,Refund,76,4
+4511,2662,Wrong Product,24,4
+4512,1403,Payment Issue,40,2
+4513,27,Payment Issue,72,3
+4514,3785,Wrong Product,65,3
+4515,2189,Late Delivery,61,5
+4516,4468,Wrong Product,22,3
+4517,243,Refund,54,5
+4518,4189,Wrong Product,36,3
+4519,299,Late Delivery,79,4
+4520,1938,Refund,24,1
+4521,1951,Damaged Product,8,4
+4522,4789,Payment Issue,95,2
+4523,3267,Late Delivery,82,1
+4524,4347,Late Delivery,4,2
+4525,4341,Payment Issue,63,2
+4526,1497,Damaged Product,69,5
+4527,1208,Payment Issue,76,4
+4528,1915,Damaged Product,70,4
+4529,3185,Late Delivery,41,4
+4530,1187,Refund,5,2
+4531,1704,Late Delivery,64,5
+4532,2688,Wrong Product,72,5
+4533,1383,Damaged Product,44,3
+4534,2953,Late Delivery,76,1
+4535,4001,Damaged Product,20,3
+4536,4405,Damaged Product,77,2
+4537,3154,Damaged Product,54,2
+4538,2741,Payment Issue,35,3
+4539,331,Refund,95,4
+4540,1915,Payment Issue,30,1
+4541,1369,Wrong Product,30,2
+4542,3138,Refund,26,5
+4543,2938,Late Delivery,19,4
+4544,2921,Wrong Product,4,2
+4545,2620,Refund,16,5
+4546,2722,Payment Issue,76,2
+4547,194,Damaged Product,21,5
+4548,4602,Wrong Product,16,5
+4549,181,Wrong Product,11,4
+4550,902,Payment Issue,88,4
+4551,4145,Late Delivery,10,4
+4552,1482,Late Delivery,51,5
+4553,3784,Wrong Product,40,1
+4554,1270,Late Delivery,22,5
+4555,1552,Payment Issue,56,3
+4556,1559,Payment Issue,50,4
+4557,3821,Wrong Product,31,2
+4558,3571,Wrong Product,79,5
+4559,850,Damaged Product,1,2
+4560,2144,Refund,65,4
+4561,1554,Damaged Product,41,2
+4562,975,Payment Issue,5,5
+4563,2169,Damaged Product,23,5
+4564,1023,Payment Issue,15,5
+4565,3559,Damaged Product,66,4
+4566,2219,Damaged Product,17,4
+4567,4053,Late Delivery,47,5
+4568,2941,Wrong Product,57,3
+4569,447,Late Delivery,22,5
+4570,2499,Wrong Product,17,4
+4571,734,Refund,79,5
+4572,4561,Late Delivery,37,4
+4573,2242,Late Delivery,2,1
+4574,1650,Late Delivery,23,4
+4575,2503,Late Delivery,61,2
+4576,3364,Wrong Product,25,3
+4577,2339,Damaged Product,14,1
+4578,4889,Wrong Product,94,2
+4579,3865,Wrong Product,31,5
+4580,1034,Refund,34,4
+4581,4898,Refund,60,4
+4582,4343,Wrong Product,57,2
+4583,2846,Wrong Product,30,4
+4584,2502,Payment Issue,22,4
+4585,229,Payment Issue,49,5
+4586,1541,Damaged Product,57,3
+4587,2503,Refund,22,4
+4588,927,Late Delivery,3,3
+4589,3479,Payment Issue,51,3
+4590,4038,Wrong Product,28,3
+4591,276,Damaged Product,29,1
+4592,138,Refund,38,5
+4593,4612,Damaged Product,35,5
+4594,3787,Wrong Product,34,1
+4595,1207,Late Delivery,31,2
+4596,3745,Late Delivery,49,1
+4597,2104,Damaged Product,93,4
+4598,1523,Refund,64,5
+4599,3078,Wrong Product,37,3
+4600,3131,Late Delivery,67,4
+4601,4482,Late Delivery,28,4
+4602,227,Late Delivery,16,5
+4603,483,Late Delivery,77,5
+4604,3874,Late Delivery,63,3
+4605,4894,Late Delivery,29,1
+4606,4222,Refund,59,3
+4607,1838,Payment Issue,79,4
+4608,2799,Wrong Product,7,2
+4609,1794,Wrong Product,30,1
+4610,1976,Damaged Product,58,2
+4611,4467,Wrong Product,20,3
+4612,3630,Payment Issue,36,5
+4613,4699,Late Delivery,86,4
+4614,509,Refund,12,3
+4615,3314,Late Delivery,12,2
+4616,404,Payment Issue,88,5
+4617,1340,Wrong Product,32,1
+4618,3801,Late Delivery,63,4
+4619,3045,Damaged Product,58,5
+4620,3108,Damaged Product,24,2
+4621,190,Refund,46,5
+4622,2591,Wrong Product,80,2
+4623,933,Wrong Product,3,3
+4624,4219,Damaged Product,37,4
+4625,4361,Payment Issue,84,2
+4626,4851,Wrong Product,88,2
+4627,3600,Wrong Product,9,5
+4628,3332,Payment Issue,70,1
+4629,2694,Wrong Product,25,1
+4630,3289,Late Delivery,53,2
+4631,2996,Refund,64,1
+4632,2369,Refund,1,1
+4633,3899,Late Delivery,45,2
+4634,1944,Damaged Product,28,4
+4635,3851,Refund,82,4
+4636,18,Payment Issue,90,5
+4637,1039,Late Delivery,18,3
+4638,189,Late Delivery,40,3
+4639,3891,Refund,38,5
+4640,1337,Damaged Product,84,5
+4641,1247,Payment Issue,58,1
+4642,4082,Wrong Product,42,1
+4643,523,Wrong Product,94,4
+4644,2435,Damaged Product,87,2
+4645,1015,Damaged Product,82,1
+4646,2238,Payment Issue,9,3
+4647,3923,Late Delivery,63,5
+4648,119,Wrong Product,83,1
+4649,129,Late Delivery,67,5
+4650,3339,Wrong Product,41,4
+4651,209,Payment Issue,63,4
+4652,379,Wrong Product,50,5
+4653,3978,Wrong Product,45,2
+4654,897,Damaged Product,60,3
+4655,1583,Wrong Product,18,3
+4656,3454,Payment Issue,27,1
+4657,4275,Refund,34,5
+4658,2484,Refund,19,3
+4659,2653,Damaged Product,21,5
+4660,1249,Payment Issue,11,5
+4661,2143,Refund,4,2
+4662,425,Wrong Product,4,4
+4663,3085,Damaged Product,94,5
+4664,2699,Payment Issue,70,4
+4665,3559,Damaged Product,90,4
+4666,4262,Wrong Product,37,2
+4667,2944,Damaged Product,95,3
+4668,413,Refund,34,2
+4669,1783,Damaged Product,87,1
+4670,1079,Wrong Product,41,4
+4671,3992,Refund,73,3
+4672,2044,Late Delivery,75,3
+4673,1854,Late Delivery,17,4
+4674,95,Late Delivery,87,2
+4675,1840,Refund,7,2
+4676,1513,Payment Issue,84,5
+4677,4944,Late Delivery,17,3
+4678,2375,Payment Issue,85,3
+4679,1461,Refund,81,4
+4680,1796,Wrong Product,36,4
+4681,1691,Damaged Product,49,3
+4682,861,Payment Issue,5,5
+4683,798,Late Delivery,50,4
+4684,56,Wrong Product,4,2
+4685,1947,Damaged Product,80,3
+4686,2532,Damaged Product,80,2
+4687,48,Payment Issue,36,2
+4688,2690,Wrong Product,58,5
+4689,4969,Late Delivery,39,2
+4690,1657,Damaged Product,78,4
+4691,2611,Damaged Product,93,3
+4692,2440,Damaged Product,65,1
+4693,1601,Payment Issue,24,4
+4694,1505,Wrong Product,31,4
+4695,3364,Late Delivery,14,2
+4696,65,Payment Issue,79,4
+4697,544,Payment Issue,84,4
+4698,1050,Damaged Product,31,2
+4699,4350,Damaged Product,92,5
+4700,1285,Refund,42,5
+4701,1073,Wrong Product,13,4
+4702,4945,Wrong Product,76,3
+4703,416,Wrong Product,11,3
+4704,1792,Late Delivery,67,4
+4705,1856,Refund,88,3
+4706,2108,Damaged Product,3,2
+4707,3206,Payment Issue,65,2
+4708,1809,Wrong Product,71,2
+4709,3345,Refund,68,3
+4710,680,Payment Issue,57,1
+4711,402,Wrong Product,12,3
+4712,4317,Payment Issue,41,1
+4713,2565,Damaged Product,70,5
+4714,2681,Wrong Product,88,1
+4715,33,Damaged Product,74,2
+4716,3429,Damaged Product,7,5
+4717,350,Damaged Product,10,2
+4718,2262,Wrong Product,54,1
+4719,2301,Payment Issue,51,5
+4720,2663,Damaged Product,77,2
+4721,961,Refund,41,5
+4722,3700,Wrong Product,57,1
+4723,1969,Wrong Product,67,5
+4724,4826,Late Delivery,56,1
+4725,3172,Late Delivery,45,1
+4726,147,Refund,44,1
+4727,2502,Refund,62,3
+4728,2393,Late Delivery,77,3
+4729,2275,Late Delivery,60,1
+4730,2913,Refund,50,1
+4731,4011,Late Delivery,16,2
+4732,3655,Late Delivery,18,4
+4733,4283,Late Delivery,83,3
+4734,1924,Payment Issue,30,3
+4735,2028,Late Delivery,4,1
+4736,1169,Late Delivery,56,4
+4737,4532,Refund,90,1
+4738,1049,Damaged Product,23,4
+4739,171,Late Delivery,63,2
+4740,4573,Payment Issue,63,4
+4741,836,Late Delivery,85,4
+4742,3432,Late Delivery,66,5
+4743,1986,Wrong Product,84,5
+4744,2341,Payment Issue,15,2
+4745,1203,Late Delivery,95,2
+4746,2628,Late Delivery,37,5
+4747,1337,Late Delivery,50,4
+4748,3799,Refund,35,5
+4749,854,Damaged Product,77,1
+4750,1379,Wrong Product,41,5
+4751,4113,Payment Issue,37,5
+4752,2473,Damaged Product,26,2
+4753,675,Refund,44,4
+4754,504,Payment Issue,94,1
+4755,2440,Refund,62,4
+4756,4995,Wrong Product,5,5
+4757,2109,Refund,89,1
+4758,3771,Payment Issue,67,2
+4759,4973,Late Delivery,81,1
+4760,3067,Payment Issue,95,1
+4761,1599,Damaged Product,41,2
+4762,3663,Refund,9,1
+4763,460,Damaged Product,15,5
+4764,1482,Payment Issue,92,4
+4765,1642,Late Delivery,33,5
+4766,1374,Payment Issue,88,1
+4767,2169,Damaged Product,76,1
+4768,3665,Refund,38,1
+4769,992,Refund,77,2
+4770,4550,Late Delivery,41,5
+4771,758,Late Delivery,53,5
+4772,131,Payment Issue,58,5
+4773,4888,Late Delivery,46,3
+4774,3772,Payment Issue,30,1
+4775,4208,Payment Issue,36,1
+4776,4153,Payment Issue,57,2
+4777,1366,Damaged Product,58,1
+4778,4795,Wrong Product,94,3
+4779,3948,Late Delivery,92,2
+4780,2885,Refund,6,1
+4781,557,Refund,32,3
+4782,3584,Payment Issue,66,2
+4783,668,Wrong Product,51,2
+4784,1441,Payment Issue,23,5
+4785,2008,Damaged Product,30,2
+4786,1048,Refund,3,4
+4787,4770,Late Delivery,37,2
+4788,4059,Late Delivery,19,3
+4789,2394,Late Delivery,71,3
+4790,3220,Late Delivery,8,3
+4791,4000,Refund,75,2
+4792,631,Payment Issue,32,4
+4793,4373,Refund,44,1
+4794,4774,Wrong Product,79,1
+4795,702,Late Delivery,84,3
+4796,975,Payment Issue,74,4
+4797,4384,Damaged Product,57,5
+4798,1675,Refund,95,3
+4799,2713,Late Delivery,72,3
+4800,2473,Payment Issue,42,4
+4801,642,Damaged Product,2,5
+4802,654,Late Delivery,14,2
+4803,4222,Payment Issue,49,1
+4804,3602,Payment Issue,59,2
+4805,350,Damaged Product,64,3
+4806,2629,Refund,10,1
+4807,2472,Damaged Product,36,3
+4808,3675,Refund,79,4
+4809,2981,Payment Issue,10,3
+4810,536,Wrong Product,33,4
+4811,4633,Damaged Product,48,4
+4812,4786,Refund,31,1
+4813,2714,Wrong Product,30,5
+4814,3526,Wrong Product,4,2
+4815,3989,Refund,6,3
+4816,1622,Wrong Product,94,4
+4817,1148,Payment Issue,46,2
+4818,963,Payment Issue,3,3
+4819,716,Damaged Product,59,5
+4820,4872,Refund,30,1
+4821,3304,Late Delivery,89,3
+4822,1525,Late Delivery,55,1
+4823,3286,Refund,12,5
+4824,4946,Wrong Product,17,4
+4825,4946,Wrong Product,94,4
+4826,1971,Damaged Product,66,4
+4827,61,Wrong Product,34,3
+4828,2792,Late Delivery,56,5
+4829,664,Wrong Product,19,5
+4830,3534,Wrong Product,54,4
+4831,2553,Late Delivery,4,5
+4832,2694,Late Delivery,92,5
+4833,3001,Wrong Product,64,4
+4834,1134,Payment Issue,15,4
+4835,1739,Damaged Product,54,1
+4836,314,Late Delivery,90,1
+4837,2888,Payment Issue,83,1
+4838,1807,Refund,58,5
+4839,4588,Damaged Product,79,5
+4840,1505,Refund,84,5
+4841,4042,Wrong Product,75,1
+4842,3995,Late Delivery,54,2
+4843,2269,Late Delivery,18,2
+4844,1368,Refund,85,3
+4845,2277,Refund,69,3
+4846,4685,Late Delivery,44,2
+4847,2594,Refund,72,3
+4848,1994,Damaged Product,12,4
+4849,818,Refund,86,5
+4850,4208,Refund,67,3
+4851,697,Late Delivery,56,2
+4852,4445,Wrong Product,78,2
+4853,785,Wrong Product,96,2
+4854,4359,Payment Issue,53,2
+4855,964,Refund,65,5
+4856,1762,Wrong Product,86,3
+4857,3168,Damaged Product,20,5
+4858,1040,Damaged Product,52,2
+4859,5000,Payment Issue,25,2
+4860,615,Late Delivery,51,4
+4861,3611,Late Delivery,64,5
+4862,684,Payment Issue,82,1
+4863,4789,Late Delivery,28,2
+4864,4863,Refund,74,3
+4865,4685,Wrong Product,79,3
+4866,938,Late Delivery,95,1
+4867,2618,Wrong Product,88,1
+4868,45,Refund,52,4
+4869,3296,Payment Issue,24,3
+4870,1337,Payment Issue,70,5
+4871,2461,Damaged Product,16,2
+4872,1540,Payment Issue,15,3
+4873,2618,Damaged Product,73,1
+4874,4342,Wrong Product,48,4
+4875,2810,Payment Issue,47,1
+4876,726,Late Delivery,10,1
+4877,1108,Late Delivery,4,2
+4878,717,Late Delivery,11,5
+4879,3709,Refund,76,2
+4880,1643,Wrong Product,65,1
+4881,1993,Payment Issue,83,1
+4882,4880,Wrong Product,25,5
+4883,4398,Payment Issue,20,5
+4884,3198,Payment Issue,55,1
+4885,4804,Wrong Product,70,2
+4886,2532,Late Delivery,65,3
+4887,3566,Payment Issue,79,2
+4888,2331,Refund,84,2
+4889,4701,Damaged Product,58,5
+4890,2101,Damaged Product,61,4
+4891,3437,Damaged Product,47,5
+4892,2236,Wrong Product,93,1
+4893,3668,Refund,16,1
+4894,4715,Refund,58,4
+4895,4916,Payment Issue,69,5
+4896,1542,Payment Issue,23,1
+4897,4167,Refund,57,1
+4898,3933,Late Delivery,10,4
+4899,3847,Wrong Product,63,3
+4900,295,Payment Issue,52,4
+4901,4888,Payment Issue,94,4
+4902,4123,Refund,50,4
+4903,291,Refund,76,5
+4904,1225,Wrong Product,7,1
+4905,3775,Refund,81,4
+4906,2894,Damaged Product,17,1
+4907,1268,Wrong Product,8,2
+4908,1413,Payment Issue,39,3
+4909,131,Payment Issue,67,4
+4910,4247,Wrong Product,57,2
+4911,1682,Refund,22,2
+4912,511,Refund,96,5
+4913,3623,Payment Issue,88,2
+4914,3080,Damaged Product,50,5
+4915,1695,Damaged Product,73,5
+4916,1429,Refund,63,5
+4917,2355,Refund,54,3
+4918,1149,Wrong Product,73,4
+4919,687,Payment Issue,12,3
+4920,3870,Late Delivery,84,3
+4921,4908,Payment Issue,9,2
+4922,2483,Payment Issue,60,1
+4923,3042,Late Delivery,29,2
+4924,829,Refund,62,1
+4925,3874,Refund,82,4
+4926,1606,Wrong Product,40,1
+4927,4004,Payment Issue,25,3
+4928,1029,Damaged Product,96,3
+4929,1493,Damaged Product,85,5
+4930,1458,Damaged Product,59,4
+4931,4171,Wrong Product,60,2
+4932,30,Damaged Product,76,3
+4933,1742,Payment Issue,6,5
+4934,1391,Late Delivery,38,5
+4935,203,Refund,75,2
+4936,4221,Refund,81,3
+4937,124,Payment Issue,55,5
+4938,4525,Wrong Product,61,1
+4939,1070,Payment Issue,85,3
+4940,4527,Payment Issue,47,4
+4941,1180,Refund,17,3
+4942,1139,Refund,81,2
+4943,1241,Wrong Product,73,3
+4944,1036,Damaged Product,63,5
+4945,456,Refund,70,4
+4946,4552,Refund,24,3
+4947,2391,Wrong Product,88,3
+4948,3158,Damaged Product,21,5
+4949,2910,Wrong Product,33,2
+4950,491,Damaged Product,54,1
+4951,611,Damaged Product,32,1
+4952,907,Refund,71,1
+4953,4067,Refund,48,5
+4954,607,Refund,91,1
+4955,3378,Damaged Product,30,4
+4956,3535,Damaged Product,62,2
+4957,4822,Payment Issue,69,4
+4958,704,Damaged Product,81,4
+4959,4873,Late Delivery,63,1
+4960,504,Payment Issue,11,4
+4961,2321,Wrong Product,84,3
+4962,4334,Late Delivery,91,3
+4963,3695,Wrong Product,44,2
+4964,786,Refund,73,3
+4965,2818,Damaged Product,60,4
+4966,4274,Payment Issue,72,1
+4967,3994,Damaged Product,40,3
+4968,1432,Refund,35,1
+4969,2698,Refund,5,4
+4970,1770,Wrong Product,34,5
+4971,2400,Damaged Product,9,2
+4972,2602,Payment Issue,93,3
+4973,2785,Refund,1,4
+4974,3291,Payment Issue,12,4
+4975,1380,Payment Issue,19,2
+4976,3234,Wrong Product,27,3
+4977,1713,Wrong Product,12,5
+4978,4861,Payment Issue,23,5
+4979,3720,Wrong Product,72,2
+4980,3995,Wrong Product,61,1
+4981,2629,Wrong Product,22,4
+4982,4987,Wrong Product,48,5
+4983,3251,Refund,95,3
+4984,4109,Damaged Product,50,1
+4985,218,Refund,79,5
+4986,59,Damaged Product,50,1
+4987,394,Damaged Product,10,4
+4988,3139,Damaged Product,94,4
+4989,2539,Payment Issue,84,1
+4990,3555,Damaged Product,86,2
+4991,1949,Payment Issue,77,1
+4992,4108,Wrong Product,9,2
+4993,2247,Refund,46,3
+4994,1372,Refund,84,3
+4995,135,Payment Issue,83,3
+4996,1077,Wrong Product,71,3
+4997,3141,Refund,38,3
+4998,3385,Refund,20,1
+4999,4742,Wrong Product,92,5
+5000,559,Damaged Product,37,2
+5001,2397,Late Delivery,12,3
+5002,2116,Damaged Product,54,5
+5003,4564,Refund,40,3
+5004,919,Wrong Product,56,4
+5005,499,Late Delivery,42,5
+5006,3517,Damaged Product,28,2
+5007,3785,Refund,34,2
+5008,3281,Damaged Product,82,3
+5009,1283,Late Delivery,7,2
+5010,3476,Wrong Product,74,1
+5011,2048,Damaged Product,82,1
+5012,579,Damaged Product,28,1
+5013,3452,Payment Issue,85,5
+5014,953,Wrong Product,59,3
+5015,2201,Refund,40,1
+5016,4316,Wrong Product,64,5
+5017,3211,Late Delivery,68,5
+5018,2399,Wrong Product,74,5
+5019,1988,Refund,27,1
+5020,4927,Payment Issue,38,2
+5021,92,Damaged Product,30,5
+5022,2164,Damaged Product,84,4
+5023,855,Wrong Product,42,3
+5024,3690,Wrong Product,68,5
+5025,3656,Refund,28,2
+5026,2548,Damaged Product,66,3
+5027,3976,Damaged Product,53,3
+5028,3820,Wrong Product,65,3
+5029,191,Payment Issue,51,4
+5030,4134,Payment Issue,54,3
+5031,1219,Refund,33,5
+5032,553,Refund,64,3
+5033,3943,Damaged Product,16,1
+5034,3218,Payment Issue,34,5
+5035,2132,Damaged Product,24,2
+5036,621,Damaged Product,30,3
+5037,3217,Late Delivery,48,1
+5038,1992,Refund,53,1
+5039,1745,Refund,32,2
+5040,2331,Late Delivery,69,4
+5041,3232,Late Delivery,74,5
+5042,3808,Payment Issue,31,2
+5043,3964,Refund,22,3
+5044,2074,Late Delivery,70,5
+5045,4564,Refund,53,5
+5046,1911,Refund,77,5
+5047,4996,Wrong Product,5,5
+5048,1771,Refund,67,2
+5049,3484,Payment Issue,1,5
+5050,3433,Payment Issue,13,1
+5051,3984,Wrong Product,27,2
+5052,165,Late Delivery,55,4
+5053,3363,Refund,28,1
+5054,1803,Wrong Product,17,3
+5055,3183,Late Delivery,14,4
+5056,52,Refund,75,3
+5057,4505,Payment Issue,66,5
+5058,810,Payment Issue,47,3
+5059,499,Wrong Product,28,4
+5060,2881,Wrong Product,95,2
+5061,2507,Damaged Product,85,3
+5062,609,Wrong Product,3,5
+5063,1362,Wrong Product,73,4
+5064,1157,Late Delivery,11,3
+5065,3206,Damaged Product,6,5
+5066,3109,Damaged Product,12,1
+5067,2187,Payment Issue,37,3
+5068,4821,Late Delivery,42,1
+5069,3170,Damaged Product,94,2
+5070,2191,Damaged Product,85,1
+5071,4003,Wrong Product,5,2
+5072,1479,Wrong Product,92,4
+5073,1661,Damaged Product,2,5
+5074,502,Refund,66,3
+5075,2626,Wrong Product,27,5
+5076,3885,Damaged Product,79,4
+5077,4027,Payment Issue,33,5
+5078,3582,Payment Issue,69,1
+5079,3759,Wrong Product,37,5
+5080,1957,Late Delivery,73,1
+5081,3226,Wrong Product,7,5
+5082,3380,Refund,28,5
+5083,462,Refund,45,5
+5084,4872,Damaged Product,33,1
+5085,4640,Refund,52,3
+5086,2591,Refund,89,2
+5087,1278,Damaged Product,65,5
+5088,3934,Wrong Product,19,5
+5089,259,Damaged Product,11,4
+5090,929,Late Delivery,81,1
+5091,4258,Payment Issue,65,5
+5092,3255,Late Delivery,57,2
+5093,2855,Late Delivery,41,1
+5094,2611,Refund,75,4
+5095,2162,Refund,27,4
+5096,4187,Payment Issue,7,4
+5097,1403,Late Delivery,56,1
+5098,1333,Late Delivery,34,4
+5099,377,Wrong Product,21,3
+5100,16,Payment Issue,5,5
+5101,103,Damaged Product,45,5
+5102,1357,Refund,54,2
+5103,541,Payment Issue,38,4
+5104,4160,Late Delivery,53,3
+5105,735,Damaged Product,56,4
+5106,4969,Refund,14,4
+5107,4514,Damaged Product,26,2
+5108,1992,Refund,19,4
+5109,2302,Payment Issue,40,4
+5110,816,Wrong Product,58,5
+5111,1783,Payment Issue,82,3
+5112,2908,Late Delivery,49,5
+5113,4909,Late Delivery,80,5
+5114,1661,Late Delivery,87,2
+5115,51,Late Delivery,35,3
+5116,4559,Wrong Product,87,4
+5117,128,Wrong Product,23,5
+5118,2849,Refund,36,3
+5119,1531,Wrong Product,39,3
+5120,4512,Wrong Product,37,1
+5121,461,Damaged Product,41,5
+5122,4551,Refund,95,1
+5123,4879,Payment Issue,22,1
+5124,4970,Wrong Product,31,4
+5125,3618,Refund,47,4
+5126,2070,Wrong Product,49,4
+5127,298,Refund,19,2
+5128,4923,Late Delivery,69,2
+5129,1866,Damaged Product,84,5
+5130,1267,Wrong Product,28,2
+5131,4596,Refund,35,3
+5132,4562,Refund,92,4
+5133,1443,Late Delivery,16,1
+5134,2528,Payment Issue,70,1
+5135,4218,Refund,56,3
+5136,2169,Late Delivery,41,5
+5137,1391,Damaged Product,19,2
+5138,1387,Wrong Product,67,3
+5139,2179,Payment Issue,87,3
+5140,210,Damaged Product,7,2
+5141,3200,Wrong Product,62,1
+5142,1500,Payment Issue,93,5
+5143,3634,Late Delivery,13,4
+5144,4741,Wrong Product,43,3
+5145,3362,Wrong Product,29,4
+5146,3454,Payment Issue,29,4
+5147,3303,Damaged Product,65,4
+5148,3566,Damaged Product,20,5
+5149,1793,Damaged Product,32,5
+5150,4329,Late Delivery,16,5
+5151,1646,Late Delivery,55,2
+5152,136,Payment Issue,54,4
+5153,2333,Refund,36,4
+5154,3875,Late Delivery,53,5
+5155,1186,Payment Issue,71,3
+5156,2402,Late Delivery,56,3
+5157,1100,Damaged Product,94,4
+5158,3871,Damaged Product,49,2
+5159,2966,Late Delivery,79,4
+5160,603,Wrong Product,31,5
+5161,846,Wrong Product,37,3
+5162,3956,Wrong Product,92,2
+5163,3315,Wrong Product,54,4
+5164,4797,Damaged Product,65,4
+5165,190,Wrong Product,83,4
+5166,569,Late Delivery,93,3
+5167,4626,Damaged Product,95,3
+5168,716,Late Delivery,23,5
+5169,2341,Payment Issue,93,5
+5170,836,Payment Issue,72,5
+5171,2593,Late Delivery,92,5
+5172,3647,Damaged Product,31,3
+5173,1816,Wrong Product,3,4
+5174,4491,Damaged Product,86,5
+5175,3982,Wrong Product,95,2
+5176,135,Refund,84,3
+5177,1130,Payment Issue,13,5
+5178,4516,Payment Issue,13,2
+5179,2693,Damaged Product,4,3
+5180,2054,Refund,55,5
+5181,2736,Damaged Product,1,3
+5182,4230,Damaged Product,31,5
+5183,4326,Damaged Product,19,3
+5184,1001,Late Delivery,9,4
+5185,595,Payment Issue,41,3
+5186,2687,Damaged Product,4,5
+5187,3699,Payment Issue,57,2
+5188,180,Damaged Product,13,1
+5189,3468,Wrong Product,93,2
+5190,1657,Wrong Product,74,1
+5191,182,Damaged Product,21,4
+5192,4897,Damaged Product,69,1
+5193,1549,Refund,83,5
+5194,2519,Late Delivery,55,2
+5195,2725,Late Delivery,28,2
+5196,2876,Wrong Product,37,5
+5197,3076,Refund,33,2
+5198,4350,Late Delivery,31,1
+5199,3805,Refund,56,5
+5200,1285,Damaged Product,61,1
+5201,306,Wrong Product,7,5
+5202,427,Wrong Product,28,3
+5203,311,Payment Issue,32,2
+5204,364,Wrong Product,46,4
+5205,1698,Refund,55,5
+5206,3977,Wrong Product,8,2
+5207,4321,Late Delivery,13,1
+5208,4520,Wrong Product,66,5
+5209,2448,Refund,60,5
+5210,2075,Refund,95,5
+5211,293,Wrong Product,62,4
+5212,3712,Payment Issue,81,5
+5213,1429,Wrong Product,17,1
+5214,4901,Damaged Product,46,1
+5215,3687,Payment Issue,51,5
+5216,1005,Refund,13,5
+5217,4799,Wrong Product,21,2
+5218,206,Late Delivery,44,3
+5219,1917,Wrong Product,19,2
+5220,1843,Damaged Product,57,2
+5221,2933,Late Delivery,13,4
+5222,1035,Wrong Product,2,5
+5223,1307,Refund,92,2
+5224,2564,Damaged Product,5,5
+5225,2508,Payment Issue,6,5
+5226,748,Refund,28,3
+5227,3316,Damaged Product,64,4
+5228,212,Late Delivery,86,4
+5229,1750,Late Delivery,19,1
+5230,3890,Late Delivery,85,3
+5231,4819,Refund,69,3
+5232,4672,Payment Issue,66,3
+5233,9,Wrong Product,66,4
+5234,3975,Damaged Product,87,3
+5235,1050,Refund,5,4
+5236,265,Payment Issue,50,5
+5237,1316,Damaged Product,79,4
+5238,2287,Late Delivery,19,2
+5239,2123,Damaged Product,13,5
+5240,3645,Wrong Product,78,2
+5241,1439,Damaged Product,29,4
+5242,2821,Damaged Product,84,1
+5243,4368,Damaged Product,5,2
+5244,2815,Payment Issue,86,5
+5245,4048,Refund,27,1
+5246,2951,Damaged Product,58,4
+5247,1799,Refund,35,2
+5248,4288,Payment Issue,1,4
+5249,483,Wrong Product,54,2
+5250,4549,Late Delivery,13,5
+5251,4722,Refund,72,3
+5252,1866,Late Delivery,14,1
+5253,2889,Payment Issue,52,2
+5254,41,Damaged Product,82,1
+5255,1180,Wrong Product,24,5
+5256,4730,Refund,66,3
+5257,3914,Refund,51,4
+5258,4845,Refund,36,5
+5259,4681,Refund,31,4
+5260,2031,Damaged Product,58,3
+5261,2900,Late Delivery,45,4
+5262,619,Refund,73,4
+5263,2287,Wrong Product,28,3
+5264,2452,Damaged Product,6,2
+5265,4539,Late Delivery,77,4
+5266,3850,Late Delivery,13,2
+5267,1257,Refund,54,5
+5268,3870,Late Delivery,44,5
+5269,47,Wrong Product,41,5
+5270,3580,Damaged Product,10,3
+5271,2485,Wrong Product,89,1
+5272,3585,Refund,64,4
+5273,1951,Damaged Product,63,2
+5274,282,Damaged Product,92,1
+5275,3623,Late Delivery,8,3
+5276,4098,Late Delivery,40,2
+5277,1273,Refund,48,5
+5278,3522,Payment Issue,52,2
+5279,1748,Late Delivery,83,1
+5280,4379,Payment Issue,66,3
+5281,365,Refund,40,1
+5282,1044,Late Delivery,58,3
+5283,1349,Refund,9,3
+5284,2437,Wrong Product,52,4
+5285,366,Damaged Product,40,4
+5286,3357,Late Delivery,93,2
+5287,4436,Refund,62,3
+5288,1541,Damaged Product,83,4
+5289,3570,Wrong Product,60,3
+5290,4047,Payment Issue,39,2
+5291,4465,Late Delivery,33,5
+5292,4074,Refund,20,2
+5293,1852,Damaged Product,46,3
+5294,1074,Late Delivery,14,2
+5295,3037,Damaged Product,85,3
+5296,1759,Damaged Product,73,2
+5297,1532,Payment Issue,52,5
+5298,2232,Payment Issue,2,5
+5299,4682,Payment Issue,89,1
+5300,3339,Damaged Product,88,5
+5301,4866,Refund,64,2
+5302,504,Damaged Product,45,3
+5303,4200,Refund,40,4
+5304,2158,Refund,36,5
+5305,4287,Damaged Product,80,2
+5306,4320,Damaged Product,85,1
+5307,1815,Refund,59,1
+5308,4264,Damaged Product,40,3
+5309,160,Refund,88,4
+5310,3153,Damaged Product,86,5
+5311,2894,Damaged Product,26,5
+5312,941,Refund,55,1
+5313,3094,Late Delivery,84,5
+5314,99,Wrong Product,36,5
+5315,4728,Payment Issue,41,1
+5316,3518,Refund,29,1
+5317,119,Refund,32,5
+5318,3733,Late Delivery,63,5
+5319,1659,Wrong Product,46,2
+5320,1374,Late Delivery,41,1
+5321,1531,Refund,35,4
+5322,3842,Damaged Product,81,1
+5323,3831,Damaged Product,34,1
+5324,661,Damaged Product,55,5
+5325,1170,Payment Issue,56,2
+5326,3958,Late Delivery,66,2
+5327,1513,Payment Issue,43,1
+5328,2692,Payment Issue,44,3
+5329,3044,Late Delivery,30,1
+5330,1403,Payment Issue,23,5
+5331,3646,Damaged Product,31,5
+5332,2439,Late Delivery,45,5
+5333,2357,Wrong Product,20,1
+5334,3669,Wrong Product,16,3
+5335,3367,Damaged Product,58,4
+5336,1479,Wrong Product,58,3
+5337,2405,Wrong Product,50,2
+5338,2339,Late Delivery,92,5
+5339,2366,Late Delivery,56,5
+5340,4394,Wrong Product,19,4
+5341,1679,Damaged Product,78,3
+5342,1263,Payment Issue,80,3
+5343,895,Damaged Product,31,5
+5344,4463,Refund,35,2
+5345,3656,Wrong Product,37,4
+5346,3310,Late Delivery,11,1
+5347,3815,Payment Issue,60,1
+5348,985,Refund,64,4
+5349,2459,Wrong Product,41,5
+5350,2824,Payment Issue,82,5
+5351,1763,Late Delivery,83,4
+5352,1204,Wrong Product,77,4
+5353,3838,Refund,62,2
+5354,2926,Wrong Product,23,1
+5355,4211,Damaged Product,75,4
+5356,4321,Refund,57,5
+5357,1566,Refund,37,4
+5358,3373,Refund,46,1
+5359,3888,Payment Issue,53,2
+5360,532,Wrong Product,47,1
+5361,1281,Refund,27,4
+5362,1263,Wrong Product,54,3
+5363,1012,Payment Issue,21,5
+5364,1751,Damaged Product,77,3
+5365,2206,Refund,73,1
+5366,3980,Damaged Product,53,2
+5367,4734,Refund,22,2
+5368,4806,Late Delivery,57,5
+5369,2447,Late Delivery,94,5
+5370,125,Late Delivery,58,3
+5371,3137,Damaged Product,78,1
+5372,2083,Refund,72,2
+5373,4969,Payment Issue,62,1
+5374,460,Late Delivery,29,2
+5375,891,Payment Issue,93,2
+5376,3236,Damaged Product,33,5
+5377,2812,Late Delivery,59,4
+5378,4055,Late Delivery,82,1
+5379,4951,Wrong Product,25,5
+5380,4138,Late Delivery,69,4
+5381,3870,Payment Issue,63,4
+5382,4849,Damaged Product,76,2
+5383,2706,Payment Issue,14,1
+5384,3768,Wrong Product,12,4
+5385,2153,Damaged Product,24,2
+5386,1584,Refund,27,5
+5387,4046,Refund,4,1
+5388,3581,Payment Issue,71,4
+5389,2359,Refund,65,5
+5390,4848,Late Delivery,84,2
+5391,1314,Refund,29,4
+5392,3769,Payment Issue,23,2
+5393,1578,Wrong Product,27,4
+5394,2030,Late Delivery,36,1
+5395,4664,Wrong Product,61,3
+5396,69,Damaged Product,94,5
+5397,3004,Wrong Product,4,5
+5398,121,Late Delivery,52,4
+5399,3573,Payment Issue,84,3
+5400,751,Wrong Product,94,3
+5401,2125,Late Delivery,72,2
+5402,2925,Payment Issue,69,3
+5403,2929,Late Delivery,88,4
+5404,1341,Damaged Product,76,2
+5405,3836,Refund,48,4
+5406,4974,Payment Issue,64,1
+5407,3673,Payment Issue,59,5
+5408,910,Refund,71,1
+5409,1191,Wrong Product,94,5
+5410,4225,Wrong Product,75,5
+5411,2547,Late Delivery,1,5
+5412,134,Refund,38,1
+5413,4630,Payment Issue,88,2
+5414,3165,Late Delivery,25,2
+5415,2610,Damaged Product,33,2
+5416,4117,Wrong Product,92,3
+5417,2244,Wrong Product,63,4
+5418,1022,Wrong Product,31,4
+5419,2413,Late Delivery,42,4
+5420,3436,Wrong Product,90,4
+5421,4082,Payment Issue,52,2
+5422,2367,Wrong Product,45,5
+5423,4481,Late Delivery,76,2
+5424,189,Wrong Product,96,3
+5425,2205,Wrong Product,37,3
+5426,2331,Damaged Product,33,1
+5427,1855,Wrong Product,77,1
+5428,4566,Payment Issue,36,5
+5429,936,Late Delivery,60,3
+5430,1628,Wrong Product,16,2
+5431,848,Refund,89,1
+5432,3445,Wrong Product,87,3
+5433,1117,Wrong Product,3,2
+5434,4675,Refund,60,3
+5435,1603,Refund,6,2
+5436,1556,Wrong Product,53,2
+5437,202,Damaged Product,80,4
+5438,4984,Damaged Product,34,5
+5439,437,Wrong Product,14,3
+5440,4552,Refund,30,5
+5441,2978,Wrong Product,35,3
+5442,1204,Refund,29,1
+5443,3107,Wrong Product,19,5
+5444,1409,Refund,49,1
+5445,3173,Late Delivery,84,2
+5446,1830,Wrong Product,35,4
+5447,906,Wrong Product,29,2
+5448,459,Damaged Product,20,2
+5449,3076,Late Delivery,22,3
+5450,2095,Late Delivery,75,1
+5451,328,Refund,16,1
+5452,292,Late Delivery,18,4
+5453,3706,Damaged Product,77,3
+5454,3766,Damaged Product,71,2
+5455,255,Late Delivery,55,4
+5456,4575,Damaged Product,47,4
+5457,611,Payment Issue,20,1
+5458,464,Damaged Product,64,4
+5459,699,Damaged Product,69,2
+5460,4780,Late Delivery,2,1
+5461,1398,Late Delivery,55,4
+5462,181,Damaged Product,29,5
+5463,996,Payment Issue,81,4
+5464,4907,Damaged Product,93,5
+5465,1532,Damaged Product,24,5
+5466,1821,Wrong Product,1,4
+5467,3566,Payment Issue,66,3
+5468,4919,Refund,37,2
+5469,4466,Refund,30,3
+5470,4261,Damaged Product,70,4
+5471,3414,Damaged Product,1,3
+5472,4385,Damaged Product,15,1
+5473,2869,Late Delivery,27,4
+5474,3389,Payment Issue,45,2
+5475,4775,Late Delivery,81,3
+5476,1687,Late Delivery,18,5
+5477,3680,Payment Issue,78,3
+5478,3028,Wrong Product,55,2
+5479,1103,Wrong Product,17,5
+5480,3027,Wrong Product,60,5
+5481,4082,Damaged Product,80,4
+5482,314,Damaged Product,47,1
+5483,1364,Late Delivery,45,1
+5484,4855,Wrong Product,24,2
+5485,1169,Refund,61,1
+5486,2742,Late Delivery,33,5
+5487,2825,Refund,93,2
+5488,2801,Payment Issue,32,2
+5489,3573,Payment Issue,70,1
+5490,2766,Wrong Product,31,3
+5491,1817,Damaged Product,23,3
+5492,1479,Wrong Product,70,5
+5493,4495,Payment Issue,43,2
+5494,3778,Late Delivery,26,4
+5495,4335,Refund,32,1
+5496,104,Late Delivery,19,2
+5497,598,Refund,23,1
+5498,3693,Wrong Product,1,3
+5499,681,Late Delivery,3,2
+5500,3875,Payment Issue,42,3
+5501,4961,Refund,62,2
+5502,1401,Payment Issue,39,1
+5503,10,Late Delivery,69,4
+5504,4040,Wrong Product,5,3
+5505,1839,Payment Issue,80,4
+5506,3492,Late Delivery,82,5
+5507,5000,Payment Issue,89,5
+5508,314,Refund,96,3
+5509,1934,Payment Issue,62,1
+5510,3452,Payment Issue,6,2
+5511,2057,Late Delivery,77,4
+5512,1303,Refund,44,5
+5513,4736,Late Delivery,22,4
+5514,4759,Payment Issue,65,4
+5515,1528,Wrong Product,28,1
+5516,4396,Payment Issue,86,5
+5517,643,Payment Issue,5,2
+5518,3734,Refund,88,5
+5519,3793,Refund,68,3
+5520,4515,Wrong Product,83,4
+5521,3943,Refund,96,2
+5522,419,Wrong Product,54,1
+5523,1991,Damaged Product,70,1
+5524,3324,Late Delivery,75,4
+5525,1826,Late Delivery,13,3
+5526,1098,Refund,46,5
+5527,2870,Damaged Product,64,1
+5528,2390,Refund,67,3
+5529,4741,Refund,55,3
+5530,4373,Refund,14,3
+5531,352,Damaged Product,9,5
+5532,4789,Payment Issue,67,5
+5533,1231,Refund,26,4
+5534,584,Payment Issue,62,4
+5535,2301,Wrong Product,13,5
+5536,1158,Late Delivery,50,1
+5537,2484,Wrong Product,23,2
+5538,3658,Late Delivery,48,2
+5539,2034,Damaged Product,71,3
+5540,216,Refund,68,5
+5541,4609,Damaged Product,55,2
+5542,4712,Payment Issue,42,3
+5543,79,Wrong Product,15,3
+5544,4038,Payment Issue,1,4
+5545,3865,Refund,92,5
+5546,2664,Late Delivery,85,3
+5547,2009,Late Delivery,9,3
+5548,3362,Refund,50,5
+5549,3919,Wrong Product,81,2
+5550,1445,Late Delivery,1,5
+5551,2699,Late Delivery,29,4
+5552,4369,Wrong Product,1,2
+5553,838,Wrong Product,12,5
+5554,3468,Refund,85,3
+5555,3748,Damaged Product,9,3
+5556,4643,Wrong Product,42,3
+5557,3391,Refund,15,2
+5558,649,Payment Issue,53,3
+5559,450,Damaged Product,74,5
+5560,2742,Payment Issue,43,3
+5561,2990,Refund,51,2
+5562,2964,Refund,14,2
+5563,3943,Damaged Product,45,2
+5564,4791,Damaged Product,10,3
+5565,481,Payment Issue,7,3
+5566,1857,Wrong Product,38,3
+5567,2528,Payment Issue,25,3
+5568,890,Payment Issue,75,4
+5569,275,Refund,64,1
+5570,1123,Damaged Product,31,2
+5571,2107,Damaged Product,87,3
+5572,2863,Damaged Product,10,3
+5573,1435,Late Delivery,51,3
+5574,4175,Damaged Product,10,1
+5575,3680,Late Delivery,39,3
+5576,2052,Wrong Product,46,2
+5577,1524,Refund,85,5
+5578,481,Late Delivery,22,5
+5579,1171,Payment Issue,94,2
+5580,4680,Damaged Product,59,1
+5581,2935,Refund,40,3
+5582,3091,Late Delivery,53,3
+5583,2496,Late Delivery,34,5
+5584,3227,Late Delivery,11,5
+5585,2808,Wrong Product,70,5
+5586,736,Payment Issue,14,2
+5587,2660,Refund,47,1
+5588,1473,Payment Issue,7,2
+5589,1321,Damaged Product,55,3
+5590,3285,Refund,7,1
+5591,2417,Wrong Product,76,1
+5592,2317,Wrong Product,34,4
+5593,3221,Wrong Product,48,5
+5594,4265,Late Delivery,40,5
+5595,817,Wrong Product,18,5
+5596,2828,Refund,15,2
+5597,4464,Payment Issue,83,1
+5598,3568,Payment Issue,57,1
+5599,4892,Wrong Product,33,3
+5600,1877,Late Delivery,31,1
+5601,4634,Refund,8,3
+5602,2456,Wrong Product,10,3
+5603,1535,Payment Issue,50,5
+5604,3011,Payment Issue,11,5
+5605,3490,Refund,1,4
+5606,2483,Wrong Product,86,1
+5607,4879,Refund,29,3
+5608,1837,Late Delivery,32,1
+5609,3384,Late Delivery,71,2
+5610,4769,Damaged Product,37,5
+5611,2424,Wrong Product,54,5
+5612,2208,Refund,72,1
+5613,3960,Payment Issue,32,3
+5614,2203,Payment Issue,58,5
+5615,2846,Refund,45,1
+5616,2068,Refund,22,5
+5617,4442,Late Delivery,38,1
+5618,541,Late Delivery,70,3
+5619,297,Payment Issue,29,5
+5620,4042,Refund,44,1
+5621,4241,Late Delivery,64,4
+5622,635,Late Delivery,90,3
+5623,19,Damaged Product,12,1
+5624,2632,Late Delivery,92,1
+5625,261,Refund,18,1
+5626,497,Damaged Product,85,1
+5627,3825,Wrong Product,74,2
+5628,1465,Late Delivery,65,4
+5629,3355,Late Delivery,63,3
+5630,2644,Wrong Product,79,3
+5631,1815,Late Delivery,88,5
+5632,3984,Wrong Product,8,2
+5633,1681,Refund,25,5
+5634,3440,Refund,72,5
+5635,3670,Wrong Product,22,5
+5636,870,Late Delivery,9,2
+5637,1519,Damaged Product,90,4
+5638,4318,Late Delivery,77,1
+5639,3119,Damaged Product,49,5
+5640,4847,Late Delivery,5,5
+5641,304,Refund,1,5
+5642,2112,Refund,90,4
+5643,656,Late Delivery,88,4
+5644,2107,Damaged Product,12,4
+5645,820,Payment Issue,51,3
+5646,351,Refund,84,4
+5647,1173,Late Delivery,70,5
+5648,3421,Damaged Product,48,3
+5649,782,Late Delivery,80,2
+5650,1062,Damaged Product,62,3
+5651,4236,Late Delivery,19,1
+5652,2222,Damaged Product,12,1
+5653,3421,Payment Issue,53,4
+5654,1161,Damaged Product,48,4
+5655,2053,Wrong Product,53,4
+5656,3376,Refund,33,4
+5657,1729,Late Delivery,8,5
+5658,427,Damaged Product,28,4
+5659,2666,Payment Issue,12,1
+5660,3748,Late Delivery,54,1
+5661,1098,Payment Issue,20,2
+5662,4110,Refund,67,1
+5663,4385,Damaged Product,71,3
+5664,2249,Payment Issue,24,3
+5665,615,Refund,32,4
+5666,3367,Payment Issue,47,3
+5667,3696,Damaged Product,21,2
+5668,133,Damaged Product,40,5
+5669,2473,Wrong Product,88,5
+5670,2759,Damaged Product,35,2
+5671,1860,Damaged Product,56,4
+5672,2743,Payment Issue,6,2
+5673,2053,Late Delivery,67,4
+5674,703,Payment Issue,15,4
+5675,1251,Refund,7,2
+5676,2305,Refund,48,5
+5677,3435,Payment Issue,86,5
+5678,2399,Wrong Product,74,2
+5679,2334,Late Delivery,9,4
+5680,2438,Payment Issue,82,2
+5681,4530,Payment Issue,2,1
+5682,4573,Late Delivery,96,1
+5683,229,Late Delivery,77,1
+5684,4114,Payment Issue,62,1
+5685,4372,Wrong Product,59,4
+5686,2931,Payment Issue,82,1
+5687,1645,Damaged Product,4,2
+5688,3863,Damaged Product,47,1
+5689,2089,Wrong Product,50,5
+5690,4787,Late Delivery,81,3
+5691,1501,Wrong Product,43,5
+5692,342,Wrong Product,10,3
+5693,2220,Wrong Product,59,1
+5694,1924,Damaged Product,66,2
+5695,3151,Late Delivery,86,5
+5696,2215,Refund,11,1
+5697,1528,Wrong Product,60,5
+5698,568,Refund,75,4
+5699,4235,Payment Issue,86,5
+5700,2496,Damaged Product,26,4
+5701,4172,Payment Issue,37,3
+5702,2771,Damaged Product,64,4
+5703,2094,Payment Issue,34,3
+5704,4587,Damaged Product,4,3
+5705,934,Late Delivery,9,3
+5706,2056,Damaged Product,8,3
+5707,3442,Wrong Product,85,5
+5708,281,Wrong Product,42,3
+5709,3660,Damaged Product,51,5
+5710,1565,Damaged Product,31,2
+5711,2620,Damaged Product,22,3
+5712,1266,Wrong Product,87,2
+5713,1428,Payment Issue,53,5
+5714,2778,Refund,54,2
+5715,1441,Payment Issue,74,5
+5716,1277,Refund,86,2
+5717,3048,Wrong Product,74,1
+5718,1782,Wrong Product,15,5
+5719,2997,Wrong Product,96,2
+5720,2610,Refund,43,2
+5721,421,Refund,13,3
+5722,2933,Wrong Product,32,5
+5723,1110,Refund,54,3
+5724,3355,Damaged Product,64,1
+5725,293,Refund,43,5
+5726,3713,Wrong Product,61,2
+5727,760,Late Delivery,58,1
+5728,2990,Damaged Product,44,3
+5729,3575,Refund,58,3
+5730,140,Wrong Product,15,2
+5731,4447,Payment Issue,96,2
+5732,1632,Payment Issue,71,2
+5733,1937,Wrong Product,65,4
+5734,3676,Payment Issue,58,2
+5735,2191,Refund,82,3
+5736,3772,Wrong Product,92,5
+5737,2549,Wrong Product,15,1
+5738,3321,Late Delivery,89,1
+5739,3196,Late Delivery,41,2
+5740,460,Damaged Product,8,2
+5741,1384,Payment Issue,84,3
+5742,74,Late Delivery,64,2
+5743,3687,Wrong Product,71,1
+5744,1364,Late Delivery,8,3
+5745,4624,Wrong Product,48,3
+5746,2096,Wrong Product,89,1
+5747,1696,Wrong Product,50,2
+5748,1889,Late Delivery,25,2
+5749,2310,Late Delivery,91,5
+5750,2800,Late Delivery,70,3
+5751,852,Damaged Product,32,4
+5752,3937,Damaged Product,48,1
+5753,2716,Late Delivery,47,5
+5754,4532,Refund,66,2
+5755,4548,Payment Issue,25,3
+5756,2616,Refund,9,3
+5757,646,Payment Issue,82,1
+5758,1244,Refund,80,2
+5759,2292,Damaged Product,31,2
+5760,669,Damaged Product,25,4
+5761,274,Payment Issue,46,2
+5762,2362,Wrong Product,41,4
+5763,1662,Late Delivery,63,5
+5764,4323,Wrong Product,58,1
+5765,3283,Wrong Product,86,4
+5766,1471,Late Delivery,32,1
+5767,3350,Payment Issue,38,1
+5768,1012,Refund,9,2
+5769,1634,Payment Issue,48,1
+5770,2362,Late Delivery,53,4
+5771,386,Wrong Product,3,4
+5772,975,Wrong Product,16,2
+5773,111,Payment Issue,20,1
+5774,3666,Late Delivery,11,3
+5775,811,Wrong Product,72,5
+5776,491,Wrong Product,26,3
+5777,2870,Damaged Product,63,4
+5778,731,Damaged Product,26,2
+5779,2181,Wrong Product,4,3
+5780,294,Payment Issue,51,2
+5781,3348,Late Delivery,7,2
+5782,760,Wrong Product,52,4
+5783,731,Refund,42,2
+5784,4986,Damaged Product,5,2
+5785,1915,Damaged Product,57,2
+5786,541,Damaged Product,68,4
+5787,3633,Wrong Product,13,4
+5788,4099,Late Delivery,13,1
+5789,766,Refund,85,4
+5790,2225,Wrong Product,27,1
+5791,1848,Late Delivery,4,2
+5792,782,Payment Issue,90,1
+5793,3249,Late Delivery,85,3
+5794,3309,Refund,20,2
+5795,2641,Wrong Product,9,4
+5796,4987,Wrong Product,48,2
+5797,4106,Damaged Product,62,1
+5798,4396,Damaged Product,35,1
+5799,463,Late Delivery,23,4
+5800,1271,Refund,55,1
+5801,2537,Wrong Product,71,5
+5802,2862,Wrong Product,55,4
+5803,4269,Late Delivery,54,1
+5804,349,Refund,80,3
+5805,3057,Late Delivery,83,2
+5806,594,Payment Issue,69,5
+5807,4439,Late Delivery,2,2
+5808,2737,Refund,7,5
+5809,833,Wrong Product,34,3
+5810,2054,Late Delivery,48,2
+5811,90,Wrong Product,61,3
+5812,3555,Late Delivery,45,1
+5813,2836,Wrong Product,90,4
+5814,4440,Late Delivery,66,2
+5815,4687,Late Delivery,47,1
+5816,2408,Payment Issue,92,4
+5817,2054,Wrong Product,79,4
+5818,3628,Payment Issue,77,3
+5819,110,Wrong Product,75,2
+5820,2189,Late Delivery,53,1
+5821,4713,Damaged Product,47,4
+5822,380,Damaged Product,12,1
+5823,4483,Wrong Product,46,2
+5824,2473,Payment Issue,2,5
+5825,3560,Late Delivery,92,1
+5826,3044,Late Delivery,42,3
+5827,2225,Payment Issue,56,2
+5828,3449,Damaged Product,55,1
+5829,2408,Refund,61,1
+5830,4668,Payment Issue,73,5
+5831,1817,Late Delivery,46,2
+5832,3289,Refund,56,2
+5833,1212,Payment Issue,72,3
+5834,3570,Payment Issue,26,3
+5835,741,Payment Issue,16,1
+5836,331,Refund,53,2
+5837,1605,Refund,90,1
+5838,2996,Wrong Product,81,2
+5839,2235,Refund,50,5
+5840,4140,Late Delivery,81,2
+5841,812,Refund,53,1
+5842,1743,Wrong Product,65,4
+5843,3328,Damaged Product,16,3
+5844,2605,Damaged Product,25,5
+5845,4668,Wrong Product,7,1
+5846,4910,Late Delivery,61,3
+5847,4452,Payment Issue,81,2
+5848,1087,Damaged Product,94,2
+5849,3293,Payment Issue,66,4
+5850,4198,Damaged Product,64,3
+5851,4035,Damaged Product,68,3
+5852,4665,Late Delivery,24,1
+5853,3459,Damaged Product,74,1
+5854,3546,Damaged Product,65,3
+5855,3947,Refund,58,1
+5856,2164,Payment Issue,17,2
+5857,669,Refund,46,2
+5858,782,Damaged Product,88,1
+5859,2175,Refund,87,3
+5860,141,Refund,27,2
+5861,2230,Damaged Product,44,4
+5862,3436,Late Delivery,44,1
+5863,2232,Late Delivery,47,1
+5864,4898,Damaged Product,20,1
+5865,4180,Refund,92,5
+5866,1436,Damaged Product,79,2
+5867,1394,Payment Issue,47,3
+5868,2065,Refund,53,1
+5869,2348,Refund,45,5
+5870,3101,Refund,56,3
+5871,4861,Payment Issue,46,3
+5872,3718,Late Delivery,39,3
+5873,1738,Damaged Product,9,3
+5874,1221,Damaged Product,92,4
+5875,607,Wrong Product,10,3
+5876,2267,Payment Issue,89,5
+5877,2460,Damaged Product,71,2
+5878,4065,Late Delivery,14,5
+5879,1388,Damaged Product,25,4
+5880,4963,Wrong Product,20,4
+5881,2818,Late Delivery,80,5
+5882,3828,Late Delivery,70,5
+5883,3746,Wrong Product,46,2
+5884,619,Wrong Product,48,1
+5885,2022,Payment Issue,19,5
+5886,1903,Refund,96,5
+5887,3051,Payment Issue,37,2
+5888,2157,Damaged Product,12,5
+5889,581,Late Delivery,14,5
+5890,2025,Refund,6,2
+5891,1885,Damaged Product,46,1
+5892,2548,Late Delivery,17,2
+5893,3918,Payment Issue,80,5
+5894,1894,Wrong Product,68,3
+5895,3742,Wrong Product,34,4
+5896,2209,Payment Issue,36,2
+5897,3343,Payment Issue,85,1
+5898,3957,Late Delivery,30,5
+5899,3225,Payment Issue,91,3
+5900,1649,Payment Issue,69,4
+5901,4290,Damaged Product,70,1
+5902,358,Refund,10,2
+5903,1223,Wrong Product,65,1
+5904,3732,Payment Issue,23,2
+5905,77,Payment Issue,65,2
+5906,4113,Payment Issue,49,5
+5907,3167,Damaged Product,36,2
+5908,3492,Refund,11,1
+5909,4658,Refund,42,4
+5910,4370,Wrong Product,14,4
+5911,4453,Late Delivery,96,2
+5912,2174,Payment Issue,64,1
+5913,3405,Wrong Product,90,1
+5914,4721,Wrong Product,54,2
+5915,2195,Refund,41,2
+5916,3367,Refund,33,5
+5917,321,Damaged Product,5,1
+5918,193,Late Delivery,37,4
+5919,524,Wrong Product,68,4
+5920,2578,Refund,96,5
+5921,3220,Payment Issue,35,2
+5922,505,Damaged Product,66,5
+5923,4099,Wrong Product,81,5
+5924,1084,Late Delivery,43,1
+5925,4558,Refund,70,4
+5926,4569,Refund,24,4
+5927,1729,Damaged Product,47,3
+5928,4271,Late Delivery,63,2
+5929,1065,Payment Issue,87,3
+5930,302,Damaged Product,46,3
+5931,943,Wrong Product,5,4
+5932,1900,Payment Issue,59,5
+5933,3024,Refund,26,4
+5934,4320,Refund,20,5
+5935,4814,Late Delivery,45,3
+5936,3247,Late Delivery,39,5
+5937,2839,Late Delivery,26,4
+5938,4858,Damaged Product,91,1
+5939,1846,Late Delivery,83,1
+5940,3282,Refund,8,3
+5941,3865,Damaged Product,87,2
+5942,303,Payment Issue,60,3
+5943,4061,Refund,15,4
+5944,4402,Late Delivery,40,2
+5945,1131,Late Delivery,1,3
+5946,2510,Damaged Product,67,5
+5947,1857,Damaged Product,22,3
+5948,2460,Wrong Product,79,4
+5949,1426,Damaged Product,66,2
+5950,4075,Damaged Product,78,2
+5951,4391,Refund,58,1
+5952,1556,Wrong Product,48,2
+5953,292,Wrong Product,86,4
+5954,4916,Payment Issue,36,4
+5955,4897,Refund,73,4
+5956,3487,Refund,42,1
+5957,3896,Late Delivery,42,1
+5958,1254,Refund,35,4
+5959,2869,Payment Issue,61,2
+5960,1505,Late Delivery,83,1
+5961,4054,Payment Issue,8,2
+5962,839,Payment Issue,94,4
+5963,3634,Damaged Product,56,2
+5964,2541,Payment Issue,66,4
+5965,3206,Damaged Product,42,3
+5966,1565,Refund,37,3
+5967,3510,Damaged Product,66,1
+5968,2369,Refund,13,2
+5969,2744,Wrong Product,68,5
+5970,3808,Late Delivery,42,4
+5971,4526,Damaged Product,31,2
+5972,2007,Late Delivery,34,1
+5973,4511,Payment Issue,53,2
+5974,3594,Payment Issue,26,4
+5975,1020,Payment Issue,60,5
+5976,4060,Payment Issue,1,2
+5977,231,Wrong Product,49,3
+5978,3609,Refund,93,5
+5979,3012,Late Delivery,26,5
+5980,2670,Damaged Product,90,1
+5981,2983,Damaged Product,35,4
+5982,1275,Refund,53,1
+5983,702,Wrong Product,83,2
+5984,3170,Damaged Product,14,3
+5985,3838,Refund,76,2
+5986,428,Wrong Product,63,2
+5987,4069,Payment Issue,58,1
+5988,3442,Late Delivery,53,4
+5989,166,Refund,5,1
+5990,3120,Refund,71,5
+5991,468,Refund,12,3
+5992,2489,Payment Issue,42,2
+5993,4790,Refund,31,5
+5994,1184,Damaged Product,75,5
+5995,1305,Payment Issue,81,4
+5996,988,Wrong Product,76,1
+5997,570,Wrong Product,64,2
+5998,1165,Damaged Product,8,1
+5999,3781,Wrong Product,60,1
+6000,4161,Refund,15,3
